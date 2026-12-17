@@ -12,6 +12,10 @@
       <sourceFolder url="file://$MODULE_DIR$/site/tests/integration/Espo" isTestSource="true" packagePrefix="tests\integration\Espo\" />
       <sourceFolder url="file://$MODULE_DIR$/site/tests/unit/Espo" isTestSource="true" packagePrefix="tests\unit\Espo\" />
       <sourceFolder url="file://$MODULE_DIR$/src/files/custom" isTestSource="false" />
+      <sourceFolder url="file://$MODULE_DIR$/src/files/custom/Espo/Modules/RealEstate" isTestSource="false" packagePrefix="Espo\Modules\RealEstate\" />
+      <sourceFolder url="file://$MODULE_DIR$/tests" isTestSource="true" />
+      <sourceFolder url="file://$MODULE_DIR$/tests/integration/Espo/Modules/RealEstate" isTestSource="false" packagePrefix="tests\integration\Espo\Modules\MeetiRealEstatengScheduler\" />
+      <sourceFolder url="file://$MODULE_DIR$/tests/unit/Espo/Modules/RealEstate" isTestSource="false" packagePrefix="tests\unit\Espo\Modules\RealEstate\" />
       <excludeFolder url="file://$MODULE_DIR$/site/vendor/evenement/evenement" />
       <excludeFolder url="file://$MODULE_DIR$/site/vendor/react/zmq" />
       <excludeFolder url="file://$MODULE_DIR$/site/vendor/robthree/twofactorauth" />
