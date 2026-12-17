@@ -129,7 +129,7 @@
             "type": "enum",
             "required": false,
             "default": "Rent",
-            "view": "real-estate:views/real-estate-property/fields/request-type",
+            "optionsReference": "RealEstateRequest.type",
             "customizationOptionsDisabled": true,
             "isSorted": false,
             "matchingDisabled": true
