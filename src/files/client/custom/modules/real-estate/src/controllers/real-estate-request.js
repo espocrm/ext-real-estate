@@ -26,7 +26,7 @@
 * these Appropriate Legal Notices must retain the display of the "EspoCRM" word.
 ************************************************************************/
 
-Espo.define('real-estate:controllers/real-estate-request', 'controllers/record', function (Dep) {
+Espo.define('real-estate:controllers/real-estate-request', ['controllers/record'], function (Dep) {
 
     return Dep.extend({
 
@@ -59,7 +59,9 @@ Espo.define('real-estate:controllers/real-estate-request', 'controllers/record',
                 model.id = '1';
                 this.main('views/settings/edit', {
                     model: model,
-                    headerTemplate: 'real-estate:admin/header-real-estate-settings',
+                    label: 'Real Estate',
+                    // For BC.
+                    headerTemplate: 'admin/settings/headers/page',
                     recordView: 'real-estate:views/admin/real-estate-settings'
                 });
             }, this);
