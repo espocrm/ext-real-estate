@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Комиссия по умолчанию при продаже (%)",
+        "rentMarkup": "Комиссия по умолчанию при аренде (%)",
+        "realEstateEmailSending": "Уведомлять заявителей по эл. почте о подходящих объектах",
+        "realEstatePropertyTemplate": "Шаблон эл. письма для объекта недвижимости",
+        "realEstateEmailSendingAssignedUserCc": "Добавлять ответственного в копию"
+    }
+}

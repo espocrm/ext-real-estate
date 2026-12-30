@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Az egyeztetéshez használt mezők listája"
+    },
+    "messages": {
+        "typeFieldsMap": "Az ingatlantípusokhoz elérhető mezők"
+    }
+}

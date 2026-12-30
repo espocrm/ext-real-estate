@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Προεπιλεγμένη Προμήθεια Πώλησης (%)",
+        "rentMarkup": "Προεπιλεγμένη Προμήθεια Ενοικίασης (%)",
+        "realEstateEmailSending": "Αποστολή email στους ενδιαφερόμενους για αντίστοιχα ακίνητα",
+        "realEstatePropertyTemplate": "Πρότυπο email για Ακίνητο",
+        "realEstateEmailSendingAssignedUserCc": "Προσθήκη ανατεθειμένου χρήστη στην Κοιν."
+    }
+}

@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "properties": "Immobili"
-  },
-  "links": {
-    "properties": "Immobili"
-  }
+    "fields": {
+        "properties": "Immobili"
+    },
+    "links": {
+        "properties": "Immobili"
+    }
 }

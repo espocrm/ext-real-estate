@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Liste der für den Abgleich verwendeten Felder"
+    },
+    "messages": {
+        "typeFieldsMap": "Verfügbare Felder je Immobilientyp"
+    }
+}

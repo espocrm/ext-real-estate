@@ -1,77 +1,82 @@
 {
-  "labels": {
-    "Create RealEstateRequest": "Crea Richiesta",
-    "Matching Properties": "Proprietà Corrispondente ai Criteri",
-    "Create Opportunity": "Crea Opportunità",
-    "Not Interested": "Non Interessato",
-    "Unset Not Interested": "Togli Non Interessato"
-  },
-  "fields": {
-    "status": "Stato",
-    "assignedUser": "Utente Assegnato",
-    "type": "Tipo",
-    "propertyType": "Tipo Immobile",
-    "number": "Numero",
-    "contact": "Contatto",
-    "contacts": "Contatti",
-    "fromPrice": "Prezzo Min",
-    "toPrice": "Prezzo Max",
-    "fromSquare": "Mq Min",
-    "toSquare": "Mq Max",
-    "fromBedroomCount": "Nr. Camere Min",
-    "toBedroomCount": "Nr. Camere Max",
-    "fromBathroomCount": "Nr. Bagni Min",
-    "toBathroomCount": "Nr. Bagni Max",
-    "fromFloor": "Piano Min",
-    "toFloor": "Piano Max",
-    "fromFloorCount": "Nr. Min Piani",
-    "toFloorCount": "Nr. Max Piani",
-    "fromPriceConverted": "Prezzo Min (Convertito)",
-    "toPriceConverted": "Prezzo Max (Convertito)",
-    "price": "Prezzo",
-    "bedroomCount": "Nr. Camere",
-    "bathroomCount": "Nr. Bagni",
-    "floor": "Piano",
-    "floorCount": "Nr Piani",
-    "square": "Mq",
-    "locations": "Zone",
-    "matchingProperty": "Immobili Corrispondenti ai Criteri",
-    "yearBuilt": "Anno di Costruzione",
-    "fromYearBuilt": "Anno di Costruzione Min",
-    "toYearBuilt": "Anno di Costruzione Max"
-  },
-  "links": {
-    "contact": "Contatto",
-    "contacts": "Contatti",
-    "opportunities": "Opportunità",
-    "locations": "Zone"
-  },
-  "options": {
-    "status": {
-      "New": "Nuovo",
-      "Assigned": "Assegnato",
-      "In Process": "In Corso",
-      "Completed": "Completato",
-      "Canceled": "Cancellato",
-      "Lost": "Perso"
+    "labels": {
+        "Create RealEstateRequest": "Crea Richiesta",
+        "Matching Properties": "Immobili Corrispondenti ai Criteri",
+        "Create Opportunity": "Crea Opportunità",
+        "Not Interested": "Non Interessato",
+        "Unset Not Interested": "Rimuovi \"Non Interessato\"",
+        "Locations": "Zone",
+        "Min": "Min",
+        "Max": "Max"
     },
-    "type": {
-      "Rent": "Affitto",
-      "Sale": "Vendita"
+    "fields": {
+        "status": "Stato",
+        "assignedUser": "Utente Assegnato",
+        "type": "Tipo",
+        "propertyType": "Tipo Immobile",
+        "number": "Numero",
+        "contact": "Contatto",
+        "contacts": "Contatti",
+        "fromPrice": "Prezzo Min",
+        "toPrice": "Prezzo Max",
+        "fromSquare": "Superficie Min",
+        "toSquare": "Superficie Max",
+        "fromBedroomCount": "Nr. Camere Min",
+        "toBedroomCount": "Nr. Camere Max",
+        "fromBathroomCount": "Nr. Bagni Min",
+        "toBathroomCount": "Nr. Bagni Max",
+        "fromFloor": "Piano Min",
+        "toFloor": "Piano Max",
+        "fromFloorCount": "Nr. Piani Min",
+        "toFloorCount": "Nr. Piani Max",
+        "fromPriceConverted": "Prezzo Min (Convertito)",
+        "toPriceConverted": "Prezzo Max (Convertito)",
+        "price": "Prezzo",
+        "bedroomCount": "Nr. Camere",
+        "bathroomCount": "Nr. Bagni",
+        "floor": "Piano",
+        "floorCount": "Nr. Piani",
+        "square": "Superficie",
+        "locations": "Zone",
+        "matchingProperty": "Immobile Corrispondente ai Criteri",
+        "yearBuilt": "Anno di Costruzione",
+        "fromYearBuilt": "Anno di Costruzione Min",
+        "toYearBuilt": "Anno di Costruzione Max",
+        "matchingPropertyCount": "Numero di Corrispondenze"
     },
-    "propertyType": {
-      "Apartment": "Appartamento",
-      "Separate House": "Casa Indipendente",
-      "Office": "Ufficio",
-      "Warehouse": "Magazzino",
-      "Retail": "Negozio",
-      "Farm": "Agriturismo"
+    "links": {
+        "contact": "Contatto",
+        "contacts": "Contatti",
+        "opportunities": "Opportunità",
+        "locations": "Zone",
+        "matchingProperties": "Immobili Corrispondenti ai Criteri"
+    },
+    "options": {
+        "status": {
+            "New": "Nuovo",
+            "Assigned": "Assegnato",
+            "In Process": "In Corso",
+            "Completed": "Completato",
+            "Canceled": "Annullato",
+            "Lost": "Perso"
+        },
+        "type": {
+            "Rent": "Affitto",
+            "Sale": "Vendita"
+        },
+        "propertyType": {
+            "Apartment": "Appartamento",
+            "Separate House": "Casa Indipendente",
+            "Office": "Ufficio",
+            "Warehouse": "Magazzino",
+            "Retail": "Negozio",
+            "Farm": "Azienda Agricola"
+        }
+    },
+    "presetFilters": {
+        "completed": "Completate",
+        "actual": "Attive",
+        "actualRent": "Attive - Affitto",
+        "actualSale": "Attive - Vendita"
     }
-  },
-  "presetFilters": {
-    "completed": "Completato",
-    "actual": "Effettivo",
-    "actualRent": "Affitto Effettivo",
-    "actualSale": "Vendita Effettiva"
-  }
 }

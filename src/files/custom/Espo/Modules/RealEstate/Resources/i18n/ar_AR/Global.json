@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "عقار",
+        "RealEstateRequest": "طلب",
+        "RealEstateLocation": "الموقع"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "العقارات",
+        "RealEstateRequest": "الطلبات",
+        "RealEstateLocation": "المواقع"
+    },
+    "dashlets": {
+        "Properties": "عقاراتي",
+        "Requests": "طلباتي"
+    }
+}

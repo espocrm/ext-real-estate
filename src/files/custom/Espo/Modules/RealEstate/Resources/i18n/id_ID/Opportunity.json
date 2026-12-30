@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Properti",
+        "request": "Permintaan"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Pemilik",
+            "Tenant": "Penyewa",
+            "Property Manager": "Pengelola Properti"
+        }
+    },
+    "links": {
+        "property": "Properti",
+        "request": "Permintaan"
+    }
+}

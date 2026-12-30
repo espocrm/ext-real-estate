@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "Ingatlanok egyeztetésének frissítése",
+            "SendPropertyMatches": "Megfelelő ingatlanok küldése az igénylőknek"
+        }
+    }
+}

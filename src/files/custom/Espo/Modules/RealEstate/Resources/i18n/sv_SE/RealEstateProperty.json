@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Skapa fastighet",
+        "Matching Requests": "Matchande förfrågningar",
+        "Locations": "Områden"
+    },
+    "fields": {
+        "type": "Typ",
+        "address": "Adress",
+        "contacts": "Kontakter",
+        "status": "Status",
+        "assignedUser": "Tilldelad användare",
+        "images": "Bilder",
+        "sellers": "Säljare",
+        "square": "Yta",
+        "yearBuilt": "Byggår",
+        "documents": "Dokument",
+        "requestType": "Typ av förfrågan",
+        "price": "Pris",
+        "priceConverted": "Pris (konverterat)",
+        "bedroomCount": "Antal sovrum",
+        "bathroomCount": "Antal badrum",
+        "floor": "Våning",
+        "floorCount": "Antal våningar",
+        "location": "Område",
+        "matchingRequest": "Matchande förfrågan",
+        "number": "Nummer",
+        "account": "Konto",
+        "addressMap": "Karta",
+        "matchingRequestCount": "Antal matchningar",
+        "contactRole": "Roll"
+    },
+    "type": {
+        "Apartment": "Lägenhet",
+        "Separate House": "Fristående hus",
+        "Room": "Rum",
+        "Land Lot": "Tomt",
+        "Office": "Kontor",
+        "Warehouse": "Lager",
+        "Retail": "Butikslokal",
+        "Farm": "Lantbruk"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Lägenhet",
+            "Separate House": "Fristående hus",
+            "Office": "Kontor",
+            "Warehouse": "Lager",
+            "Retail": "Butikslokal",
+            "Farm": "Lantbruk",
+            "Room": "Rum",
+            "Land Lot": "Tomt"
+        },
+        "status": {
+            "New": "Ny",
+            "Assigned": "Tilldelad",
+            "In Process": "Pågående",
+            "Completed": "Slutförd",
+            "Canceled": "Avbruten",
+            "Lost": "Förlorad"
+        },
+        "requestType": {
+            "Rent": "Hyra",
+            "Sale": "Försäljning"
+        }
+    },
+    "links": {
+        "contacts": "Kontakter",
+        "documents": "Dokument",
+        "opportunities": "Möjligheter",
+        "location": "Område",
+        "account": "Konto",
+        "matchingRequests": "Matchande förfrågningar"
+    },
+    "presetFilters": {
+        "completed": "Slutförda",
+        "actual": "Aktuella",
+        "actualRent": "Aktuella – hyra",
+        "actualSale": "Aktuella – försäljning"
+    }
+}

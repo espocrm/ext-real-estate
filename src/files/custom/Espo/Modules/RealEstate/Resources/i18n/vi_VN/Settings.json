@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Hoa hồng mặc định khi bán (%)",
+        "rentMarkup": "Hoa hồng mặc định khi cho thuê (%)",
+        "realEstateEmailSending": "Gửi email cho người yêu cầu về bất động sản phù hợp",
+        "realEstatePropertyTemplate": "Mẫu email cho bất động sản",
+        "realEstateEmailSendingAssignedUserCc": "Thêm người phụ trách vào CC"
+    }
+}

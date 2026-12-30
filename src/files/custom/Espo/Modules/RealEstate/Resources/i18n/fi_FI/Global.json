@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Kiinteistö",
+        "RealEstateRequest": "Hakupyyntö",
+        "RealEstateLocation": "Alue"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Kiinteistöt",
+        "RealEstateRequest": "Hakupyynnöt",
+        "RealEstateLocation": "Alueet"
+    },
+    "dashlets": {
+        "Properties": "Omat kiinteistöt",
+        "Requests": "Omat hakupyynnöt"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Объект недвижимости",
+        "request": "Заявка"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Арендодатель",
+            "Tenant": "Арендатор",
+            "Property Manager": "Управляющий недвижимостью"
+        }
+    },
+    "links": {
+        "property": "Объект недвижимости",
+        "request": "Заявка"
+    }
+}

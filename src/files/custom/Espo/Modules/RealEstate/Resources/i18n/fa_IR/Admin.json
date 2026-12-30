@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "لیست (برای ملک)",
+        "listForRequest": "لیست (برای درخواست)"
+    },
+    "labels": {
+        "Real Estate": "املاک و مستغلات",
+        "Locations": "موقعیت‌ها",
+        "Property Matching": "تطبیق املاک"
+    },
+    "descriptions": {
+        "realEstateSettings": "پارامترهای افزونه املاک و مستغلات.",
+        "realEstateLocations": "مدیریت موقعیت‌های املاک و مستغلات.",
+        "propertyMatching": "پیکربندی تطبیق."
+    }
+}

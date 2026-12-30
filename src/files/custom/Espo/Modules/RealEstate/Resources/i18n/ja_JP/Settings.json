@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "売買のデフォルト手数料（%）",
+        "rentMarkup": "賃貸のデフォルト手数料（%）",
+        "realEstateEmailSending": "一致する物件を希望者にメールで通知する",
+        "realEstatePropertyTemplate": "物件用メールテンプレート",
+        "realEstateEmailSendingAssignedUserCc": "割り当てられたユーザーをCCに追加"
+    }
+}

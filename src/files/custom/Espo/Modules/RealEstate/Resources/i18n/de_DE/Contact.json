@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Immobilien",
+        "propertyRole": "Rolle"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Vermieter",
+            "Tenant": "Mieter",
+            "Property Manager": "Immobilienverwalter",
+            "Requester": "Interessent"
+        }
+    },
+    "links": {
+        "properties": "Immobilien",
+        "requests": "Anfragen",
+        "requestsPrimary": "Anfragen (Hauptkontakt)"
+    }
+}

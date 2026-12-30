@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Criar Imóvel",
+        "Matching Requests": "Pedidos correspondentes",
+        "Locations": "Localizações"
+    },
+    "fields": {
+        "type": "Tipo",
+        "address": "Endereço",
+        "contacts": "Contactos",
+        "status": "Estado",
+        "assignedUser": "Utilizador atribuído",
+        "images": "Imagens",
+        "sellers": "Vendedores",
+        "square": "Área",
+        "yearBuilt": "Ano de construção",
+        "documents": "Documentos",
+        "requestType": "Tipo de pedido",
+        "price": "Preço",
+        "priceConverted": "Preço (convertido)",
+        "bedroomCount": "Número de quartos",
+        "bathroomCount": "Número de casas de banho",
+        "floor": "Andar",
+        "floorCount": "Número de andares",
+        "location": "Localização",
+        "matchingRequest": "Pedido correspondente",
+        "number": "Número",
+        "account": "Conta",
+        "addressMap": "Mapa",
+        "matchingRequestCount": "Número de correspondências",
+        "contactRole": "Função"
+    },
+    "type": {
+        "Apartment": "Apartamento",
+        "Separate House": "Moradia",
+        "Room": "Quarto",
+        "Land Lot": "Terreno",
+        "Office": "Escritório",
+        "Warehouse": "Armazém",
+        "Retail": "Loja",
+        "Farm": "Quinta"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Apartamento",
+            "Separate House": "Moradia",
+            "Office": "Escritório",
+            "Warehouse": "Armazém",
+            "Retail": "Loja",
+            "Farm": "Quinta",
+            "Room": "Quarto",
+            "Land Lot": "Terreno"
+        },
+        "status": {
+            "New": "Novo",
+            "Assigned": "Atribuído",
+            "In Process": "Em progresso",
+            "Completed": "Completo",
+            "Canceled": "Cancelado",
+            "Lost": "Perdido"
+        },
+        "requestType": {
+            "Rent": "Arrendamento",
+            "Sale": "Venda"
+        }
+    },
+    "links": {
+        "contacts": "Contactos",
+        "documents": "Documentos",
+        "opportunities": "Oportunidades",
+        "location": "Localização",
+        "account": "Conta",
+        "matchingRequests": "Pedidos correspondentes"
+    },
+    "presetFilters": {
+        "completed": "Completos",
+        "actual": "Ativos",
+        "actualRent": "Ativos - Arrendamento",
+        "actualSale": "Ativos - Venda"
+    }
+}

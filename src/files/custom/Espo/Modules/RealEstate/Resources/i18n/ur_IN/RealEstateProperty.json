@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "جائیداد بنائیں",
+        "Matching Requests": "مماثل درخواستیں",
+        "Locations": "مقامات"
+    },
+    "fields": {
+        "type": "قسم",
+        "address": "پتہ",
+        "contacts": "رابطے",
+        "status": "حیثیت",
+        "assignedUser": "تفویض کردہ صارف",
+        "images": "تصاویر",
+        "sellers": "فروخت کنندگان",
+        "square": "رقبہ",
+        "yearBuilt": "تعمیر کا سال",
+        "documents": "دستاویزات",
+        "requestType": "درخواست کی قسم",
+        "price": "قیمت",
+        "priceConverted": "قیمت (تبدیل شدہ)",
+        "bedroomCount": "بیڈ رومز کی تعداد",
+        "bathroomCount": "باتھ رومز کی تعداد",
+        "floor": "منزل",
+        "floorCount": "منزلوں کی تعداد",
+        "location": "مقام",
+        "matchingRequest": "مماثل درخواست",
+        "number": "نمبر",
+        "account": "اکاؤنٹ",
+        "addressMap": "نقشہ",
+        "matchingRequestCount": "مماثلتوں کی تعداد",
+        "contactRole": "کردار"
+    },
+    "type": {
+        "Apartment": "اپارٹمنٹ",
+        "Separate House": "علیحدہ مکان",
+        "Room": "کمرہ",
+        "Land Lot": "پلاٹ",
+        "Office": "دفتر",
+        "Warehouse": "گودام",
+        "Retail": "دکان",
+        "Farm": "فارم"
+    },
+    "options": {
+        "type": {
+            "Apartment": "اپارٹمنٹ",
+            "Separate House": "علیحدہ مکان",
+            "Office": "دفتر",
+            "Warehouse": "گودام",
+            "Retail": "دکان",
+            "Farm": "فارم",
+            "Room": "کمرہ",
+            "Land Lot": "پلاٹ"
+        },
+        "status": {
+            "New": "نیا",
+            "Assigned": "تفویض کیا گیا",
+            "In Process": "عمل میں",
+            "Completed": "مکمل",
+            "Canceled": "منسوخ",
+            "Lost": "کھو گیا"
+        },
+        "requestType": {
+            "Rent": "کرایہ",
+            "Sale": "فروخت"
+        }
+    },
+    "links": {
+        "contacts": "رابطے",
+        "documents": "دستاویزات",
+        "opportunities": "مواقع",
+        "location": "مقام",
+        "account": "اکاؤنٹ",
+        "matchingRequests": "مماثل درخواستیں"
+    },
+    "presetFilters": {
+        "completed": "مکمل",
+        "actual": "موجودہ",
+        "actualRent": "موجودہ - کرایہ",
+        "actualSale": "موجودہ - فروخت"
+    }
+}

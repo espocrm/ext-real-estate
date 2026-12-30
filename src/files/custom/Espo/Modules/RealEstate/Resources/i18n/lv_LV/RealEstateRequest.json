@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Izveidot pieprasījumu",
+        "Matching Properties": "Atbilstošie īpašumi",
+        "Create Opportunity": "Izveidot iespēju",
+        "Not Interested": "Nav ieinteresēts",
+        "Unset Not Interested": "Noņemt atzīmi “Nav ieinteresēts”",
+        "Locations": "Atrašanās vietas",
+        "Min": "Min.",
+        "Max": "Maks."
+    },
+    "fields": {
+        "status": "Statuss",
+        "assignedUser": "Piešķirtais lietotājs",
+        "type": "Tips",
+        "propertyType": "Īpašuma tips",
+        "number": "Numurs",
+        "contact": "Kontakts",
+        "contacts": "Kontakti",
+        "fromPrice": "Min. cena",
+        "toPrice": "Maks. cena",
+        "fromSquare": "Min. platība",
+        "toSquare": "Maks. platība",
+        "fromBedroomCount": "Min. guļamistabu skaits",
+        "toBedroomCount": "Maks. guļamistabu skaits",
+        "fromBathroomCount": "Min. vannas istabu skaits",
+        "toBathroomCount": "Maks. vannas istabu skaits",
+        "fromFloor": "Min. stāvs",
+        "toFloor": "Maks. stāvs",
+        "fromFloorCount": "Min. stāvu skaits",
+        "toFloorCount": "Maks. stāvu skaits",
+        "fromPriceConverted": "Min. cena (konvertēta)",
+        "toPriceConverted": "Maks. cena (konvertēta)",
+        "price": "Cena",
+        "bedroomCount": "Guļamistabu skaits",
+        "bathroomCount": "Vannas istabu skaits",
+        "floor": "Stāvs",
+        "floorCount": "Stāvu skaits",
+        "square": "Platība",
+        "locations": "Atrašanās vietas",
+        "matchingProperty": "Atbilstošais īpašums",
+        "yearBuilt": "Būvniecības gads",
+        "fromYearBuilt": "Min. būvniecības gads",
+        "toYearBuilt": "Maks. būvniecības gads",
+        "matchingPropertyCount": "Atbilstību skaits"
+    },
+    "links": {
+        "contact": "Kontakts",
+        "contacts": "Kontakti",
+        "opportunities": "Iespējas",
+        "locations": "Atrašanās vietas",
+        "matchingProperties": "Atbilstošie īpašumi"
+    },
+    "options": {
+        "status": {
+            "New": "Jauns",
+            "Assigned": "Piešķirts",
+            "In Process": "Procesā",
+            "Completed": "Pabeigts",
+            "Canceled": "Atcelts",
+            "Lost": "Zaudēts"
+        },
+        "type": {
+            "Rent": "Īre",
+            "Sale": "Pārdošana"
+        },
+        "propertyType": {
+            "Apartment": "Dzīvoklis",
+            "Separate House": "Privātmāja",
+            "Office": "Birojs",
+            "Warehouse": "Noliktava",
+            "Retail": "Tirdzniecības telpas",
+            "Farm": "Lauku saimniecība"
+        }
+    },
+    "presetFilters": {
+        "completed": "Pabeigtie",
+        "actual": "Aktuālie",
+        "actualRent": "Aktuālie – īre",
+        "actualSale": "Aktuālie – pārdošana"
+    }
+}

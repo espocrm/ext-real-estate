@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Nemovitost",
+        "request": "Poptávka"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Pronajímatel",
+            "Tenant": "Nájemce",
+            "Property Manager": "Správce nemovitosti"
+        }
+    },
+    "links": {
+        "property": "Nemovitost",
+        "request": "Poptávka"
+    }
+}

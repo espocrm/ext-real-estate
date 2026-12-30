@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "매물",
+        "propertyRole": "역할"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "임대인",
+            "Tenant": "임차인",
+            "Property Manager": "부동산 관리인",
+            "Requester": "의뢰인"
+        }
+    },
+    "links": {
+        "properties": "매물",
+        "requests": "의뢰",
+        "requestsPrimary": "의뢰(기본 담당자)"
+    }
+}

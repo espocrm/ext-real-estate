@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "지역 등록"
+    },
+    "fields": {
+        "address": "주소"
+    },
+    "tooltips": {
+        "address": "이 지역을 지정하면 이 주소가 매물의 주소 필드에 입력됩니다. 필요하지 않은 주소 필드는 비워 두세요."
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "القائمة (للعقار)",
+        "listForRequest": "القائمة (للطلب)"
+    },
+    "labels": {
+        "Real Estate": "العقارات",
+        "Locations": "المواقع",
+        "Property Matching": "مطابقة العقارات"
+    },
+    "descriptions": {
+        "realEstateSettings": "معلمات إضافة العقارات.",
+        "realEstateLocations": "إدارة المواقع الخاصة بالعقارات.",
+        "propertyMatching": "إعدادات المطابقة."
+    }
+}

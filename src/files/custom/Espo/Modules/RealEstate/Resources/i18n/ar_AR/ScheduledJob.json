@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "تحديث مطابقة العقارات",
+            "SendPropertyMatches": "إرسال العقارات المطابقة إلى مقدمي الطلبات"
+        }
+    }
+}

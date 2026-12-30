@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "매매 기본 수수료(%)",
+        "rentMarkup": "임대 기본 수수료(%)",
+        "realEstateEmailSending": "일치하는 매물을 의뢰인에게 이메일로 알림",
+        "realEstatePropertyTemplate": "매물용 이메일 템플릿",
+        "realEstateEmailSendingAssignedUserCc": "담당 사용자를 참조에 추가"
+    }
+}

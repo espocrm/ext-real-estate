@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "properties": "Ejendomme"
+    },
+    "links": {
+        "properties": "Ejendomme"
+    }
+}

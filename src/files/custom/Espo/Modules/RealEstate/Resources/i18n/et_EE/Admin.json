@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Loend (kinnisvaraobjektile)",
+        "listForRequest": "Loend (päringule)"
+    },
+    "labels": {
+        "Real Estate": "Kinnisvara",
+        "Locations": "Asukohad",
+        "Property Matching": "Kinnisvara sobitamine"
+    },
+    "descriptions": {
+        "realEstateSettings": "Kinnisvara laienduse parameetrid.",
+        "realEstateLocations": "Halda kinnisvara asukohti.",
+        "propertyMatching": "Sobitamise seadistus."
+    }
+}

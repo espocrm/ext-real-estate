@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Täsmäytyksessä käytettävien kenttien luettelo"
+    },
+    "messages": {
+        "typeFieldsMap": "Kiinteistötyypeille käytettävissä olevat kentät"
+    }
+}

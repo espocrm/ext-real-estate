@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Napravi nekretninu",
+        "Matching Requests": "Odgovarajući zahtevi",
+        "Locations": "Lokacije"
+    },
+    "fields": {
+        "type": "Tip",
+        "address": "Adresa",
+        "contacts": "Kontakti",
+        "status": "Status",
+        "assignedUser": "Dodeljeni korisnik",
+        "images": "Slike",
+        "sellers": "Prodavci",
+        "square": "Površina",
+        "yearBuilt": "Godina izgradnje",
+        "documents": "Dokumenti",
+        "requestType": "Tip zahteva",
+        "price": "Cena",
+        "priceConverted": "Cena (konvertovana)",
+        "bedroomCount": "Broj spavaćih soba",
+        "bathroomCount": "Broj kupatila",
+        "floor": "Sprat",
+        "floorCount": "Broj spratova",
+        "location": "Lokacija",
+        "matchingRequest": "Odgovarajući zahtev",
+        "number": "Broj",
+        "account": "Kompanija",
+        "addressMap": "Mapa",
+        "matchingRequestCount": "Broj poklapanja",
+        "contactRole": "Uloga"
+    },
+    "type": {
+        "Apartment": "Stan",
+        "Separate House": "Samostalna kuća",
+        "Room": "Soba",
+        "Land Lot": "Plac",
+        "Office": "Kancelarija",
+        "Warehouse": "Magacin",
+        "Retail": "Lokal",
+        "Farm": "Farma"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Stan",
+            "Separate House": "Samostalna kuća",
+            "Office": "Kancelarija",
+            "Warehouse": "Magacin",
+            "Retail": "Lokal",
+            "Farm": "Farma",
+            "Room": "Soba",
+            "Land Lot": "Plac"
+        },
+        "status": {
+            "New": "Nova",
+            "Assigned": "Dodeljena",
+            "In Process": "U procesu",
+            "Completed": "Završena",
+            "Canceled": "Otkazana",
+            "Lost": "Izgubljena"
+        },
+        "requestType": {
+            "Rent": "Izdavanje",
+            "Sale": "Prodaja"
+        }
+    },
+    "links": {
+        "contacts": "Kontakti",
+        "documents": "Dokumenti",
+        "opportunities": "Prilike",
+        "location": "Lokacija",
+        "account": "Kompanija",
+        "matchingRequests": "Odgovarajući zahtevi"
+    },
+    "presetFilters": {
+        "completed": "Završene",
+        "actual": "Aktuelne",
+        "actualRent": "Aktuelne – izdavanje",
+        "actualSale": "Aktuelne – prodaja"
+    }
+}

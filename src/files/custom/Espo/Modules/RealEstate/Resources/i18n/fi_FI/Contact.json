@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Kiinteistöt",
+        "propertyRole": "Rooli"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Vuokranantaja",
+            "Tenant": "Vuokralainen",
+            "Property Manager": "Isännöitsijä",
+            "Requester": "Etsijä"
+        }
+    },
+    "links": {
+        "properties": "Kiinteistöt",
+        "requests": "Hakupyynnöt",
+        "requestsPrimary": "Hakupyynnöt (ensisijainen)"
+    }
+}

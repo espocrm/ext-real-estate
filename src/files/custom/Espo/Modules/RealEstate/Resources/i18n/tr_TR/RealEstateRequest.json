@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Talep Oluştur",
+        "Matching Properties": "Eşleşen Mülkler",
+        "Create Opportunity": "Fırsat Oluştur",
+        "Not Interested": "İlgilenmiyor",
+        "Unset Not Interested": "\"İlgilenmiyor\" İşaretini Kaldır",
+        "Locations": "Konumlar",
+        "Min": "Min.",
+        "Max": "Maks."
+    },
+    "fields": {
+        "status": "Durum",
+        "assignedUser": "Atanmış Kullanıcı",
+        "type": "Tip",
+        "propertyType": "Mülk Türü",
+        "number": "Numara",
+        "contact": "Kişi",
+        "contacts": "Kişiler",
+        "fromPrice": "Min. Fiyat",
+        "toPrice": "Maks. Fiyat",
+        "fromSquare": "Min. Alan",
+        "toSquare": "Maks. Alan",
+        "fromBedroomCount": "Min. Yatak Odası Sayısı",
+        "toBedroomCount": "Maks. Yatak Odası Sayısı",
+        "fromBathroomCount": "Min. Banyo Sayısı",
+        "toBathroomCount": "Maks. Banyo Sayısı",
+        "fromFloor": "Min. Kat",
+        "toFloor": "Maks. Kat",
+        "fromFloorCount": "Min. Kat Sayısı",
+        "toFloorCount": "Maks. Kat Sayısı",
+        "fromPriceConverted": "Min. Fiyat (dönüştürülen)",
+        "toPriceConverted": "Maks. Fiyat (dönüştürülen)",
+        "price": "Fiyat",
+        "bedroomCount": "Yatak Odası Sayısı",
+        "bathroomCount": "Banyo Sayısı",
+        "floor": "Kat",
+        "floorCount": "Kat Sayısı",
+        "square": "Alan",
+        "locations": "Konumlar",
+        "matchingProperty": "Eşleşen Mülk",
+        "yearBuilt": "Yapım Yılı",
+        "fromYearBuilt": "Min. Yapım Yılı",
+        "toYearBuilt": "Maks. Yapım Yılı",
+        "matchingPropertyCount": "Eşleşme Sayısı"
+    },
+    "links": {
+        "contact": "Kişi",
+        "contacts": "Kişiler",
+        "opportunities": "Fırsatlar",
+        "locations": "Konumlar",
+        "matchingProperties": "Eşleşen Mülkler"
+    },
+    "options": {
+        "status": {
+            "New": "Yeni",
+            "Assigned": "Atanmış",
+            "In Process": "İşlemde",
+            "Completed": "Tamamlandı",
+            "Canceled": "İptal edildi",
+            "Lost": "Kaybedildi"
+        },
+        "type": {
+            "Rent": "Kiralık",
+            "Sale": "Satılık"
+        },
+        "propertyType": {
+            "Apartment": "Daire",
+            "Separate House": "Müstakil Ev",
+            "Office": "Ofis",
+            "Warehouse": "Depo",
+            "Retail": "Mağaza",
+            "Farm": "Çiftlik"
+        }
+    },
+    "presetFilters": {
+        "completed": "Tamamlandı",
+        "actual": "Güncel",
+        "actualRent": "Güncel - Kiralık",
+        "actualSale": "Güncel - Satılık"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Kinnisvaraobjekt",
+        "request": "Päring"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Üürileandja",
+            "Tenant": "Üürnik",
+            "Property Manager": "Kinnisvarahaldur"
+        }
+    },
+    "links": {
+        "property": "Kinnisvaraobjekt",
+        "request": "Päring"
+    }
+}

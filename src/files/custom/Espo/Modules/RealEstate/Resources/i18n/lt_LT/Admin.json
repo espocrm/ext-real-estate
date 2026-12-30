@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Sąrašas (NT objektui)",
+        "listForRequest": "Sąrašas (užklausai)"
+    },
+    "labels": {
+        "Real Estate": "Nekilnojamasis turtas",
+        "Locations": "Vietovės",
+        "Property Matching": "NT objektų atitikimas"
+    },
+    "descriptions": {
+        "realEstateSettings": "Nekilnojamojo turto plėtinio parametrai.",
+        "realEstateLocations": "Tvarkyti nekilnojamojo turto vietoves.",
+        "propertyMatching": "Atitikimo konfigūracija."
+    }
+}

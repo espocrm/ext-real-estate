@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "物件マッチングの更新",
+            "SendPropertyMatches": "一致する物件を希望者に送信"
+        }
+    }
+}

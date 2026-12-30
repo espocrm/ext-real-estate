@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Sukurti NT objektą",
+        "Matching Requests": "Atitinkančios užklausos",
+        "Locations": "Vietovės"
+    },
+    "fields": {
+        "type": "Tipas",
+        "address": "Adresas",
+        "contacts": "Kontaktai",
+        "status": "Statusas",
+        "assignedUser": "Priskirtas darbuotojas",
+        "images": "Nuotraukos",
+        "sellers": "Pardavėjai",
+        "square": "Plotas",
+        "yearBuilt": "Statybos metai",
+        "documents": "Dokumentai",
+        "requestType": "Užklausos tipas",
+        "price": "Kaina",
+        "priceConverted": "Kaina (konvertuota)",
+        "bedroomCount": "Miegamųjų skaičius",
+        "bathroomCount": "Vonios kambarių skaičius",
+        "floor": "Aukštas",
+        "floorCount": "Aukštų skaičius",
+        "location": "Vietovė",
+        "matchingRequest": "Atitinkanti užklausa",
+        "number": "Numeris",
+        "account": "Įmonė",
+        "addressMap": "Žemėlapis",
+        "matchingRequestCount": "Atitikmenų skaičius",
+        "contactRole": "Vaidmuo"
+    },
+    "type": {
+        "Apartment": "Butas",
+        "Separate House": "Atskiras namas",
+        "Room": "Kambarys",
+        "Land Lot": "Žemės sklypas",
+        "Office": "Biuras",
+        "Warehouse": "Sandėlis",
+        "Retail": "Prekybos patalpos",
+        "Farm": "Ūkis"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Butas",
+            "Separate House": "Atskiras namas",
+            "Office": "Biuras",
+            "Warehouse": "Sandėlis",
+            "Retail": "Prekybos patalpos",
+            "Farm": "Ūkis",
+            "Room": "Kambarys",
+            "Land Lot": "Žemės sklypas"
+        },
+        "status": {
+            "New": "Naujas",
+            "Assigned": "Priskirtas",
+            "In Process": "Vykdomas",
+            "Completed": "Užbaigtas",
+            "Canceled": "Atšauktas",
+            "Lost": "Prarastas"
+        },
+        "requestType": {
+            "Rent": "Nuoma",
+            "Sale": "Pardavimas"
+        }
+    },
+    "links": {
+        "contacts": "Kontaktai",
+        "documents": "Dokumentai",
+        "opportunities": "Galimybės",
+        "location": "Vietovė",
+        "account": "Įmonė",
+        "matchingRequests": "Atitinkančios užklausos"
+    },
+    "presetFilters": {
+        "completed": "Užbaigti",
+        "actual": "Aktualūs",
+        "actualRent": "Aktualūs – nuoma",
+        "actualSale": "Aktualūs – pardavimas"
+    }
+}

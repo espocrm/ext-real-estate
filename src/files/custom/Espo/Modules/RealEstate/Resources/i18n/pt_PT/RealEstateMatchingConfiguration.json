@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Lista de campos utilizados na correspondência"
+    },
+    "messages": {
+        "typeFieldsMap": "Campos disponíveis por tipo de imóvel"
+    }
+}

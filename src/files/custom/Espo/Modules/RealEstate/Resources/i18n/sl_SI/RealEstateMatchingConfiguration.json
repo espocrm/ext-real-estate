@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Seznam polj, uporabljenih za ujemanje"
+    },
+    "messages": {
+        "typeFieldsMap": "Polja, ki so na voljo za vrste nepremičnin"
+    }
+}

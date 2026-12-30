@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "properties": "Inmuebles"
+    },
+    "links": {
+        "properties": "Inmuebles"
+    }
+}

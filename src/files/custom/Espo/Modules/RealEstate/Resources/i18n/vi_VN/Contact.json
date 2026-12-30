@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Bất động sản",
+        "propertyRole": "Vai trò"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Chủ nhà",
+            "Tenant": "Người thuê",
+            "Property Manager": "Người quản lý bất động sản",
+            "Requester": "Người yêu cầu"
+        }
+    },
+    "links": {
+        "properties": "Bất động sản",
+        "requests": "Yêu cầu",
+        "requestsPrimary": "Yêu cầu (liên hệ chính)"
+    }
+}

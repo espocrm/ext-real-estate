@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "创建区域"
+    },
+    "fields": {
+        "address": "地址"
+    },
+    "tooltips": {
+        "address": "指定此区域后，该地址将自动填入房源的地址字段。不需要的地址字段请留空。"
+    }
+}

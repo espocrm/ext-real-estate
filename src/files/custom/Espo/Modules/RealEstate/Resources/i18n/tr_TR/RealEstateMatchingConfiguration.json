@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Eşleştirme için kullanılan alanların listesi"
+    },
+    "messages": {
+        "typeFieldsMap": "Mülk türleri için kullanılabilir alanlar"
+    }
+}

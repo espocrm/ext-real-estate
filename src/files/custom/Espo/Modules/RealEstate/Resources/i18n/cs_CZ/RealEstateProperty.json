@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Vytvořit nemovitost",
+        "Matching Requests": "Odpovídající poptávky",
+        "Locations": "Lokality"
+    },
+    "fields": {
+        "type": "Typ",
+        "address": "Adresa",
+        "contacts": "Kontakty",
+        "status": "Stav",
+        "assignedUser": "Přiřazený uživatel",
+        "images": "Obrázky",
+        "sellers": "Prodávající",
+        "square": "Plocha",
+        "yearBuilt": "Rok výstavby",
+        "documents": "Dokumenty",
+        "requestType": "Typ poptávky",
+        "price": "Cena",
+        "priceConverted": "Cena (konvertováno)",
+        "bedroomCount": "Počet ložnic",
+        "bathroomCount": "Počet koupelen",
+        "floor": "Podlaží",
+        "floorCount": "Počet podlaží",
+        "location": "Lokalita",
+        "matchingRequest": "Odpovídající poptávka",
+        "number": "Číslo",
+        "account": "Organizace",
+        "addressMap": "Mapa",
+        "matchingRequestCount": "Počet shod",
+        "contactRole": "Role"
+    },
+    "type": {
+        "Apartment": "Byt",
+        "Separate House": "Samostatný dům",
+        "Room": "Pokoj",
+        "Land Lot": "Pozemek",
+        "Office": "Kancelář",
+        "Warehouse": "Sklad",
+        "Retail": "Obchodní prostor",
+        "Farm": "Farma"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Byt",
+            "Separate House": "Samostatný dům",
+            "Office": "Kancelář",
+            "Warehouse": "Sklad",
+            "Retail": "Obchodní prostor",
+            "Farm": "Farma",
+            "Room": "Pokoj",
+            "Land Lot": "Pozemek"
+        },
+        "status": {
+            "New": "Nová",
+            "Assigned": "Přiřazená",
+            "In Process": "V procesu",
+            "Completed": "Dokončená",
+            "Canceled": "Zrušená",
+            "Lost": "Ztracená"
+        },
+        "requestType": {
+            "Rent": "Pronájem",
+            "Sale": "Prodej"
+        }
+    },
+    "links": {
+        "contacts": "Kontakty",
+        "documents": "Dokumenty",
+        "opportunities": "Obchodní příležitosti",
+        "location": "Lokalita",
+        "account": "Organizace",
+        "matchingRequests": "Odpovídající poptávky"
+    },
+    "presetFilters": {
+        "completed": "Dokončené",
+        "actual": "Aktuální",
+        "actualRent": "Aktuální – pronájem",
+        "actualSale": "Aktuální – prodej"
+    }
+}

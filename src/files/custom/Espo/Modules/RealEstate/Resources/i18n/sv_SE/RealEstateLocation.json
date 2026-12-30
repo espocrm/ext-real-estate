@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Skapa område"
+    },
+    "fields": {
+        "address": "Adress"
+    },
+    "tooltips": {
+        "address": "Den här adressen infogas i fastighetens adressfält när du anger detta område. Lämna adressfält som inte behövs tomma."
+    }
+}

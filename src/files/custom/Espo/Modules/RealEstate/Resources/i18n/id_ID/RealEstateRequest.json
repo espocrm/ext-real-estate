@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Buat Permintaan",
+        "Matching Properties": "Properti yang Cocok",
+        "Create Opportunity": "Buat Peluang",
+        "Not Interested": "Tidak Tertarik",
+        "Unset Not Interested": "Batalkan \"Tidak Tertarik\"",
+        "Locations": "Lokasi",
+        "Min": "Min.",
+        "Max": "Maks."
+    },
+    "fields": {
+        "status": "Status",
+        "assignedUser": "Pengguna yang Ditugaskan",
+        "type": "Jenis",
+        "propertyType": "Jenis Properti",
+        "number": "Nomor",
+        "contact": "Kontak",
+        "contacts": "Kontak",
+        "fromPrice": "Harga Min.",
+        "toPrice": "Harga Maks.",
+        "fromSquare": "Luas Min.",
+        "toSquare": "Luas Maks.",
+        "fromBedroomCount": "Jumlah Kamar Tidur Min.",
+        "toBedroomCount": "Jumlah Kamar Tidur Maks.",
+        "fromBathroomCount": "Jumlah Kamar Mandi Min.",
+        "toBathroomCount": "Jumlah Kamar Mandi Maks.",
+        "fromFloor": "Lantai Min.",
+        "toFloor": "Lantai Maks.",
+        "fromFloorCount": "Jumlah Lantai Min.",
+        "toFloorCount": "Jumlah Lantai Maks.",
+        "fromPriceConverted": "Harga Min. (dikonversi)",
+        "toPriceConverted": "Harga Maks. (dikonversi)",
+        "price": "Harga",
+        "bedroomCount": "Jumlah Kamar Tidur",
+        "bathroomCount": "Jumlah Kamar Mandi",
+        "floor": "Lantai",
+        "floorCount": "Jumlah Lantai",
+        "square": "Luas",
+        "locations": "Lokasi",
+        "matchingProperty": "Properti yang Cocok",
+        "yearBuilt": "Tahun Dibangun",
+        "fromYearBuilt": "Tahun Dibangun Min.",
+        "toYearBuilt": "Tahun Dibangun Maks.",
+        "matchingPropertyCount": "Jumlah Kecocokan"
+    },
+    "links": {
+        "contact": "Kontak",
+        "contacts": "Kontak",
+        "opportunities": "Peluang",
+        "locations": "Lokasi",
+        "matchingProperties": "Properti yang Cocok"
+    },
+    "options": {
+        "status": {
+            "New": "Baru",
+            "Assigned": "Ditugaskan",
+            "In Process": "Dalam Proses",
+            "Completed": "Selesai",
+            "Canceled": "Dibatalkan",
+            "Lost": "Kalah"
+        },
+        "type": {
+            "Rent": "Sewa",
+            "Sale": "Jual"
+        },
+        "propertyType": {
+            "Apartment": "Apartemen",
+            "Separate House": "Rumah Tapak",
+            "Office": "Kantor",
+            "Warehouse": "Gudang",
+            "Retail": "Ruang Ritel",
+            "Farm": "Lahan Pertanian"
+        }
+    },
+    "presetFilters": {
+        "completed": "Selesai",
+        "actual": "Aktif",
+        "actualRent": "Aktif - Sewa",
+        "actualSale": "Aktif - Jual"
+    }
+}

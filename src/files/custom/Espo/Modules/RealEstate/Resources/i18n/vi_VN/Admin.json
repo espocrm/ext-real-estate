@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Danh sách (cho bất động sản)",
+        "listForRequest": "Danh sách (cho yêu cầu)"
+    },
+    "labels": {
+        "Real Estate": "Bất động sản",
+        "Locations": "Khu vực",
+        "Property Matching": "Đối chiếu bất động sản"
+    },
+    "descriptions": {
+        "realEstateSettings": "Tham số của tiện ích mở rộng Bất động sản.",
+        "realEstateLocations": "Quản lý khu vực cho Bất động sản.",
+        "propertyMatching": "Cấu hình đối chiếu."
+    }
+}

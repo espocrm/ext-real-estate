@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Liste (Mülk için)",
+        "listForRequest": "Liste (Talep için)"
+    },
+    "labels": {
+        "Real Estate": "Gayrimenkul",
+        "Locations": "Konumlar",
+        "Property Matching": "Mülk Eşleştirme"
+    },
+    "descriptions": {
+        "realEstateSettings": "Gayrimenkul eklentisinin parametreleri.",
+        "realEstateLocations": "Gayrimenkul konumlarını yönetin.",
+        "propertyMatching": "Eşleştirme yapılandırması."
+    }
+}

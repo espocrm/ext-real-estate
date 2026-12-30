@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Comissão Padrão de Venda (%)",
+        "rentMarkup": "Comissão Padrão de Aluguel (%)",
+        "realEstateEmailSending": "Enviar e-mail aos solicitantes sobre imóveis correspondentes",
+        "realEstatePropertyTemplate": "Template de E-mail para Imóvel",
+        "realEstateEmailSendingAssignedUserCc": "Adicionar usuário designado em CC"
+    }
+}

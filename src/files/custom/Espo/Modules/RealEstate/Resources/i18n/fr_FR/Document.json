@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "properties": "Biens"
-  },
-  "links": {
-    "properties": "Biens"
-  }
+    "fields": {
+        "properties": "Biens"
+    },
+    "links": {
+        "properties": "Biens"
+    }
 }

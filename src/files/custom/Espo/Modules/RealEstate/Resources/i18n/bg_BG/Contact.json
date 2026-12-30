@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Имоти",
+        "propertyRole": "Роля"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Наемодател",
+            "Tenant": "Наемател",
+            "Property Manager": "Управител на имота",
+            "Requester": "Заявител"
+        }
+    },
+    "links": {
+        "properties": "Имоти",
+        "requests": "Заявки",
+        "requestsPrimary": "Заявки (основен контакт)"
+    }
+}

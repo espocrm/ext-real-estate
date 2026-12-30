@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "צור בקשה",
+        "Matching Properties": "נכסים תואמים",
+        "Create Opportunity": "צור הזדמנות",
+        "Not Interested": "לא מעוניין",
+        "Unset Not Interested": "בטל \"לא מעוניין\"",
+        "Locations": "מיקומים",
+        "Min": "מינימום",
+        "Max": "מקסימום"
+    },
+    "fields": {
+        "status": "סטטוס",
+        "assignedUser": "משתמש מוקצה",
+        "type": "סוג",
+        "propertyType": "סוג נכס",
+        "number": "מספר",
+        "contact": "איש קשר",
+        "contacts": "אנשי קשר",
+        "fromPrice": "מחיר - מינימום",
+        "toPrice": "מחיר - מקסימום",
+        "fromSquare": "שטח - מינימום",
+        "toSquare": "שטח - מקסימום",
+        "fromBedroomCount": "מספר חדרי שינה - מינימום",
+        "toBedroomCount": "מספר חדרי שינה - מקסימום",
+        "fromBathroomCount": "מספר חדרי רחצה - מינימום",
+        "toBathroomCount": "מספר חדרי רחצה - מקסימום",
+        "fromFloor": "קומה - מינימום",
+        "toFloor": "קומה - מקסימום",
+        "fromFloorCount": "מספר קומות - מינימום",
+        "toFloorCount": "מספר קומות - מקסימום",
+        "fromPriceConverted": "מחיר - מינימום (מומר)",
+        "toPriceConverted": "מחיר - מקסימום (מומר)",
+        "price": "מחיר",
+        "bedroomCount": "מספר חדרי שינה",
+        "bathroomCount": "מספר חדרי רחצה",
+        "floor": "קומה",
+        "floorCount": "מספר קומות",
+        "square": "שטח",
+        "locations": "מיקומים",
+        "matchingProperty": "נכס תואם",
+        "yearBuilt": "שנת בנייה",
+        "fromYearBuilt": "שנת בנייה - מינימום",
+        "toYearBuilt": "שנת בנייה - מקסימום",
+        "matchingPropertyCount": "מספר התאמות"
+    },
+    "links": {
+        "contact": "איש קשר",
+        "contacts": "אנשי קשר",
+        "opportunities": "הזדמנויות",
+        "locations": "מיקומים",
+        "matchingProperties": "נכסים תואמים"
+    },
+    "options": {
+        "status": {
+            "New": "חדשה",
+            "Assigned": "הוקצתה",
+            "In Process": "בתהליך",
+            "Completed": "הושלמה",
+            "Canceled": "בוטלה",
+            "Lost": "אבדה"
+        },
+        "type": {
+            "Rent": "השכרה",
+            "Sale": "מכירה"
+        },
+        "propertyType": {
+            "Apartment": "דירה",
+            "Separate House": "בית פרטי",
+            "Office": "משרד",
+            "Warehouse": "מחסן",
+            "Retail": "שטח מסחרי",
+            "Farm": "חווה"
+        }
+    },
+    "presetFilters": {
+        "completed": "הושלמו",
+        "actual": "פעילות",
+        "actualRent": "פעילות - השכרה",
+        "actualSale": "פעילות - מכירה"
+    }
+}

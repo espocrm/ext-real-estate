@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Δημιουργία Αιτήματος",
+        "Matching Properties": "Αντίστοιχα Ακίνητα",
+        "Create Opportunity": "Δημιουργία Ευκαιρίας Πώλησης",
+        "Not Interested": "Δεν ενδιαφέρεται",
+        "Unset Not Interested": "Αναίρεση «Δεν ενδιαφέρεται»",
+        "Locations": "Περιοχές",
+        "Min": "Ελάχ.",
+        "Max": "Μέγ."
+    },
+    "fields": {
+        "status": "Κατάσταση",
+        "assignedUser": "Ανατεθειμένος Χρήστης",
+        "type": "Τύπος",
+        "propertyType": "Τύπος Ακινήτου",
+        "number": "Αριθμός",
+        "contact": "Επαφή",
+        "contacts": "Επαφές",
+        "fromPrice": "Τιμή (ελάχ.)",
+        "toPrice": "Τιμή (μέγ.)",
+        "fromSquare": "Εμβαδόν (ελάχ.)",
+        "toSquare": "Εμβαδόν (μέγ.)",
+        "fromBedroomCount": "Αριθμός Υπνοδωματίων (ελάχ.)",
+        "toBedroomCount": "Αριθμός Υπνοδωματίων (μέγ.)",
+        "fromBathroomCount": "Αριθμός Μπάνιων (ελάχ.)",
+        "toBathroomCount": "Αριθμός Μπάνιων (μέγ.)",
+        "fromFloor": "Όροφος (ελάχ.)",
+        "toFloor": "Όροφος (μέγ.)",
+        "fromFloorCount": "Αριθμός Ορόφων (ελάχ.)",
+        "toFloorCount": "Αριθμός Ορόφων (μέγ.)",
+        "fromPriceConverted": "Τιμή (με μετατροπή, ελάχ.)",
+        "toPriceConverted": "Τιμή (με μετατροπή, μέγ.)",
+        "price": "Τιμή",
+        "bedroomCount": "Αριθμός Υπνοδωματίων",
+        "bathroomCount": "Αριθμός Μπάνιων",
+        "floor": "Όροφος",
+        "floorCount": "Αριθμός Ορόφων",
+        "square": "Εμβαδόν",
+        "locations": "Περιοχές",
+        "matchingProperty": "Αντίστοιχο Ακίνητο",
+        "yearBuilt": "Έτος Κατασκευής",
+        "fromYearBuilt": "Έτος Κατασκευής (ελάχ.)",
+        "toYearBuilt": "Έτος Κατασκευής (μέγ.)",
+        "matchingPropertyCount": "Πλήθος Αντιστοιχιών"
+    },
+    "links": {
+        "contact": "Επαφή",
+        "contacts": "Επαφές",
+        "opportunities": "Ευκαιρίες",
+        "locations": "Περιοχές",
+        "matchingProperties": "Αντίστοιχα Ακίνητα"
+    },
+    "options": {
+        "status": {
+            "New": "Νέο",
+            "Assigned": "Σε ανάθεση",
+            "In Process": "Σε Εξέλιξη",
+            "Completed": "Ολοκληρώθηκε",
+            "Canceled": "Ακυρώθηκε",
+            "Lost": "Χάθηκε"
+        },
+        "type": {
+            "Rent": "Ενοικίαση",
+            "Sale": "Πώληση"
+        },
+        "propertyType": {
+            "Apartment": "Διαμέρισμα",
+            "Separate House": "Μονοκατοικία",
+            "Office": "Γραφείο",
+            "Warehouse": "Αποθήκη",
+            "Retail": "Κατάστημα",
+            "Farm": "Αγρόκτημα"
+        }
+    },
+    "presetFilters": {
+        "completed": "Ολοκληρωμένα",
+        "actual": "Ενεργά",
+        "actualRent": "Ενεργά – Ενοικίαση",
+        "actualSale": "Ενεργά – Πώληση"
+    }
+}

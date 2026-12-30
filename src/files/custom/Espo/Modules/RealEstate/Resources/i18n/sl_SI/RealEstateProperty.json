@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Ustvarite nepremičnino",
+        "Matching Requests": "Ustrezna povpraševanja",
+        "Locations": "Lokacije"
+    },
+    "fields": {
+        "type": "Vrsta",
+        "address": "Naslov",
+        "contacts": "Kontakti",
+        "status": "Stanje",
+        "assignedUser": "Dodeljeni uporabnik",
+        "images": "Slike",
+        "sellers": "Prodajalci",
+        "square": "Površina",
+        "yearBuilt": "Leto gradnje",
+        "documents": "Dokumenti",
+        "requestType": "Vrsta povpraševanja",
+        "price": "Cena",
+        "priceConverted": "Cena (pretvorjena)",
+        "bedroomCount": "Število spalnic",
+        "bathroomCount": "Število kopalnic",
+        "floor": "Nadstropje",
+        "floorCount": "Število nadstropij",
+        "location": "Lokacija",
+        "matchingRequest": "Ustrezno povpraševanje",
+        "number": "Številka",
+        "account": "Podjetje",
+        "addressMap": "Zemljevid",
+        "matchingRequestCount": "Število ujemanj",
+        "contactRole": "Vloga"
+    },
+    "type": {
+        "Apartment": "Stanovanje",
+        "Separate House": "Samostojna hiša",
+        "Room": "Soba",
+        "Land Lot": "Zemljišče",
+        "Office": "Pisarna",
+        "Warehouse": "Skladišče",
+        "Retail": "Trgovski prostor",
+        "Farm": "Kmetija"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Stanovanje",
+            "Separate House": "Samostojna hiša",
+            "Office": "Pisarna",
+            "Warehouse": "Skladišče",
+            "Retail": "Trgovski prostor",
+            "Farm": "Kmetija",
+            "Room": "Soba",
+            "Land Lot": "Zemljišče"
+        },
+        "status": {
+            "New": "Novo",
+            "Assigned": "Dodeljeno",
+            "In Process": "V teku",
+            "Completed": "Dokončano",
+            "Canceled": "Preklicano",
+            "Lost": "Izgubljeno"
+        },
+        "requestType": {
+            "Rent": "Najem",
+            "Sale": "Prodaja"
+        }
+    },
+    "links": {
+        "contacts": "Kontakti",
+        "documents": "Dokumenti",
+        "opportunities": "Priložnosti",
+        "location": "Lokacija",
+        "account": "Podjetje",
+        "matchingRequests": "Ustrezna povpraševanja"
+    },
+    "presetFilters": {
+        "completed": "Dokončano",
+        "actual": "Aktualno",
+        "actualRent": "Aktualno – najem",
+        "actualSale": "Aktualno – prodaja"
+    }
+}

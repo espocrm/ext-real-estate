@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Lista (ingatlanhoz)",
+        "listForRequest": "Lista (igényhez)"
+    },
+    "labels": {
+        "Real Estate": "Ingatlan",
+        "Locations": "Helyszínek",
+        "Property Matching": "Ingatlanok egyeztetése"
+    },
+    "descriptions": {
+        "realEstateSettings": "Az ingatlanbővítmény paraméterei.",
+        "realEstateLocations": "Ingatlanhelyszínek kezelése.",
+        "propertyMatching": "Az egyeztetés beállításai."
+    }
+}

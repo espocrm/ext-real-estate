@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Liste over felt som brukes til matching"
+    },
+    "messages": {
+        "typeFieldsMap": "Tilgjengelige felt for eiendomstyper"
+    }
+}

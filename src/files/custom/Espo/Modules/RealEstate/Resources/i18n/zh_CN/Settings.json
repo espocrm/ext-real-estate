@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "出售默认佣金 (%)",
+        "rentMarkup": "出租默认佣金 (%)",
+        "realEstateEmailSending": "通过电子邮件向需求方通知匹配的房源",
+        "realEstatePropertyTemplate": "房源邮件模板",
+        "realEstateEmailSendingAssignedUserCc": "将已指派用户添加到抄送"
+    }
+}

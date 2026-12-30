@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Loo päring",
+        "Matching Properties": "Sobivad kinnisvaraobjektid",
+        "Create Opportunity": "Loo müügivõimalus",
+        "Not Interested": "Pole huvitatud",
+        "Unset Not Interested": "Eemalda märge „Pole huvitatud“",
+        "Locations": "Asukohad",
+        "Min": "Min",
+        "Max": "Max"
+    },
+    "fields": {
+        "status": "Olek",
+        "assignedUser": "Vastutaja",
+        "type": "Tüüp",
+        "propertyType": "Kinnisvara tüüp",
+        "number": "Number",
+        "contact": "Kontakt",
+        "contacts": "Kontaktid",
+        "fromPrice": "Min hind",
+        "toPrice": "Max hind",
+        "fromSquare": "Min pindala",
+        "toSquare": "Max pindala",
+        "fromBedroomCount": "Min magamistubade arv",
+        "toBedroomCount": "Max magamistubade arv",
+        "fromBathroomCount": "Min vannitubade arv",
+        "toBathroomCount": "Max vannitubade arv",
+        "fromFloor": "Min korrus",
+        "toFloor": "Max korrus",
+        "fromFloorCount": "Min korruste arv",
+        "toFloorCount": "Max korruste arv",
+        "fromPriceConverted": "Min hind (teisendatud)",
+        "toPriceConverted": "Max hind (teisendatud)",
+        "price": "Hind",
+        "bedroomCount": "Magamistubade arv",
+        "bathroomCount": "Vannitubade arv",
+        "floor": "Korrus",
+        "floorCount": "Korruste arv",
+        "square": "Pindala",
+        "locations": "Asukohad",
+        "matchingProperty": "Sobiv kinnisvaraobjekt",
+        "yearBuilt": "Ehitusaasta",
+        "fromYearBuilt": "Min ehitusaasta",
+        "toYearBuilt": "Max ehitusaasta",
+        "matchingPropertyCount": "Vastete arv"
+    },
+    "links": {
+        "contact": "Kontakt",
+        "contacts": "Kontaktid",
+        "opportunities": "Müügivõimalused",
+        "locations": "Asukohad",
+        "matchingProperties": "Sobivad kinnisvaraobjektid"
+    },
+    "options": {
+        "status": {
+            "New": "Uus",
+            "Assigned": "Määratud",
+            "In Process": "Töötlemisel",
+            "Completed": "Lõpetatud",
+            "Canceled": "Tühistatud",
+            "Lost": "Kaotatud"
+        },
+        "type": {
+            "Rent": "Üür",
+            "Sale": "Müük"
+        },
+        "propertyType": {
+            "Apartment": "Korter",
+            "Separate House": "Eramu",
+            "Office": "Kontor",
+            "Warehouse": "Ladu",
+            "Retail": "Kaubanduspind",
+            "Farm": "Talu"
+        }
+    },
+    "presetFilters": {
+        "completed": "Lõpetatud",
+        "actual": "Aktuaalsed",
+        "actualRent": "Aktuaalsed – üür",
+        "actualSale": "Aktuaalsed – müük"
+    }
+}

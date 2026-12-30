@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "ค่าคอมมิชชันเริ่มต้นสำหรับการขาย (%)",
+        "rentMarkup": "ค่าคอมมิชชันเริ่มต้นสำหรับการเช่า (%)",
+        "realEstateEmailSending": "ส่งอีเมลถึงผู้ยื่นคำขอเกี่ยวกับทรัพย์สินที่ตรงกัน",
+        "realEstatePropertyTemplate": "เทมเพลตอีเมลสำหรับทรัพย์สิน",
+        "realEstateEmailSendingAssignedUserCc": "เพิ่มผู้ใช้ที่ได้รับมอบหมายใน CC"
+    }
+}

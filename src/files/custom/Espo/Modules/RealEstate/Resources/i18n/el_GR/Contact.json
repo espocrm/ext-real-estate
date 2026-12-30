@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Ακίνητα",
+        "propertyRole": "Ρόλος"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Ιδιοκτήτης",
+            "Tenant": "Ενοικιαστής",
+            "Property Manager": "Διαχειριστής Ακινήτου",
+            "Requester": "Ενδιαφερόμενος"
+        }
+    },
+    "links": {
+        "properties": "Ακίνητα",
+        "requests": "Αιτήματα",
+        "requestsPrimary": "Αιτήματα (Κύρια Επαφή)"
+    }
+}

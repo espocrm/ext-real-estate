@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "NT objektas",
+        "RealEstateRequest": "Užklausa",
+        "RealEstateLocation": "Vietovė"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "NT objektai",
+        "RealEstateRequest": "Užklausos",
+        "RealEstateLocation": "Vietovės"
+    },
+    "dashlets": {
+        "Properties": "Mano NT objektai",
+        "Requests": "Mano užklausos"
+    }
+}

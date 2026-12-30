@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "物件",
+        "RealEstateRequest": "希望条件",
+        "RealEstateLocation": "エリア"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "物件",
+        "RealEstateRequest": "希望条件",
+        "RealEstateLocation": "エリア"
+    },
+    "dashlets": {
+        "Properties": "自分の物件",
+        "Requests": "自分の希望条件"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Listă (pentru proprietate)",
+        "listForRequest": "Listă (pentru cerere)"
+    },
+    "labels": {
+        "Real Estate": "Imobiliare",
+        "Locations": "Locații",
+        "Property Matching": "Potrivirea proprietăților"
+    },
+    "descriptions": {
+        "realEstateSettings": "Parametrii extensiei Imobiliare.",
+        "realEstateLocations": "Gestionează locațiile pentru Imobiliare.",
+        "propertyMatching": "Configurarea potrivirii."
+    }
+}

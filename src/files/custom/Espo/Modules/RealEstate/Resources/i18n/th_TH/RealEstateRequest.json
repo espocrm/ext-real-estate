@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "สร้างคำขอ",
+        "Matching Properties": "ทรัพย์สินที่ตรงกัน",
+        "Create Opportunity": "สร้างโอกาส",
+        "Not Interested": "ไม่สนใจ",
+        "Unset Not Interested": "ยกเลิก \"ไม่สนใจ\"",
+        "Locations": "ทำเล",
+        "Min": "ต่ำสุด",
+        "Max": "สูงสุด"
+    },
+    "fields": {
+        "status": "สถานะ",
+        "assignedUser": "ผู้ใช้ที่ได้รับมอบหมาย",
+        "type": "ประเภท",
+        "propertyType": "ประเภททรัพย์สิน",
+        "number": "หมายเลข",
+        "contact": "ผู้ติดต่อ",
+        "contacts": "ผู้ติดต่อ",
+        "fromPrice": "ราคาต่ำสุด",
+        "toPrice": "ราคาสูงสุด",
+        "fromSquare": "พื้นที่ต่ำสุด",
+        "toSquare": "พื้นที่สูงสุด",
+        "fromBedroomCount": "จำนวนห้องนอนต่ำสุด",
+        "toBedroomCount": "จำนวนห้องนอนสูงสุด",
+        "fromBathroomCount": "จำนวนห้องน้ำต่ำสุด",
+        "toBathroomCount": "จำนวนห้องน้ำสูงสุด",
+        "fromFloor": "ชั้นต่ำสุด",
+        "toFloor": "ชั้นสูงสุด",
+        "fromFloorCount": "จำนวนชั้นต่ำสุด",
+        "toFloorCount": "จำนวนชั้นสูงสุด",
+        "fromPriceConverted": "ราคาต่ำสุด (แปลงแล้ว)",
+        "toPriceConverted": "ราคาสูงสุด (แปลงแล้ว)",
+        "price": "ราคา",
+        "bedroomCount": "จำนวนห้องนอน",
+        "bathroomCount": "จำนวนห้องน้ำ",
+        "floor": "ชั้น",
+        "floorCount": "จำนวนชั้น",
+        "square": "พื้นที่",
+        "locations": "ทำเล",
+        "matchingProperty": "ทรัพย์สินที่ตรงกัน",
+        "yearBuilt": "ปีที่สร้าง",
+        "fromYearBuilt": "ปีที่สร้างต่ำสุด",
+        "toYearBuilt": "ปีที่สร้างสูงสุด",
+        "matchingPropertyCount": "จำนวนที่ตรงกัน"
+    },
+    "links": {
+        "contact": "ผู้ติดต่อ",
+        "contacts": "ผู้ติดต่อ",
+        "opportunities": "โอกาส",
+        "locations": "ทำเล",
+        "matchingProperties": "ทรัพย์สินที่ตรงกัน"
+    },
+    "options": {
+        "status": {
+            "New": "ใหม่",
+            "Assigned": "มอบหมายแล้ว",
+            "In Process": "กำลังดำเนินการ",
+            "Completed": "เสร็จเรียบร้อย",
+            "Canceled": "ยกเลิก",
+            "Lost": "ไม่สำเร็จ"
+        },
+        "type": {
+            "Rent": "เช่า",
+            "Sale": "ขาย"
+        },
+        "propertyType": {
+            "Apartment": "อพาร์ตเมนต์",
+            "Separate House": "บ้านเดี่ยว",
+            "Office": "สำนักงาน",
+            "Warehouse": "คลังสินค้า",
+            "Retail": "ร้านค้า",
+            "Farm": "ฟาร์ม"
+        }
+    },
+    "presetFilters": {
+        "completed": "เสร็จเรียบร้อย",
+        "actual": "เปิดอยู่",
+        "actualRent": "เปิดอยู่ - เช่า",
+        "actualSale": "เปิดอยู่ - ขาย"
+    }
+}

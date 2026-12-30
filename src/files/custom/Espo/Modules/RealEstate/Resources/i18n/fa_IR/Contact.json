@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "املاک",
+        "propertyRole": "نقش"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "موجر",
+            "Tenant": "مستأجر",
+            "Property Manager": "مدیر ملک",
+            "Requester": "متقاضی"
+        }
+    },
+    "links": {
+        "properties": "املاک",
+        "requests": "درخواست‌ها",
+        "requestsPrimary": "درخواست‌ها (مخاطب اصلی)"
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "NT objektų atitikimo atnaujinimas",
+            "SendPropertyMatches": "Siųsti atitinkančius NT objektus užklausų teikėjams"
+        }
+    }
+}

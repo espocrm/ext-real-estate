@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "عقار",
+        "request": "طلب"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "المؤجر",
+            "Tenant": "المستأجر",
+            "Property Manager": "مدير العقار"
+        }
+    },
+    "links": {
+        "property": "عقار",
+        "request": "طلب"
+    }
+}

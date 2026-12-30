@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Creează locație"
+    },
+    "fields": {
+        "address": "Adresă"
+    },
+    "tooltips": {
+        "address": "Această adresă va fi introdusă în câmpul de adresă al proprietății după ce specificați această locație. Lăsați goale câmpurile de adresă care nu sunt necesare."
+    }
+}

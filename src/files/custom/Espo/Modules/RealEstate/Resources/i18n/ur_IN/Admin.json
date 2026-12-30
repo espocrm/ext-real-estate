@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "فہرست (جائیداد کے لیے)",
+        "listForRequest": "فہرست (درخواست کے لیے)"
+    },
+    "labels": {
+        "Real Estate": "رئیل اسٹیٹ",
+        "Locations": "مقامات",
+        "Property Matching": "جائیداد کی مماثلت"
+    },
+    "descriptions": {
+        "realEstateSettings": "رئیل اسٹیٹ ایکسٹینشن کے پیرامیٹرز۔",
+        "realEstateLocations": "رئیل اسٹیٹ کے مقامات کا نظم کریں۔",
+        "propertyMatching": "مماثلت کی ترتیب۔"
+    }
+}

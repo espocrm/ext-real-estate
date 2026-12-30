@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "جائیداد",
+        "request": "درخواست"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "مالک مکان",
+            "Tenant": "کرایہ دار",
+            "Property Manager": "جائیداد کا منتظم"
+        }
+    },
+    "links": {
+        "property": "جائیداد",
+        "request": "درخواست"
+    }
+}

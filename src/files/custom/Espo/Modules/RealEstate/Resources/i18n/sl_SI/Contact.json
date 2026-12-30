@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Nepremičnine",
+        "propertyRole": "Vloga"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Najemodajalec",
+            "Tenant": "Najemnik",
+            "Property Manager": "Upravitelj nepremičnine",
+            "Requester": "Povpraševalec"
+        }
+    },
+    "links": {
+        "properties": "Nepremičnine",
+        "requests": "Povpraševanja",
+        "requestsPrimary": "Povpraševanja (glavni kontakt)"
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "매칭에 사용되는 필드 목록"
+    },
+    "messages": {
+        "typeFieldsMap": "매물 유형별 사용 가능한 필드"
+    }
+}

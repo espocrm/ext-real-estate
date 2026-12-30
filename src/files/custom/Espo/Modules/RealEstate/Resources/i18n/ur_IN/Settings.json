@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "فروخت کے لیے طے شدہ کمیشن (%)",
+        "rentMarkup": "کرایہ کے لیے طے شدہ کمیشن (%)",
+        "realEstateEmailSending": "درخواست گزاروں کو مماثل جائیدادوں کے بارے میں ای میل کریں",
+        "realEstatePropertyTemplate": "جائیداد کے لیے ای میل ٹیمپلیٹ",
+        "realEstateEmailSendingAssignedUserCc": "تفویض کردہ صارف کو سی سی میں شامل کریں"
+    }
+}

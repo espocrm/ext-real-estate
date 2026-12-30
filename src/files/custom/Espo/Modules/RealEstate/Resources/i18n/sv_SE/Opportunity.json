@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Fastighet",
+        "request": "Förfrågan"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Hyresvärd",
+            "Tenant": "Hyresgäst",
+            "Property Manager": "Fastighetsförvaltare"
+        }
+    },
+    "links": {
+        "property": "Fastighet",
+        "request": "Förfrågan"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Nekretnina",
+        "RealEstateRequest": "Zahtev",
+        "RealEstateLocation": "Lokacija"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Nekretnine",
+        "RealEstateRequest": "Zahtevi",
+        "RealEstateLocation": "Lokacije"
+    },
+    "dashlets": {
+        "Properties": "Moje nekretnine",
+        "Requests": "Moji zahtevi"
+    }
+}

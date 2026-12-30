@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Λίστα (για Ακίνητο)",
+        "listForRequest": "Λίστα (για Αίτημα)"
+    },
+    "labels": {
+        "Real Estate": "Ακίνητα",
+        "Locations": "Περιοχές",
+        "Property Matching": "Αντιστοίχιση Ακινήτων"
+    },
+    "descriptions": {
+        "realEstateSettings": "Παράμετροι για την επέκταση ακινήτων.",
+        "realEstateLocations": "Διαχείριση περιοχών για ακίνητα.",
+        "propertyMatching": "Ρυθμίσεις αντιστοίχισης."
+    }
+}

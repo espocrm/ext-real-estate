@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "物件を作成",
+        "Matching Requests": "一致する希望条件",
+        "Locations": "エリア"
+    },
+    "fields": {
+        "type": "タイプ",
+        "address": "住所",
+        "contacts": "連絡先",
+        "status": "状態",
+        "assignedUser": "割り当てられたユーザー",
+        "images": "画像",
+        "sellers": "売主",
+        "square": "面積",
+        "yearBuilt": "築年",
+        "documents": "ドキュメント",
+        "requestType": "希望条件タイプ",
+        "price": "価格",
+        "priceConverted": "価格（換算後）",
+        "bedroomCount": "寝室数",
+        "bathroomCount": "浴室数",
+        "floor": "所在階",
+        "floorCount": "階数",
+        "location": "エリア",
+        "matchingRequest": "一致する希望条件",
+        "number": "番号",
+        "account": "アカウント",
+        "addressMap": "地図",
+        "matchingRequestCount": "一致件数",
+        "contactRole": "役割"
+    },
+    "type": {
+        "Apartment": "マンション・アパート",
+        "Separate House": "一戸建て",
+        "Room": "部屋",
+        "Land Lot": "土地",
+        "Office": "オフィス",
+        "Warehouse": "倉庫",
+        "Retail": "店舗",
+        "Farm": "農場"
+    },
+    "options": {
+        "type": {
+            "Apartment": "マンション・アパート",
+            "Separate House": "一戸建て",
+            "Office": "オフィス",
+            "Warehouse": "倉庫",
+            "Retail": "店舗",
+            "Farm": "農場",
+            "Room": "部屋",
+            "Land Lot": "土地"
+        },
+        "status": {
+            "New": "新規",
+            "Assigned": "割り当て済み",
+            "In Process": "処理中",
+            "Completed": "完了",
+            "Canceled": "キャンセル",
+            "Lost": "失注"
+        },
+        "requestType": {
+            "Rent": "賃貸",
+            "Sale": "売買"
+        }
+    },
+    "links": {
+        "contacts": "連絡先",
+        "documents": "ドキュメント",
+        "opportunities": "商談",
+        "location": "エリア",
+        "account": "アカウント",
+        "matchingRequests": "一致する希望条件"
+    },
+    "presetFilters": {
+        "completed": "完了",
+        "actual": "対応中",
+        "actualRent": "対応中（賃貸）",
+        "actualSale": "対応中（売買）"
+    }
+}

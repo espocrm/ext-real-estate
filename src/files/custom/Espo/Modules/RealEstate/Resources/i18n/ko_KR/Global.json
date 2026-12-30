@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "매물",
+        "RealEstateRequest": "의뢰",
+        "RealEstateLocation": "지역"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "매물",
+        "RealEstateRequest": "의뢰",
+        "RealEstateLocation": "지역"
+    },
+    "dashlets": {
+        "Properties": "내 매물",
+        "Requests": "내 의뢰"
+    }
+}

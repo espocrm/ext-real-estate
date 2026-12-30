@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Eiendom",
+        "request": "Forespørsel"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Utleier",
+            "Tenant": "Leietaker",
+            "Property Manager": "Eiendomsforvalter"
+        }
+    },
+    "links": {
+        "property": "Eiendom",
+        "request": "Forespørsel"
+    }
+}

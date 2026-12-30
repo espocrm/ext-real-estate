@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Luettelo (kiinteistölle)",
+        "listForRequest": "Luettelo (hakupyynnölle)"
+    },
+    "labels": {
+        "Real Estate": "Kiinteistöt",
+        "Locations": "Alueet",
+        "Property Matching": "Kiinteistöjen täsmäytys"
+    },
+    "descriptions": {
+        "realEstateSettings": "Kiinteistölaajennuksen parametrit.",
+        "realEstateLocations": "Hallitse kiinteistöjen alueita.",
+        "propertyMatching": "Täsmäytyksen määritykset."
+    }
+}

@@ -1,14 +1,16 @@
 {
-  "layouts": {
-    "listForProperty": "Liste (pour Bien)",
-    "listForRequest": "Liste (pour Demande)"
-  },
-  "labels": {
-    "Real Estate": "Immobilier",
-    "Locations": "Emplacements"
-  },
-  "descriptions": {
-    "realEstateSettings": "Param�tres pour l'extension immobili�re.",
-    "realEstateLocations": "G�rer les Emplacements Immobilier."
-  }
+    "layouts": {
+        "listForProperty": "Liste (pour Bien)",
+        "listForRequest": "Liste (pour Demande)"
+    },
+    "labels": {
+        "Real Estate": "Immobilier",
+        "Locations": "Emplacements",
+        "Property Matching": "Correspondance des biens"
+    },
+    "descriptions": {
+        "realEstateSettings": "Paramètres de l'extension immobilière.",
+        "realEstateLocations": "Gérer les emplacements immobiliers.",
+        "propertyMatching": "Configuration de la correspondance."
+    }
 }

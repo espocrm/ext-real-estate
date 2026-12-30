@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Mülk",
+        "request": "Talep"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Ev Sahibi",
+            "Tenant": "Kiracı",
+            "Property Manager": "Mülk Yöneticisi"
+        }
+    },
+    "links": {
+        "property": "Mülk",
+        "request": "Talep"
+    }
+}

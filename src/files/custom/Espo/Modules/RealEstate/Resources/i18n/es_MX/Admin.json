@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Lista (para Inmueble)",
+        "listForRequest": "Lista (para Solicitud)"
+    },
+    "labels": {
+        "Real Estate": "Bienes Raíces",
+        "Locations": "Ubicaciones",
+        "Property Matching": "Coincidencia de Inmuebles"
+    },
+    "descriptions": {
+        "realEstateSettings": "Parámetros de la extensión de Bienes Raíces.",
+        "realEstateLocations": "Administrar ubicaciones de Bienes Raíces.",
+        "propertyMatching": "Configuración de coincidencias."
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "更新物件配對",
+            "SendPropertyMatches": "向需求方傳送符合的物件"
+        }
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Список (для объекта)",
+        "listForRequest": "Список (для заявки)"
+    },
+    "labels": {
+        "Real Estate": "Недвижимость",
+        "Locations": "Местоположения",
+        "Property Matching": "Подбор недвижимости"
+    },
+    "descriptions": {
+        "realEstateSettings": "Параметры расширения «Недвижимость».",
+        "realEstateLocations": "Управление местоположениями для недвижимости.",
+        "propertyMatching": "Настройка подбора."
+    }
+}

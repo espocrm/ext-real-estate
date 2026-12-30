@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "ملک",
+        "request": "درخواست"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "موجر",
+            "Tenant": "مستأجر",
+            "Property Manager": "مدیر ملک"
+        }
+    },
+    "links": {
+        "property": "ملک",
+        "request": "درخواست"
+    }
+}

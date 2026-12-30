@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "NT objektas",
+        "request": "Užklausa"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Nuomotojas",
+            "Tenant": "Nuomininkas",
+            "Property Manager": "Turto valdytojas"
+        }
+    },
+    "links": {
+        "property": "NT objektas",
+        "request": "Užklausa"
+    }
+}

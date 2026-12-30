@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "צור נכס",
+        "Matching Requests": "בקשות תואמות",
+        "Locations": "מיקומים"
+    },
+    "fields": {
+        "type": "סוג",
+        "address": "כתובת",
+        "contacts": "אנשי קשר",
+        "status": "סטטוס",
+        "assignedUser": "משתמש מוקצה",
+        "images": "תמונות",
+        "sellers": "מוכרים",
+        "square": "שטח",
+        "yearBuilt": "שנת בנייה",
+        "documents": "מסמכים",
+        "requestType": "סוג בקשה",
+        "price": "מחיר",
+        "priceConverted": "מחיר (מומר)",
+        "bedroomCount": "מספר חדרי שינה",
+        "bathroomCount": "מספר חדרי רחצה",
+        "floor": "קומה",
+        "floorCount": "מספר קומות",
+        "location": "מיקום",
+        "matchingRequest": "בקשה תואמת",
+        "number": "מספר",
+        "account": "חשבון",
+        "addressMap": "מפה",
+        "matchingRequestCount": "מספר התאמות",
+        "contactRole": "תפקיד"
+    },
+    "type": {
+        "Apartment": "דירה",
+        "Separate House": "בית פרטי",
+        "Room": "חדר",
+        "Land Lot": "מגרש",
+        "Office": "משרד",
+        "Warehouse": "מחסן",
+        "Retail": "שטח מסחרי",
+        "Farm": "חווה"
+    },
+    "options": {
+        "type": {
+            "Apartment": "דירה",
+            "Separate House": "בית פרטי",
+            "Office": "משרד",
+            "Warehouse": "מחסן",
+            "Retail": "שטח מסחרי",
+            "Farm": "חווה",
+            "Room": "חדר",
+            "Land Lot": "מגרש"
+        },
+        "status": {
+            "New": "חדש",
+            "Assigned": "הוקצה",
+            "In Process": "בתהליך",
+            "Completed": "הושלם",
+            "Canceled": "בוטל",
+            "Lost": "אבד"
+        },
+        "requestType": {
+            "Rent": "השכרה",
+            "Sale": "מכירה"
+        }
+    },
+    "links": {
+        "contacts": "אנשי קשר",
+        "documents": "מסמכים",
+        "opportunities": "הזדמנויות",
+        "location": "מיקום",
+        "account": "חשבון",
+        "matchingRequests": "בקשות תואמות"
+    },
+    "presetFilters": {
+        "completed": "הושלמו",
+        "actual": "פעילים",
+        "actualRent": "פעילים - השכרה",
+        "actualSale": "פעילים - מכירה"
+    }
+}

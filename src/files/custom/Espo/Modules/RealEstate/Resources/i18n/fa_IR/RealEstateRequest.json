@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "ایجاد درخواست",
+        "Matching Properties": "املاک منطبق",
+        "Create Opportunity": "ایجاد فرصت",
+        "Not Interested": "علاقه‌مند نیست",
+        "Unset Not Interested": "حذف «علاقه‌مند نیست»",
+        "Locations": "موقعیت‌ها",
+        "Min": "حداقل",
+        "Max": "حداکثر"
+    },
+    "fields": {
+        "status": "وضعیت",
+        "assignedUser": "کاربر مسئول",
+        "type": "نوع",
+        "propertyType": "نوع ملک",
+        "number": "شماره",
+        "contact": "مخاطب",
+        "contacts": "مخاطبان",
+        "fromPrice": "حداقل قیمت",
+        "toPrice": "حداکثر قیمت",
+        "fromSquare": "حداقل مساحت",
+        "toSquare": "حداکثر مساحت",
+        "fromBedroomCount": "حداقل تعداد اتاق خواب",
+        "toBedroomCount": "حداکثر تعداد اتاق خواب",
+        "fromBathroomCount": "حداقل تعداد حمام",
+        "toBathroomCount": "حداکثر تعداد حمام",
+        "fromFloor": "حداقل طبقه",
+        "toFloor": "حداکثر طبقه",
+        "fromFloorCount": "حداقل تعداد طبقات",
+        "toFloorCount": "حداکثر تعداد طبقات",
+        "fromPriceConverted": "حداقل قیمت (تبدیل‌شده)",
+        "toPriceConverted": "حداکثر قیمت (تبدیل‌شده)",
+        "price": "قیمت",
+        "bedroomCount": "تعداد اتاق خواب",
+        "bathroomCount": "تعداد حمام",
+        "floor": "طبقه",
+        "floorCount": "تعداد طبقات",
+        "square": "مساحت",
+        "locations": "موقعیت‌ها",
+        "matchingProperty": "ملک منطبق",
+        "yearBuilt": "سال ساخت",
+        "fromYearBuilt": "حداقل سال ساخت",
+        "toYearBuilt": "حداکثر سال ساخت",
+        "matchingPropertyCount": "تعداد موارد منطبق"
+    },
+    "links": {
+        "contact": "مخاطب",
+        "contacts": "مخاطبان",
+        "opportunities": "فرصت‌ها",
+        "locations": "موقعیت‌ها",
+        "matchingProperties": "املاک منطبق"
+    },
+    "options": {
+        "status": {
+            "New": "جدید",
+            "Assigned": "اختصاص داده",
+            "In Process": "در فرایند",
+            "Completed": "تکمیل شده",
+            "Canceled": "لغو شد",
+            "Lost": "از دست رفته"
+        },
+        "type": {
+            "Rent": "اجاره",
+            "Sale": "فروش"
+        },
+        "propertyType": {
+            "Apartment": "آپارتمان",
+            "Separate House": "خانه مستقل",
+            "Office": "دفتر کار",
+            "Warehouse": "انبار",
+            "Retail": "مغازه",
+            "Farm": "مزرعه"
+        }
+    },
+    "presetFilters": {
+        "completed": "تکمیل شده",
+        "actual": "جاری",
+        "actualRent": "جاری - اجاره",
+        "actualSale": "جاری - فروش"
+    }
+}

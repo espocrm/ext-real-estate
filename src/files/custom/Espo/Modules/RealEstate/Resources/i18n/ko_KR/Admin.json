@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "목록(매물용)",
+        "listForRequest": "목록(의뢰용)"
+    },
+    "labels": {
+        "Real Estate": "부동산",
+        "Locations": "지역",
+        "Property Matching": "매물 매칭"
+    },
+    "descriptions": {
+        "realEstateSettings": "부동산 확장 프로그램의 매개변수입니다.",
+        "realEstateLocations": "부동산 지역을 관리합니다.",
+        "propertyMatching": "매칭 설정입니다."
+    }
+}

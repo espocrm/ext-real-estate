@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Vytvořit poptávku",
+        "Matching Properties": "Odpovídající nemovitosti",
+        "Create Opportunity": "Vytvořit obchodní příležitost",
+        "Not Interested": "Nemá zájem",
+        "Unset Not Interested": "Zrušit „Nemá zájem“",
+        "Locations": "Lokality",
+        "Min": "Min.",
+        "Max": "Max."
+    },
+    "fields": {
+        "status": "Stav",
+        "assignedUser": "Přiřazený uživatel",
+        "type": "Typ",
+        "propertyType": "Typ nemovitosti",
+        "number": "Číslo",
+        "contact": "Kontakt",
+        "contacts": "Kontakty",
+        "fromPrice": "Min. cena",
+        "toPrice": "Max. cena",
+        "fromSquare": "Min. plocha",
+        "toSquare": "Max. plocha",
+        "fromBedroomCount": "Min. počet ložnic",
+        "toBedroomCount": "Max. počet ložnic",
+        "fromBathroomCount": "Min. počet koupelen",
+        "toBathroomCount": "Max. počet koupelen",
+        "fromFloor": "Min. podlaží",
+        "toFloor": "Max. podlaží",
+        "fromFloorCount": "Min. počet podlaží",
+        "toFloorCount": "Max. počet podlaží",
+        "fromPriceConverted": "Min. cena (konvertováno)",
+        "toPriceConverted": "Max. cena (konvertováno)",
+        "price": "Cena",
+        "bedroomCount": "Počet ložnic",
+        "bathroomCount": "Počet koupelen",
+        "floor": "Podlaží",
+        "floorCount": "Počet podlaží",
+        "square": "Plocha",
+        "locations": "Lokality",
+        "matchingProperty": "Odpovídající nemovitost",
+        "yearBuilt": "Rok výstavby",
+        "fromYearBuilt": "Min. rok výstavby",
+        "toYearBuilt": "Max. rok výstavby",
+        "matchingPropertyCount": "Počet shod"
+    },
+    "links": {
+        "contact": "Kontakt",
+        "contacts": "Kontakty",
+        "opportunities": "Obchodní příležitosti",
+        "locations": "Lokality",
+        "matchingProperties": "Odpovídající nemovitosti"
+    },
+    "options": {
+        "status": {
+            "New": "Nová",
+            "Assigned": "Přiřazená",
+            "In Process": "V procesu",
+            "Completed": "Dokončená",
+            "Canceled": "Zrušená",
+            "Lost": "Ztracená"
+        },
+        "type": {
+            "Rent": "Pronájem",
+            "Sale": "Prodej"
+        },
+        "propertyType": {
+            "Apartment": "Byt",
+            "Separate House": "Samostatný dům",
+            "Office": "Kancelář",
+            "Warehouse": "Sklad",
+            "Retail": "Obchodní prostor",
+            "Farm": "Farma"
+        }
+    },
+    "presetFilters": {
+        "completed": "Dokončené",
+        "actual": "Aktuální",
+        "actualRent": "Aktuální – pronájem",
+        "actualSale": "Aktuální – prodej"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "کمیسیون پیش‌فرض برای فروش (%)",
+        "rentMarkup": "کمیسیون پیش‌فرض برای اجاره (%)",
+        "realEstateEmailSending": "ارسال ایمیل به متقاضیان درباره املاک منطبق",
+        "realEstatePropertyTemplate": "قالب ایمیل برای ملک",
+        "realEstateEmailSendingAssignedUserCc": "افزودن کاربر مسئول به رونوشت"
+    }
+}

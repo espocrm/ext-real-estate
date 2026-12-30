@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Mülk",
+        "RealEstateRequest": "Talep",
+        "RealEstateLocation": "Konum"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Mülkler",
+        "RealEstateRequest": "Talepler",
+        "RealEstateLocation": "Konumlar"
+    },
+    "dashlets": {
+        "Properties": "Mülklerim",
+        "Requests": "Taleplerim"
+    }
+}

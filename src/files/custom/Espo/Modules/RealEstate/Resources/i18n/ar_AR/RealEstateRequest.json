@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "إنشاء طلب",
+        "Matching Properties": "العقارات المطابقة",
+        "Create Opportunity": "إنشاء فرصة",
+        "Not Interested": "غير مهتم",
+        "Unset Not Interested": "إلغاء \"غير مهتم\"",
+        "Locations": "المواقع",
+        "Min": "الحد الأدنى",
+        "Max": "الحد الأقصى"
+    },
+    "fields": {
+        "status": "الحالة",
+        "assignedUser": "المستخدم المعيَّن",
+        "type": "النوع",
+        "propertyType": "نوع العقار",
+        "number": "الرقم",
+        "contact": "جهة اتصال",
+        "contacts": "جهات الاتصال",
+        "fromPrice": "السعر - الحد الأدنى",
+        "toPrice": "السعر - الحد الأقصى",
+        "fromSquare": "المساحة - الحد الأدنى",
+        "toSquare": "المساحة - الحد الأقصى",
+        "fromBedroomCount": "عدد غرف النوم - الحد الأدنى",
+        "toBedroomCount": "عدد غرف النوم - الحد الأقصى",
+        "fromBathroomCount": "عدد الحمامات - الحد الأدنى",
+        "toBathroomCount": "عدد الحمامات - الحد الأقصى",
+        "fromFloor": "الطابق - الحد الأدنى",
+        "toFloor": "الطابق - الحد الأقصى",
+        "fromFloorCount": "عدد الطوابق - الحد الأدنى",
+        "toFloorCount": "عدد الطوابق - الحد الأقصى",
+        "fromPriceConverted": "السعر - الحد الأدنى (المحوّل)",
+        "toPriceConverted": "السعر - الحد الأقصى (المحوّل)",
+        "price": "السعر",
+        "bedroomCount": "عدد غرف النوم",
+        "bathroomCount": "عدد الحمامات",
+        "floor": "الطابق",
+        "floorCount": "عدد الطوابق",
+        "square": "المساحة",
+        "locations": "المواقع",
+        "matchingProperty": "العقار المطابق",
+        "yearBuilt": "سنة البناء",
+        "fromYearBuilt": "سنة البناء - الحد الأدنى",
+        "toYearBuilt": "سنة البناء - الحد الأقصى",
+        "matchingPropertyCount": "عدد المطابقات"
+    },
+    "links": {
+        "contact": "جهة اتصال",
+        "contacts": "جهات الاتصال",
+        "opportunities": "الفرص",
+        "locations": "المواقع",
+        "matchingProperties": "العقارات المطابقة"
+    },
+    "options": {
+        "status": {
+            "New": "جديد",
+            "Assigned": "تم التعيين",
+            "In Process": "تحت المعالجة",
+            "Completed": "مكتمل",
+            "Canceled": "ملغى",
+            "Lost": "خاسر"
+        },
+        "type": {
+            "Rent": "إيجار",
+            "Sale": "بيع"
+        },
+        "propertyType": {
+            "Apartment": "شقة",
+            "Separate House": "منزل مستقل",
+            "Office": "مكتب",
+            "Warehouse": "مستودع",
+            "Retail": "محل تجاري",
+            "Farm": "مزرعة"
+        }
+    },
+    "presetFilters": {
+        "completed": "المكتملة",
+        "actual": "الحالية",
+        "actualRent": "الحالية - إيجار",
+        "actualSale": "الحالية - بيع"
+    }
+}

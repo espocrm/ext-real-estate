@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "创建房源",
+        "Matching Requests": "匹配的需求",
+        "Locations": "区域"
+    },
+    "fields": {
+        "type": "类型",
+        "address": "地址",
+        "contacts": "联系人",
+        "status": "状态",
+        "assignedUser": "已指派用户",
+        "images": "图片",
+        "sellers": "卖方",
+        "square": "面积",
+        "yearBuilt": "建成年份",
+        "documents": "文档",
+        "requestType": "需求类型",
+        "price": "价格",
+        "priceConverted": "价格（转换）",
+        "bedroomCount": "卧室数量",
+        "bathroomCount": "浴室数量",
+        "floor": "所在楼层",
+        "floorCount": "总楼层数",
+        "location": "区域",
+        "matchingRequest": "匹配的需求",
+        "number": "编号",
+        "account": "客户",
+        "addressMap": "地图",
+        "matchingRequestCount": "匹配数量",
+        "contactRole": "角色"
+    },
+    "type": {
+        "Apartment": "公寓",
+        "Separate House": "独立住宅",
+        "Room": "房间",
+        "Land Lot": "地块",
+        "Office": "办公室",
+        "Warehouse": "仓库",
+        "Retail": "商铺",
+        "Farm": "农场"
+    },
+    "options": {
+        "type": {
+            "Apartment": "公寓",
+            "Separate House": "独立住宅",
+            "Office": "办公室",
+            "Warehouse": "仓库",
+            "Retail": "商铺",
+            "Farm": "农场",
+            "Room": "房间",
+            "Land Lot": "地块"
+        },
+        "status": {
+            "New": "新建",
+            "Assigned": "已指派",
+            "In Process": "处理中",
+            "Completed": "已完成",
+            "Canceled": "已取消",
+            "Lost": "已失单"
+        },
+        "requestType": {
+            "Rent": "出租",
+            "Sale": "出售"
+        }
+    },
+    "links": {
+        "contacts": "联系人",
+        "documents": "文档",
+        "opportunities": "商机",
+        "location": "区域",
+        "account": "客户",
+        "matchingRequests": "匹配的需求"
+    },
+    "presetFilters": {
+        "completed": "已完成",
+        "actual": "进行中",
+        "actualRent": "进行中 - 出租",
+        "actualSale": "进行中 - 出售"
+    }
+}

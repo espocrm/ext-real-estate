@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Comisión Predeterminada por Venta (%)",
+        "rentMarkup": "Comisión Predeterminada por Renta (%)",
+        "realEstateEmailSending": "Enviar correo a los solicitantes sobre inmuebles coincidentes",
+        "realEstatePropertyTemplate": "Plantilla de Correo para Inmueble",
+        "realEstateEmailSendingAssignedUserCc": "Agregar usuario asignado a CC"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Bất động sản",
+        "RealEstateRequest": "Yêu cầu",
+        "RealEstateLocation": "Khu vực"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Bất động sản",
+        "RealEstateRequest": "Yêu cầu",
+        "RealEstateLocation": "Khu vực"
+    },
+    "dashlets": {
+        "Properties": "Bất động sản của tôi",
+        "Requests": "Yêu cầu của tôi"
+    }
+}

@@ -1,67 +1,81 @@
 {
-  "labels": {
-    "Create RealEstateProperty": "Crear Finca",
-    "Matching Requests": "Coincidencias"
-  },
-  "fields": {
-    "type": "Tipo",
-    "address": "Dirección",
-    "contacts": "Contactos",
-    "status": "Estado",
-    "assignedUser": "Usuario Asignado",
-    "images": "Imágenes",
-    "sellers": "Vendedores",
-    "square": "Superficie",
-    "yearBuilt": "Año de Construcción",
-    "documents": "Documentos",
-    "requestType": "Tipo de Solicitud",
-    "price": "Precio",
-    "priceConverted": "Precio (Conversión)",
-    "bedroomCount": "Número de Dormitorios",
-    "bathroomCount": "Número de Baños",
-    "floor": "Plantas",
-    "floorCount": "Número de Plantas",
-    "location": "Ubicación",
-    "matchingRequest": "Coincidencias",
-    "number": "Número",
-    "account": "Cuenta",
-    "addressMap": "Mapa"
-  },
-  "options": {
+    "labels": {
+        "Create RealEstateProperty": "Crear Inmueble",
+        "Matching Requests": "Solicitudes Coincidentes",
+        "Locations": "Ubicaciones"
+    },
+    "fields": {
+        "type": "Tipo",
+        "address": "Dirección",
+        "contacts": "Contactos",
+        "status": "Estado",
+        "assignedUser": "Usuario Asignado",
+        "images": "Imágenes",
+        "sellers": "Vendedores",
+        "square": "Superficie",
+        "yearBuilt": "Año de Construcción",
+        "documents": "Documentos",
+        "requestType": "Tipo de Solicitud",
+        "price": "Precio",
+        "priceConverted": "Precio (Convertido)",
+        "bedroomCount": "Número de Dormitorios",
+        "bathroomCount": "Número de Baños",
+        "floor": "Planta",
+        "floorCount": "Número de Plantas",
+        "location": "Ubicación",
+        "matchingRequest": "Solicitud Coincidente",
+        "number": "Número",
+        "account": "Cuenta",
+        "addressMap": "Mapa",
+        "matchingRequestCount": "Número de Coincidencias",
+        "contactRole": "Rol"
+    },
     "type": {
-      "Apartment": "Apartmento",
-      "Separate House": "Chalet",
-      "Office": "Oficina",
-      "Warehouse": "Almacén",
-      "Retail": "Al por menor",
-      "Farm": "Granja",
-      "Room": "Habitación",
-      "Land Lot": "Lote de Terreno"
+        "Apartment": "Apartamento",
+        "Separate House": "Chalet",
+        "Room": "Habitación",
+        "Land Lot": "Terreno",
+        "Office": "Oficina",
+        "Warehouse": "Almacén",
+        "Retail": "Local comercial",
+        "Farm": "Granja"
     },
-    "status": {
-      "New": "Nuevo",
-      "Assigned": "Asignado",
-      "In Process": "En Proceso",
-      "Completed": "Completedo",
-      "Canceled": "Cancelado",
-      "Lost": "Perdido"
+    "options": {
+        "type": {
+            "Apartment": "Apartamento",
+            "Separate House": "Chalet",
+            "Office": "Oficina",
+            "Warehouse": "Almacén",
+            "Retail": "Local comercial",
+            "Farm": "Granja",
+            "Room": "Habitación",
+            "Land Lot": "Terreno"
+        },
+        "status": {
+            "New": "Nuevo",
+            "Assigned": "Asignado",
+            "In Process": "En Proceso",
+            "Completed": "Completado",
+            "Canceled": "Cancelado",
+            "Lost": "Perdido"
+        },
+        "requestType": {
+            "Rent": "Alquiler",
+            "Sale": "Venta"
+        }
     },
-    "requestType": {
-      "Rent": "Alquiler",
-      "Sale": "Venta"
+    "links": {
+        "contacts": "Contactos",
+        "documents": "Documentos",
+        "opportunities": "Oportunidades",
+        "location": "Ubicación",
+        "account": "Cuenta",
+        "matchingRequests": "Solicitudes Coincidentes"
+    },
+    "presetFilters": {
+        "completed": "Completados",
+        "actual": "Activos",
+        "actualRent": "Activos - Alquiler",
+        "actualSale": "Activos - Venta"
     }
-  },
-  "links": {
-    "contacts": "Contactos",
-    "documents": "Documentos",
-    "opportunities": "Oportunidades",
-    "location": "Ubicación",
-    "account": "Cuenta"
-  },
-  "presetFilters": {
-    "completed": "Completado",
-    "actual": "Actual",
-    "actualRent": "Alquiler Actual",
-    "actualSale": "Venta Actual"
-  }
 }

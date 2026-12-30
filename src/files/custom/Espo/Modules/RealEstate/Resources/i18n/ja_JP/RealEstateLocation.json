@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "エリアを作成"
+    },
+    "fields": {
+        "address": "住所"
+    },
+    "tooltips": {
+        "address": "このエリアを指定すると、この住所が物件の住所フィールドに入力されます。不要な住所フィールドは空のままにしてください。"
+    }
+}

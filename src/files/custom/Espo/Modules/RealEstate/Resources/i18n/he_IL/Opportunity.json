@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "נכס",
+        "request": "בקשה"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "משכיר",
+            "Tenant": "שוכר",
+            "Property Manager": "מנהל נכס"
+        }
+    },
+    "links": {
+        "property": "נכס",
+        "request": "בקשה"
+    }
+}

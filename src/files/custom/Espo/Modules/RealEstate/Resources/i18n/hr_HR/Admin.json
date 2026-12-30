@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Lista (za nekretninu)",
+        "listForRequest": "Lista (za zahtjev)"
+    },
+    "labels": {
+        "Real Estate": "Nekretnine",
+        "Locations": "Lokacije",
+        "Property Matching": "Uparivanje nekretnina"
+    },
+    "descriptions": {
+        "realEstateSettings": "Parametri proširenja Nekretnine.",
+        "realEstateLocations": "Upravljanje lokacijama za nekretnine.",
+        "propertyMatching": "Konfiguracija uparivanja."
+    }
+}

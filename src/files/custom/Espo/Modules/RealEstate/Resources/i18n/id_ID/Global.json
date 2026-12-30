@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Properti",
+        "RealEstateRequest": "Permintaan",
+        "RealEstateLocation": "Lokasi"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Properti",
+        "RealEstateRequest": "Permintaan",
+        "RealEstateLocation": "Lokasi"
+    },
+    "dashlets": {
+        "Properties": "Properti Saya",
+        "Requests": "Permintaan Saya"
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Объекты недвижимости",
+        "propertyRole": "Роль"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Арендодатель",
+            "Tenant": "Арендатор",
+            "Property Manager": "Управляющий недвижимостью",
+            "Requester": "Заявитель"
+        }
+    },
+    "links": {
+        "properties": "Объекты недвижимости",
+        "requests": "Заявки",
+        "requestsPrimary": "Заявки (основной контакт)"
+    }
+}

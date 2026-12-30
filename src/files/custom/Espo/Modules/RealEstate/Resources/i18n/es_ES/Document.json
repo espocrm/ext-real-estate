@@ -1,8 +1,8 @@
 {
-  "fields": {
-    "properties": "Fincas"
-  },
-  "links": {
-    "properties": "Fincas"
-  }
+    "fields": {
+        "properties": "Inmuebles"
+    },
+    "links": {
+        "properties": "Inmuebles"
+    }
 }

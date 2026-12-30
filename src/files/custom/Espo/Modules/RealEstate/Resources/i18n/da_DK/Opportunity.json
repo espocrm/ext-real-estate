@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Ejendom",
+        "request": "Forespørgsel"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Udlejer",
+            "Tenant": "Lejer",
+            "Property Manager": "Ejendomsadministrator"
+        }
+    },
+    "links": {
+        "property": "Ejendom",
+        "request": "Forespørgsel"
+    }
+}

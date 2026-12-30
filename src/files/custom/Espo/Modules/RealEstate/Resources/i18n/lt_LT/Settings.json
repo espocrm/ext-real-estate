@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Numatytasis komisinis mokestis parduodant (%)",
+        "rentMarkup": "Numatytasis komisinis mokestis nuomojant (%)",
+        "realEstateEmailSending": "Informuoti užklausų teikėjus el. paštu apie atitinkančius NT objektus",
+        "realEstatePropertyTemplate": "NT objekto el. laiško šablonas",
+        "realEstateEmailSendingAssignedUserCc": "Įtraukti priskirtą darbuotoją į CC"
+    }
+}

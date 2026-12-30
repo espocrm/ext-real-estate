@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Immobilie erstellen",
+        "Matching Requests": "Passende Anfragen",
+        "Locations": "Standorte"
+    },
+    "fields": {
+        "type": "Typ",
+        "address": "Adresse",
+        "contacts": "Kontakte",
+        "status": "Status",
+        "assignedUser": "Zugewiesener Benutzer",
+        "images": "Bilder",
+        "sellers": "Verkäufer",
+        "square": "Fläche",
+        "yearBuilt": "Baujahr",
+        "documents": "Dokumente",
+        "requestType": "Anfragetyp",
+        "price": "Preis",
+        "priceConverted": "Preis (umgerechnet)",
+        "bedroomCount": "Anzahl Schlafzimmer",
+        "bathroomCount": "Anzahl Badezimmer",
+        "floor": "Etage",
+        "floorCount": "Anzahl Etagen",
+        "location": "Standort",
+        "matchingRequest": "Passende Anfrage",
+        "number": "Nummer",
+        "account": "Firma",
+        "addressMap": "Karte",
+        "matchingRequestCount": "Anzahl der Treffer",
+        "contactRole": "Rolle"
+    },
+    "type": {
+        "Apartment": "Wohnung",
+        "Separate House": "Einfamilienhaus",
+        "Room": "Zimmer",
+        "Land Lot": "Grundstück",
+        "Office": "Büro",
+        "Warehouse": "Lager",
+        "Retail": "Einzelhandel",
+        "Farm": "Bauernhof"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Wohnung",
+            "Separate House": "Einfamilienhaus",
+            "Office": "Büro",
+            "Warehouse": "Lager",
+            "Retail": "Einzelhandel",
+            "Farm": "Bauernhof",
+            "Room": "Zimmer",
+            "Land Lot": "Grundstück"
+        },
+        "status": {
+            "New": "Neu",
+            "Assigned": "Zugewiesen",
+            "In Process": "In Arbeit",
+            "Completed": "Abgeschlossen",
+            "Canceled": "Storniert",
+            "Lost": "Verloren"
+        },
+        "requestType": {
+            "Rent": "Vermietung",
+            "Sale": "Verkauf"
+        }
+    },
+    "links": {
+        "contacts": "Kontakte",
+        "documents": "Dokumente",
+        "opportunities": "Verkaufschancen",
+        "location": "Standort",
+        "account": "Firma",
+        "matchingRequests": "Passende Anfragen"
+    },
+    "presetFilters": {
+        "completed": "Abgeschlossen",
+        "actual": "Aktuell",
+        "actualRent": "Aktuell – Vermietung",
+        "actualSale": "Aktuell – Verkauf"
+    }
+}

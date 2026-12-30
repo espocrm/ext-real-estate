@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Crear Inmueble",
+        "Matching Requests": "Solicitudes Coincidentes",
+        "Locations": "Ubicaciones"
+    },
+    "fields": {
+        "type": "Tipo",
+        "address": "Dirección",
+        "contacts": "Contactos",
+        "status": "Estatus",
+        "assignedUser": "Usuario Asignado",
+        "images": "Imágenes",
+        "sellers": "Vendedores",
+        "square": "Superficie",
+        "yearBuilt": "Año de Construcción",
+        "documents": "Documentos",
+        "requestType": "Tipo de Solicitud",
+        "price": "Precio",
+        "priceConverted": "Precio (Convertido)",
+        "bedroomCount": "Número de Recámaras",
+        "bathroomCount": "Número de Baños",
+        "floor": "Piso",
+        "floorCount": "Número de Pisos",
+        "location": "Ubicación",
+        "matchingRequest": "Solicitud Coincidente",
+        "number": "Número",
+        "account": "Cuenta",
+        "addressMap": "Mapa",
+        "matchingRequestCount": "Número de Coincidencias",
+        "contactRole": "Rol"
+    },
+    "type": {
+        "Apartment": "Departamento",
+        "Separate House": "Casa Independiente",
+        "Room": "Habitación",
+        "Land Lot": "Terreno",
+        "Office": "Oficina",
+        "Warehouse": "Bodega",
+        "Retail": "Local Comercial",
+        "Farm": "Rancho"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Departamento",
+            "Separate House": "Casa Independiente",
+            "Office": "Oficina",
+            "Warehouse": "Bodega",
+            "Retail": "Local Comercial",
+            "Farm": "Rancho",
+            "Room": "Habitación",
+            "Land Lot": "Terreno"
+        },
+        "status": {
+            "New": "Nuevo",
+            "Assigned": "Asignado",
+            "In Process": "En Proceso",
+            "Completed": "Completado",
+            "Canceled": "Cancelado",
+            "Lost": "Perdido"
+        },
+        "requestType": {
+            "Rent": "Renta",
+            "Sale": "Venta"
+        }
+    },
+    "links": {
+        "contacts": "Contactos",
+        "documents": "Documentos",
+        "opportunities": "Oportunidades",
+        "location": "Ubicación",
+        "account": "Cuenta",
+        "matchingRequests": "Solicitudes Coincidentes"
+    },
+    "presetFilters": {
+        "completed": "Completados",
+        "actual": "Activos",
+        "actualRent": "Activos - Renta",
+        "actualSale": "Activos - Venta"
+    }
+}

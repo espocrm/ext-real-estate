@@ -1,72 +1,82 @@
 {
-  "labels": {
-    "Create RealEstateRequest": "Cr�er une Demande",
-    "Matching Properties": "Biens Correspondants",
-    "Create Opportunity": "Cr�er une Opportunit�",
-    "Not Interested": "Pas int�ress�",
-    "Unset Not Interested": "D�sactiver Pas Int�ress�"
-  },
-  "fields": {
-    "status": "Statut",
-    "assignedUser": "Utilisateur Assign�",
-    "propertyType": "Type de Bien",
-    "number": "Nombre",
-    "fromPrice": "Prix Min",
-    "toPrice": "Prix Max",
-    "fromSquare": "Surface Min",
-    "toSquare": "Surface Max",
-    "fromBedroomCount": "Nbre Chambre Min",
-    "toBedroomCount": "Nbre Chambre Max",
-    "fromBathroomCount": "Nbre SDB Min",
-    "toBathroomCount": "Nbre SDB Max",
-    "fromFloor": "Niveau Min",
-    "toFloor": "Niveau Max",
-    "fromFloorCount": "Nbre Niveaux Min",
-    "toFloorCount": "Nbre Niveaux Max",
-    "fromPriceConverted": "Prix Min (Converti)",
-    "toPriceConverted": "Prix Max (Converti)",
-    "price": "Prix",
-    "bedroomCount": "Nbre Chambre",
-    "bathroomCount": "Nbre SDB",
-    "floor": "niveau",
-    "floorCount": "Nbre de Niveaux",
-    "square": "Surface",
-    "locations": "Emplacements",
-    "matchingProperty": "Biens Correspondants",
-    "yearBuilt": "Ann�e de Construction",
-    "fromYearBuilt": "Ann�e de Construction Min",
-    "toYearBuilt": "Ann�e de Construction Max"
-  },
-  "links": {
-    "opportunities": "Opportunit�s",
-    "locations": "Emplacements"
-  },
-  "options": {
-    "status": {
-      "New": "Neuf",
-      "Assigned": "Assign�",
-      "In Process": "En Cours",
-      "Completed": "Complet�",
-      "Canceled": "Annul�",
-      "Lost": "Perdu"
+    "labels": {
+        "Create RealEstateRequest": "Créer une demande",
+        "Matching Properties": "Biens correspondants",
+        "Create Opportunity": "Créer une opportunité",
+        "Not Interested": "Pas intéressé",
+        "Unset Not Interested": "Annuler « Pas intéressé »",
+        "Locations": "Emplacements",
+        "Min": "Min",
+        "Max": "Max"
     },
-    "type": {
-      "Rent": "Location",
-      "Sale": "Vente"
+    "fields": {
+        "status": "Statut",
+        "assignedUser": "Utilisateur assigné",
+        "type": "Type",
+        "propertyType": "Type de bien",
+        "number": "Numéro",
+        "contact": "Contact",
+        "contacts": "Contacts",
+        "fromPrice": "Prix min",
+        "toPrice": "Prix max",
+        "fromSquare": "Surface min",
+        "toSquare": "Surface max",
+        "fromBedroomCount": "Nombre de chambres min",
+        "toBedroomCount": "Nombre de chambres max",
+        "fromBathroomCount": "Nombre de salles de bain min",
+        "toBathroomCount": "Nombre de salles de bain max",
+        "fromFloor": "Étage min",
+        "toFloor": "Étage max",
+        "fromFloorCount": "Nombre d'étages min",
+        "toFloorCount": "Nombre d'étages max",
+        "fromPriceConverted": "Prix min (converti)",
+        "toPriceConverted": "Prix max (converti)",
+        "price": "Prix",
+        "bedroomCount": "Nombre de chambres",
+        "bathroomCount": "Nombre de salles de bain",
+        "floor": "Étage",
+        "floorCount": "Nombre d'étages",
+        "square": "Surface",
+        "locations": "Emplacements",
+        "matchingProperty": "Bien correspondant",
+        "yearBuilt": "Année de construction",
+        "fromYearBuilt": "Année de construction min",
+        "toYearBuilt": "Année de construction max",
+        "matchingPropertyCount": "Nombre de correspondances"
     },
-    "propertyType": {
-      "Apartment": "Appartement",
-      "Separate House": "Maison Individuelle",
-      "Office": "Bureau",
-      "Warehouse": "Entrep�t",
-      "Retail": "Commerce",
-      "Farm": "Ferme"
+    "links": {
+        "contact": "Contact",
+        "contacts": "Contacts",
+        "opportunities": "Opportunités",
+        "locations": "Emplacements",
+        "matchingProperties": "Biens correspondants"
+    },
+    "options": {
+        "status": {
+            "New": "Nouvelle",
+            "Assigned": "Assignée",
+            "In Process": "En cours",
+            "Completed": "Terminée",
+            "Canceled": "Annulée",
+            "Lost": "Perdue"
+        },
+        "type": {
+            "Rent": "Location",
+            "Sale": "Vente"
+        },
+        "propertyType": {
+            "Apartment": "Appartement",
+            "Separate House": "Maison individuelle",
+            "Office": "Bureau",
+            "Warehouse": "Entrepôt",
+            "Retail": "Commerce",
+            "Farm": "Ferme"
+        }
+    },
+    "presetFilters": {
+        "completed": "Terminées",
+        "actual": "En cours",
+        "actualRent": "Locations en cours",
+        "actualSale": "Ventes en cours"
     }
-  },
-  "presetFilters": {
-    "completed": "Termin�",
-    "actual": "Exact",
-    "actualRent": "Loyer en Cours",
-    "actualSale": "Vente en Cours"
-  }
 }

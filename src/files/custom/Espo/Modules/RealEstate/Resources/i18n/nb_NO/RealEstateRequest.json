@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Opprett forespørsel",
+        "Matching Properties": "Matchende eiendommer",
+        "Create Opportunity": "Opprett mulighet",
+        "Not Interested": "Ikke interessert",
+        "Unset Not Interested": "Fjern «Ikke interessert»",
+        "Locations": "Områder",
+        "Min": "Min.",
+        "Max": "Maks."
+    },
+    "fields": {
+        "status": "Status",
+        "assignedUser": "Tildelt bruker",
+        "type": "Type",
+        "propertyType": "Eiendomstype",
+        "number": "Nummer",
+        "contact": "Kontakt",
+        "contacts": "Kontakter",
+        "fromPrice": "Min. pris",
+        "toPrice": "Maks. pris",
+        "fromSquare": "Min. areal",
+        "toSquare": "Maks. areal",
+        "fromBedroomCount": "Min. antall soverom",
+        "toBedroomCount": "Maks. antall soverom",
+        "fromBathroomCount": "Min. antall bad",
+        "toBathroomCount": "Maks. antall bad",
+        "fromFloor": "Min. etasje",
+        "toFloor": "Maks. etasje",
+        "fromFloorCount": "Min. antall etasjer",
+        "toFloorCount": "Maks. antall etasjer",
+        "fromPriceConverted": "Min. pris (konvertert)",
+        "toPriceConverted": "Maks. pris (konvertert)",
+        "price": "Pris",
+        "bedroomCount": "Antall soverom",
+        "bathroomCount": "Antall bad",
+        "floor": "Etasje",
+        "floorCount": "Antall etasjer",
+        "square": "Areal",
+        "locations": "Områder",
+        "matchingProperty": "Matchende eiendom",
+        "yearBuilt": "Byggeår",
+        "fromYearBuilt": "Min. byggeår",
+        "toYearBuilt": "Maks. byggeår",
+        "matchingPropertyCount": "Antall treff"
+    },
+    "links": {
+        "contact": "Kontakt",
+        "contacts": "Kontakter",
+        "opportunities": "Muligheter",
+        "locations": "Områder",
+        "matchingProperties": "Matchende eiendommer"
+    },
+    "options": {
+        "status": {
+            "New": "Ny",
+            "Assigned": "Tildelt",
+            "In Process": "Under behandling",
+            "Completed": "Gjennomført",
+            "Canceled": "Avbrutt",
+            "Lost": "Tapt"
+        },
+        "type": {
+            "Rent": "Leie",
+            "Sale": "Salg"
+        },
+        "propertyType": {
+            "Apartment": "Leilighet",
+            "Separate House": "Enebolig",
+            "Office": "Kontor",
+            "Warehouse": "Lager",
+            "Retail": "Butikklokale",
+            "Farm": "Gårdsbruk"
+        }
+    },
+    "presetFilters": {
+        "completed": "Gjennomførte",
+        "actual": "Aktuelle",
+        "actualRent": "Aktuelle – leie",
+        "actualSale": "Aktuelle – salg"
+    }
+}

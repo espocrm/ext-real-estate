@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Vytvořit lokalitu"
+    },
+    "fields": {
+        "address": "Adresa"
+    },
+    "tooltips": {
+        "address": "Tato adresa bude vložena do pole adresy nemovitosti, jakmile zadáte tuto lokalitu. Nepotřebná pole adresy ponechte prázdná."
+    }
+}

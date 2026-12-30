@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Opprett område"
+    },
+    "fields": {
+        "address": "Adresse"
+    },
+    "tooltips": {
+        "address": "Denne adressen settes inn i adressefeltet til eiendommen når du angir dette området. La adressefelt som ikke trengs, stå tomme."
+    }
+}

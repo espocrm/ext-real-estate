@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Lista (för fastighet)",
+        "listForRequest": "Lista (för förfrågan)"
+    },
+    "labels": {
+        "Real Estate": "Fastigheter",
+        "Locations": "Områden",
+        "Property Matching": "Fastighetsmatchning"
+    },
+    "descriptions": {
+        "realEstateSettings": "Parametrar för fastighetstillägget.",
+        "realEstateLocations": "Hantera områden för fastigheter.",
+        "propertyMatching": "Konfiguration av matchning."
+    }
+}

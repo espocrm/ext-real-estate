@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Standardprovision vid försäljning (%)",
+        "rentMarkup": "Standardprovision vid uthyrning (%)",
+        "realEstateEmailSending": "Skicka e-post till sökande om matchande fastigheter",
+        "realEstatePropertyTemplate": "E-postmall för fastighet",
+        "realEstateEmailSendingAssignedUserCc": "Lägg till tilldelad användare i CC"
+    }
+}

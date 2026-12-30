@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Satış için Varsayılan Komisyon (%)",
+        "rentMarkup": "Kiralama için Varsayılan Komisyon (%)",
+        "realEstateEmailSending": "Eşleşen mülkler hakkında talep edenlere e-posta gönder",
+        "realEstatePropertyTemplate": "Mülk için E-posta Şablonu",
+        "realEstateEmailSendingAssignedUserCc": "Atanmış kullanıcıyı CC'ye ekle"
+    }
+}

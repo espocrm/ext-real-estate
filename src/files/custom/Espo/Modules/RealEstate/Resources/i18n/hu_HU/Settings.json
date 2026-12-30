@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Alapértelmezett jutalék eladásnál (%)",
+        "rentMarkup": "Alapértelmezett jutalék bérbeadásnál (%)",
+        "realEstateEmailSending": "Igénylők értesítése e-mailben a megfelelő ingatlanokról",
+        "realEstatePropertyTemplate": "E-mail sablon ingatlanhoz",
+        "realEstateEmailSendingAssignedUserCc": "Hozzárendelt felhasználó hozzáadása másolatként (CC)"
+    }
+}

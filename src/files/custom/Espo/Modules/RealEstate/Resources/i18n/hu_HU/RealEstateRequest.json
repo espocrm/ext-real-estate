@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Igény létrehozása",
+        "Matching Properties": "Megfelelő ingatlanok",
+        "Create Opportunity": "Lehetőség létrehozása",
+        "Not Interested": "Nem érdekli",
+        "Unset Not Interested": "„Nem érdekli” jelölés törlése",
+        "Locations": "Helyszínek",
+        "Min": "Min.",
+        "Max": "Max."
+    },
+    "fields": {
+        "status": "Állapot",
+        "assignedUser": "Hozzárendelt felhasználó",
+        "type": "Típus",
+        "propertyType": "Ingatlan típusa",
+        "number": "Szám",
+        "contact": "Kapcsolat",
+        "contacts": "Kapcsolatok",
+        "fromPrice": "Ár (min.)",
+        "toPrice": "Ár (max.)",
+        "fromSquare": "Alapterület (min.)",
+        "toSquare": "Alapterület (max.)",
+        "fromBedroomCount": "Hálószobák száma (min.)",
+        "toBedroomCount": "Hálószobák száma (max.)",
+        "fromBathroomCount": "Fürdőszobák száma (min.)",
+        "toBathroomCount": "Fürdőszobák száma (max.)",
+        "fromFloor": "Emelet (min.)",
+        "toFloor": "Emelet (max.)",
+        "fromFloorCount": "Emeletek száma (min.)",
+        "toFloorCount": "Emeletek száma (max.)",
+        "fromPriceConverted": "Ár (átváltva, min.)",
+        "toPriceConverted": "Ár (átváltva, max.)",
+        "price": "Ár",
+        "bedroomCount": "Hálószobák száma",
+        "bathroomCount": "Fürdőszobák száma",
+        "floor": "Emelet",
+        "floorCount": "Emeletek száma",
+        "square": "Alapterület",
+        "locations": "Helyszínek",
+        "matchingProperty": "Megfelelő ingatlan",
+        "yearBuilt": "Építés éve",
+        "fromYearBuilt": "Építés éve (min.)",
+        "toYearBuilt": "Építés éve (max.)",
+        "matchingPropertyCount": "Találatok száma"
+    },
+    "links": {
+        "contact": "Kapcsolat",
+        "contacts": "Kapcsolatok",
+        "opportunities": "Lehetőségek",
+        "locations": "Helyszínek",
+        "matchingProperties": "Megfelelő ingatlanok"
+    },
+    "options": {
+        "status": {
+            "New": "Új",
+            "Assigned": "Hozzárendelve",
+            "In Process": "Folyamatban",
+            "Completed": "Befejezve",
+            "Canceled": "Törölve",
+            "Lost": "Elveszett"
+        },
+        "type": {
+            "Rent": "Bérlés",
+            "Sale": "Eladás"
+        },
+        "propertyType": {
+            "Apartment": "Lakás",
+            "Separate House": "Családi ház",
+            "Office": "Iroda",
+            "Warehouse": "Raktár",
+            "Retail": "Üzlethelyiség",
+            "Farm": "Farm"
+        }
+    },
+    "presetFilters": {
+        "completed": "Befejezett",
+        "actual": "Aktuális",
+        "actualRent": "Aktuális – bérlés",
+        "actualSale": "Aktuális – eladás"
+    }
+}

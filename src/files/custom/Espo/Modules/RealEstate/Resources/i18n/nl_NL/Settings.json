@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Standaardcommissie voor verkoop (%)",
+        "rentMarkup": "Standaardcommissie voor verhuur (%)",
+        "realEstateEmailSending": "Aanvragers e-mailen over overeenkomende panden",
+        "realEstatePropertyTemplate": "E-mailsjabloon voor pand",
+        "realEstateEmailSendingAssignedUserCc": "Toegewezen gebruiker toevoegen aan CC"
+    }
+}

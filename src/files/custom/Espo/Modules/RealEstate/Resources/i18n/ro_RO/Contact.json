@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Proprietăți",
+        "propertyRole": "Rol"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Proprietar",
+            "Tenant": "Chiriaș",
+            "Property Manager": "Administrator proprietate",
+            "Requester": "Solicitant"
+        }
+    },
+    "links": {
+        "properties": "Proprietăți",
+        "requests": "Cereri",
+        "requestsPrimary": "Cereri (contact principal)"
+    }
+}

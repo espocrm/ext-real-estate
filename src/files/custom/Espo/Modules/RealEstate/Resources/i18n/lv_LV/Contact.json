@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Īpašumi",
+        "propertyRole": "Loma"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Izīrētājs",
+            "Tenant": "Īrnieks",
+            "Property Manager": "Īpašuma pārvaldnieks",
+            "Requester": "Pieprasītājs"
+        }
+    },
+    "links": {
+        "properties": "Īpašumi",
+        "requests": "Pieprasījumi",
+        "requestsPrimary": "Pieprasījumi (galvenā kontaktpersona)"
+    }
+}

@@ -1,9 +1,9 @@
 {
-  "fields": {
-    "saleMarkup": "Honoraires de vente (%)",
-    "rentMarkup": "Honoraires de Location (%)",
-    "realEstateEmailSending": "Envoyer un courriel aux demandeurs concernant les biens correspondants",
-    "realEstatePropertyTemplate": "Mod�le d'email de Bien",
-    "realEstateEmailSendingAssignedUserCc": "Ajouter Utilisateur selectionn� au CC"
-  }
+    "fields": {
+        "saleMarkup": "Honoraires de vente par défaut (%)",
+        "rentMarkup": "Honoraires de location par défaut (%)",
+        "realEstateEmailSending": "Envoyer un e-mail aux demandeurs concernant les biens correspondants",
+        "realEstatePropertyTemplate": "Modèle d'e-mail pour un bien",
+        "realEstateEmailSendingAssignedUserCc": "Ajouter l'utilisateur assigné en CC"
+    }
 }

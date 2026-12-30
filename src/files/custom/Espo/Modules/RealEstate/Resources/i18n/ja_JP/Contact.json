@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "物件",
+        "propertyRole": "役割"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "貸主",
+            "Tenant": "借主",
+            "Property Manager": "物件管理者",
+            "Requester": "希望者"
+        }
+    },
+    "links": {
+        "properties": "物件",
+        "requests": "希望条件",
+        "requestsPrimary": "希望条件（主連絡先）"
+    }
+}

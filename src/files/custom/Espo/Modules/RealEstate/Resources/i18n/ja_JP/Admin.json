@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "リスト（物件用）",
+        "listForRequest": "リスト（希望条件用）"
+    },
+    "labels": {
+        "Real Estate": "不動産",
+        "Locations": "エリア",
+        "Property Matching": "物件マッチング"
+    },
+    "descriptions": {
+        "realEstateSettings": "不動産拡張機能のパラメータ。",
+        "realEstateLocations": "不動産のエリアを管理します。",
+        "propertyMatching": "マッチングの設定。"
+    }
+}

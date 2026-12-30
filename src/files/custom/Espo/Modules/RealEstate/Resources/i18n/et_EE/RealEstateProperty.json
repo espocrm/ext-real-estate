@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Loo kinnisvaraobjekt",
+        "Matching Requests": "Sobivad päringud",
+        "Locations": "Asukohad"
+    },
+    "fields": {
+        "type": "Tüüp",
+        "address": "Aadress",
+        "contacts": "Kontaktid",
+        "status": "Olek",
+        "assignedUser": "Vastutaja",
+        "images": "Pildid",
+        "sellers": "Müüjad",
+        "square": "Pindala",
+        "yearBuilt": "Ehitusaasta",
+        "documents": "Dokumendid",
+        "requestType": "Päringu tüüp",
+        "price": "Hind",
+        "priceConverted": "Hind (teisendatud)",
+        "bedroomCount": "Magamistubade arv",
+        "bathroomCount": "Vannitubade arv",
+        "floor": "Korrus",
+        "floorCount": "Korruste arv",
+        "location": "Asukoht",
+        "matchingRequest": "Sobiv päring",
+        "number": "Number",
+        "account": "Ettevõte",
+        "addressMap": "Kaart",
+        "matchingRequestCount": "Vastete arv",
+        "contactRole": "Roll"
+    },
+    "type": {
+        "Apartment": "Korter",
+        "Separate House": "Eramu",
+        "Room": "Tuba",
+        "Land Lot": "Maatükk",
+        "Office": "Kontor",
+        "Warehouse": "Ladu",
+        "Retail": "Kaubanduspind",
+        "Farm": "Talu"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Korter",
+            "Separate House": "Eramu",
+            "Office": "Kontor",
+            "Warehouse": "Ladu",
+            "Retail": "Kaubanduspind",
+            "Farm": "Talu",
+            "Room": "Tuba",
+            "Land Lot": "Maatükk"
+        },
+        "status": {
+            "New": "Uus",
+            "Assigned": "Määratud",
+            "In Process": "Töötlemisel",
+            "Completed": "Lõpetatud",
+            "Canceled": "Tühistatud",
+            "Lost": "Kaotatud"
+        },
+        "requestType": {
+            "Rent": "Üür",
+            "Sale": "Müük"
+        }
+    },
+    "links": {
+        "contacts": "Kontaktid",
+        "documents": "Dokumendid",
+        "opportunities": "Müügivõimalused",
+        "location": "Asukoht",
+        "account": "Ettevõte",
+        "matchingRequests": "Sobivad päringud"
+    },
+    "presetFilters": {
+        "completed": "Lõpetatud",
+        "actual": "Aktuaalsed",
+        "actualRent": "Aktuaalsed – üür",
+        "actualSale": "Aktuaalsed – müük"
+    }
+}

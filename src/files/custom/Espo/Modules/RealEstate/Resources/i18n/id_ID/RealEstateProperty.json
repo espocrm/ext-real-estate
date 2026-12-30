@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Buat Properti",
+        "Matching Requests": "Permintaan yang Cocok",
+        "Locations": "Lokasi"
+    },
+    "fields": {
+        "type": "Jenis",
+        "address": "Alamat",
+        "contacts": "Kontak",
+        "status": "Status",
+        "assignedUser": "Pengguna yang Ditugaskan",
+        "images": "Gambar",
+        "sellers": "Penjual",
+        "square": "Luas",
+        "yearBuilt": "Tahun Dibangun",
+        "documents": "Dokumen",
+        "requestType": "Jenis Permintaan",
+        "price": "Harga",
+        "priceConverted": "Harga (dikonversi)",
+        "bedroomCount": "Jumlah Kamar Tidur",
+        "bathroomCount": "Jumlah Kamar Mandi",
+        "floor": "Lantai",
+        "floorCount": "Jumlah Lantai",
+        "location": "Lokasi",
+        "matchingRequest": "Permintaan yang Cocok",
+        "number": "Nomor",
+        "account": "Akun",
+        "addressMap": "Peta",
+        "matchingRequestCount": "Jumlah Kecocokan",
+        "contactRole": "Peran"
+    },
+    "type": {
+        "Apartment": "Apartemen",
+        "Separate House": "Rumah Tapak",
+        "Room": "Kamar",
+        "Land Lot": "Tanah Kaveling",
+        "Office": "Kantor",
+        "Warehouse": "Gudang",
+        "Retail": "Ruang Ritel",
+        "Farm": "Lahan Pertanian"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Apartemen",
+            "Separate House": "Rumah Tapak",
+            "Office": "Kantor",
+            "Warehouse": "Gudang",
+            "Retail": "Ruang Ritel",
+            "Farm": "Lahan Pertanian",
+            "Room": "Kamar",
+            "Land Lot": "Tanah Kaveling"
+        },
+        "status": {
+            "New": "Baru",
+            "Assigned": "Ditugaskan",
+            "In Process": "Dalam Proses",
+            "Completed": "Selesai",
+            "Canceled": "Dibatalkan",
+            "Lost": "Kalah"
+        },
+        "requestType": {
+            "Rent": "Sewa",
+            "Sale": "Jual"
+        }
+    },
+    "links": {
+        "contacts": "Kontak",
+        "documents": "Dokumen",
+        "opportunities": "Peluang",
+        "location": "Lokasi",
+        "account": "Akun",
+        "matchingRequests": "Permintaan yang Cocok"
+    },
+    "presetFilters": {
+        "completed": "Selesai",
+        "actual": "Aktif",
+        "actualRent": "Aktif - Sewa",
+        "actualSale": "Aktif - Jual"
+    }
+}

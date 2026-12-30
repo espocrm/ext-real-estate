@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "جائیداد کی مماثلت کی تازہ کاری",
+            "SendPropertyMatches": "درخواست گزاروں کو مماثل جائیدادیں بھیجیں"
+        }
+    }
+}

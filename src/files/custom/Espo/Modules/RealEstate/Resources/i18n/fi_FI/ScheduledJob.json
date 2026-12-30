@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "Kiinteistöjen täsmäytyksen päivitys",
+            "SendPropertyMatches": "Lähetä vastaavat kiinteistöt etsijöille"
+        }
+    }
+}

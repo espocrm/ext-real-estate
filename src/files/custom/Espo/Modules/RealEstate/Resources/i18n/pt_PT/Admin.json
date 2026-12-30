@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Lista (para imóvel)",
+        "listForRequest": "Lista (para pedido)"
+    },
+    "labels": {
+        "Real Estate": "Imobiliária",
+        "Locations": "Localizações",
+        "Property Matching": "Correspondência de imóveis"
+    },
+    "descriptions": {
+        "realEstateSettings": "Parâmetros da extensão Imobiliária.",
+        "realEstateLocations": "Gerir localizações de imóveis.",
+        "propertyMatching": "Configuração da correspondência."
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "ทรัพย์สิน",
+        "RealEstateRequest": "คำขอ",
+        "RealEstateLocation": "ทำเล"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "ทรัพย์สิน",
+        "RealEstateRequest": "คำขอ",
+        "RealEstateLocation": "ทำเล"
+    },
+    "dashlets": {
+        "Properties": "ทรัพย์สินของฉัน",
+        "Requests": "คำขอของฉัน"
+    }
+}

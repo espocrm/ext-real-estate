@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "properties": "Fastigheter"
+    },
+    "links": {
+        "properties": "Fastigheter"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Ακίνητο",
+        "request": "Αίτημα"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Ιδιοκτήτης",
+            "Tenant": "Ενοικιαστής",
+            "Property Manager": "Διαχειριστής Ακινήτου"
+        }
+    },
+    "links": {
+        "property": "Ακίνητο",
+        "request": "Αίτημα"
+    }
+}

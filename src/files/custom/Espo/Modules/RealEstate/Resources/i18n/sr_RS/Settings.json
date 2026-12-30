@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Podrazumevana provizija za prodaju (%)",
+        "rentMarkup": "Podrazumevana provizija za izdavanje (%)",
+        "realEstateEmailSending": "Obavesti podnosioce zahteva e-poštom o odgovarajućim nekretninama",
+        "realEstatePropertyTemplate": "Šablon e-pošte za nekretninu",
+        "realEstateEmailSendingAssignedUserCc": "Dodaj dodeljenog korisnika u CC"
+    }
+}

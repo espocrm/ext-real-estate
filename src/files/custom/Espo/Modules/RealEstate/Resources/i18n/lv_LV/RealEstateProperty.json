@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Izveidot īpašumu",
+        "Matching Requests": "Atbilstošie pieprasījumi",
+        "Locations": "Atrašanās vietas"
+    },
+    "fields": {
+        "type": "Tips",
+        "address": "Adrese",
+        "contacts": "Kontakti",
+        "status": "Statuss",
+        "assignedUser": "Piešķirtais lietotājs",
+        "images": "Attēli",
+        "sellers": "Pārdevēji",
+        "square": "Platība",
+        "yearBuilt": "Būvniecības gads",
+        "documents": "Dokumenti",
+        "requestType": "Pieprasījuma tips",
+        "price": "Cena",
+        "priceConverted": "Cena (konvertēta)",
+        "bedroomCount": "Guļamistabu skaits",
+        "bathroomCount": "Vannas istabu skaits",
+        "floor": "Stāvs",
+        "floorCount": "Stāvu skaits",
+        "location": "Atrašanās vieta",
+        "matchingRequest": "Atbilstošais pieprasījums",
+        "number": "Numurs",
+        "account": "Konts",
+        "addressMap": "Karte",
+        "matchingRequestCount": "Atbilstību skaits",
+        "contactRole": "Loma"
+    },
+    "type": {
+        "Apartment": "Dzīvoklis",
+        "Separate House": "Privātmāja",
+        "Room": "Istaba",
+        "Land Lot": "Zemes gabals",
+        "Office": "Birojs",
+        "Warehouse": "Noliktava",
+        "Retail": "Tirdzniecības telpas",
+        "Farm": "Lauku saimniecība"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Dzīvoklis",
+            "Separate House": "Privātmāja",
+            "Office": "Birojs",
+            "Warehouse": "Noliktava",
+            "Retail": "Tirdzniecības telpas",
+            "Farm": "Lauku saimniecība",
+            "Room": "Istaba",
+            "Land Lot": "Zemes gabals"
+        },
+        "status": {
+            "New": "Jauns",
+            "Assigned": "Piešķirts",
+            "In Process": "Procesā",
+            "Completed": "Pabeigts",
+            "Canceled": "Atcelts",
+            "Lost": "Zaudēts"
+        },
+        "requestType": {
+            "Rent": "Īre",
+            "Sale": "Pārdošana"
+        }
+    },
+    "links": {
+        "contacts": "Kontakti",
+        "documents": "Dokumenti",
+        "opportunities": "Iespējas",
+        "location": "Atrašanās vieta",
+        "account": "Konts",
+        "matchingRequests": "Atbilstošie pieprasījumi"
+    },
+    "presetFilters": {
+        "completed": "Pabeigtie",
+        "actual": "Aktuālie",
+        "actualRent": "Aktuālie – īre",
+        "actualSale": "Aktuālie – pārdošana"
+    }
+}

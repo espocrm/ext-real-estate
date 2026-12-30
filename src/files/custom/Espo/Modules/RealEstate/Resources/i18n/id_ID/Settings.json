@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Komisi Default untuk Penjualan (%)",
+        "rentMarkup": "Komisi Default untuk Penyewaan (%)",
+        "realEstateEmailSending": "Kirim email ke peminta tentang properti yang cocok",
+        "realEstatePropertyTemplate": "Templat Email untuk Properti",
+        "realEstateEmailSendingAssignedUserCc": "Tambahkan pengguna yang ditugaskan ke CC"
+    }
+}

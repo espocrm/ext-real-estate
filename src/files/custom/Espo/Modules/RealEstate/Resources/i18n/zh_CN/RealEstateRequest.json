@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "创建需求",
+        "Matching Properties": "匹配的房源",
+        "Create Opportunity": "创建商机",
+        "Not Interested": "不感兴趣",
+        "Unset Not Interested": "取消“不感兴趣”",
+        "Locations": "区域",
+        "Min": "最小",
+        "Max": "最大"
+    },
+    "fields": {
+        "status": "状态",
+        "assignedUser": "已指派用户",
+        "type": "类型",
+        "propertyType": "房源类型",
+        "number": "编号",
+        "contact": "联系人",
+        "contacts": "联系人",
+        "fromPrice": "价格（最小）",
+        "toPrice": "价格（最大）",
+        "fromSquare": "面积（最小）",
+        "toSquare": "面积（最大）",
+        "fromBedroomCount": "卧室数量（最小）",
+        "toBedroomCount": "卧室数量（最大）",
+        "fromBathroomCount": "浴室数量（最小）",
+        "toBathroomCount": "浴室数量（最大）",
+        "fromFloor": "所在楼层（最小）",
+        "toFloor": "所在楼层（最大）",
+        "fromFloorCount": "总楼层数（最小）",
+        "toFloorCount": "总楼层数（最大）",
+        "fromPriceConverted": "价格（转换，最小）",
+        "toPriceConverted": "价格（转换，最大）",
+        "price": "价格",
+        "bedroomCount": "卧室数量",
+        "bathroomCount": "浴室数量",
+        "floor": "所在楼层",
+        "floorCount": "总楼层数",
+        "square": "面积",
+        "locations": "区域",
+        "matchingProperty": "匹配的房源",
+        "yearBuilt": "建成年份",
+        "fromYearBuilt": "建成年份（最小）",
+        "toYearBuilt": "建成年份（最大）",
+        "matchingPropertyCount": "匹配数量"
+    },
+    "links": {
+        "contact": "联系人",
+        "contacts": "联系人",
+        "opportunities": "商机",
+        "locations": "区域",
+        "matchingProperties": "匹配的房源"
+    },
+    "options": {
+        "status": {
+            "New": "新建",
+            "Assigned": "已指派",
+            "In Process": "处理中",
+            "Completed": "已完成",
+            "Canceled": "已取消",
+            "Lost": "已失单"
+        },
+        "type": {
+            "Rent": "出租",
+            "Sale": "出售"
+        },
+        "propertyType": {
+            "Apartment": "公寓",
+            "Separate House": "独立住宅",
+            "Office": "办公室",
+            "Warehouse": "仓库",
+            "Retail": "商铺",
+            "Farm": "农场"
+        }
+    },
+    "presetFilters": {
+        "completed": "已完成",
+        "actual": "进行中",
+        "actualRent": "进行中 - 出租",
+        "actualSale": "进行中 - 出售"
+    }
+}

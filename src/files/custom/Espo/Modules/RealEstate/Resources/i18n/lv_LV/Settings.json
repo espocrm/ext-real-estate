@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Noklusējuma komisijas maksa pārdošanai (%)",
+        "rentMarkup": "Noklusējuma komisijas maksa īrei (%)",
+        "realEstateEmailSending": "Informēt pieprasītājus pa e-pastu par atbilstošiem īpašumiem",
+        "realEstatePropertyTemplate": "E-pasta veidne īpašumam",
+        "realEstateEmailSendingAssignedUserCc": "Pievienot piešķirto lietotāju kopijā (CC)"
+    }
+}

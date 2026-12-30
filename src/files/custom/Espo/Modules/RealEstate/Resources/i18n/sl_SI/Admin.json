@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Seznam (za nepremičnino)",
+        "listForRequest": "Seznam (za povpraševanje)"
+    },
+    "labels": {
+        "Real Estate": "Nepremičnine",
+        "Locations": "Lokacije",
+        "Property Matching": "Ujemanje nepremičnin"
+    },
+    "descriptions": {
+        "realEstateSettings": "Parametri razširitve Nepremičnine.",
+        "realEstateLocations": "Upravljanje lokacij za nepremičnine.",
+        "propertyMatching": "Konfiguracija ujemanja."
+    }
+}

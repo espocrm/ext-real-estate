@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "สร้างทรัพย์สิน",
+        "Matching Requests": "คำขอที่ตรงกัน",
+        "Locations": "ทำเล"
+    },
+    "fields": {
+        "type": "ประเภท",
+        "address": "ที่อยู่",
+        "contacts": "ผู้ติดต่อ",
+        "status": "สถานะ",
+        "assignedUser": "ผู้ใช้ที่ได้รับมอบหมาย",
+        "images": "รูปภาพ",
+        "sellers": "ผู้ขาย",
+        "square": "พื้นที่",
+        "yearBuilt": "ปีที่สร้าง",
+        "documents": "เอกสาร",
+        "requestType": "ประเภทคำขอ",
+        "price": "ราคา",
+        "priceConverted": "ราคา (แปลงแล้ว)",
+        "bedroomCount": "จำนวนห้องนอน",
+        "bathroomCount": "จำนวนห้องน้ำ",
+        "floor": "ชั้น",
+        "floorCount": "จำนวนชั้น",
+        "location": "ทำเล",
+        "matchingRequest": "คำขอที่ตรงกัน",
+        "number": "หมายเลข",
+        "account": "ลูกค้า",
+        "addressMap": "แผนที่",
+        "matchingRequestCount": "จำนวนที่ตรงกัน",
+        "contactRole": "บทบาท"
+    },
+    "type": {
+        "Apartment": "อพาร์ตเมนต์",
+        "Separate House": "บ้านเดี่ยว",
+        "Room": "ห้อง",
+        "Land Lot": "ที่ดิน",
+        "Office": "สำนักงาน",
+        "Warehouse": "คลังสินค้า",
+        "Retail": "ร้านค้า",
+        "Farm": "ฟาร์ม"
+    },
+    "options": {
+        "type": {
+            "Apartment": "อพาร์ตเมนต์",
+            "Separate House": "บ้านเดี่ยว",
+            "Office": "สำนักงาน",
+            "Warehouse": "คลังสินค้า",
+            "Retail": "ร้านค้า",
+            "Farm": "ฟาร์ม",
+            "Room": "ห้อง",
+            "Land Lot": "ที่ดิน"
+        },
+        "status": {
+            "New": "ใหม่",
+            "Assigned": "มอบหมายแล้ว",
+            "In Process": "กำลังดำเนินการ",
+            "Completed": "เสร็จเรียบร้อย",
+            "Canceled": "ยกเลิก",
+            "Lost": "ไม่สำเร็จ"
+        },
+        "requestType": {
+            "Rent": "เช่า",
+            "Sale": "ขาย"
+        }
+    },
+    "links": {
+        "contacts": "ผู้ติดต่อ",
+        "documents": "เอกสาร",
+        "opportunities": "โอกาส",
+        "location": "ทำเล",
+        "account": "ลูกค้า",
+        "matchingRequests": "คำขอที่ตรงกัน"
+    },
+    "presetFilters": {
+        "completed": "เสร็จเรียบร้อย",
+        "actual": "เปิดอยู่",
+        "actualRent": "เปิดอยู่ - เช่า",
+        "actualSale": "เปิดอยู่ - ขาย"
+    }
+}

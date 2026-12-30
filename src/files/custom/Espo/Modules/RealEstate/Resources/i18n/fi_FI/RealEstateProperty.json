@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Luo kiinteistö",
+        "Matching Requests": "Vastaavat hakupyynnöt",
+        "Locations": "Alueet"
+    },
+    "fields": {
+        "type": "Tyyppi",
+        "address": "Osoite",
+        "contacts": "Yhteyshenkilöt",
+        "status": "Tila",
+        "assignedUser": "Vastuuhenkilö",
+        "images": "Kuvat",
+        "sellers": "Myyjät",
+        "square": "Pinta-ala",
+        "yearBuilt": "Rakennusvuosi",
+        "documents": "Asiakirjat",
+        "requestType": "Hakupyynnön tyyppi",
+        "price": "Hinta",
+        "priceConverted": "Hinta (muunnettu)",
+        "bedroomCount": "Makuuhuoneiden määrä",
+        "bathroomCount": "Kylpyhuoneiden määrä",
+        "floor": "Kerros",
+        "floorCount": "Kerrosten määrä",
+        "location": "Alue",
+        "matchingRequest": "Vastaava hakupyyntö",
+        "number": "Numero",
+        "account": "Asiakkuus",
+        "addressMap": "Kartta",
+        "matchingRequestCount": "Osumien määrä",
+        "contactRole": "Rooli"
+    },
+    "type": {
+        "Apartment": "Asunto",
+        "Separate House": "Omakotitalo",
+        "Room": "Huone",
+        "Land Lot": "Tontti",
+        "Office": "Toimisto",
+        "Warehouse": "Varasto",
+        "Retail": "Liiketila",
+        "Farm": "Maatila"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Asunto",
+            "Separate House": "Omakotitalo",
+            "Office": "Toimisto",
+            "Warehouse": "Varasto",
+            "Retail": "Liiketila",
+            "Farm": "Maatila",
+            "Room": "Huone",
+            "Land Lot": "Tontti"
+        },
+        "status": {
+            "New": "Uusi",
+            "Assigned": "Vastuuhenkilö määritetty",
+            "In Process": "Käsitellään",
+            "Completed": "Valmis",
+            "Canceled": "Peruutettu",
+            "Lost": "Hävitty"
+        },
+        "requestType": {
+            "Rent": "Vuokraus",
+            "Sale": "Myynti"
+        }
+    },
+    "links": {
+        "contacts": "Yhteyshenkilöt",
+        "documents": "Asiakirjat",
+        "opportunities": "Myyntimahdollisuudet",
+        "location": "Alue",
+        "account": "Asiakkuus",
+        "matchingRequests": "Vastaavat hakupyynnöt"
+    },
+    "presetFilters": {
+        "completed": "Valmiit",
+        "actual": "Avoimet",
+        "actualRent": "Avoimet – vuokraus",
+        "actualSale": "Avoimet – myynti"
+    }
+}

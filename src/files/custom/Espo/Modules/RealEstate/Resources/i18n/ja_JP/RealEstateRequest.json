@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "希望条件を作成",
+        "Matching Properties": "一致する物件",
+        "Create Opportunity": "商談を作成",
+        "Not Interested": "興味なし",
+        "Unset Not Interested": "「興味なし」を解除",
+        "Locations": "エリア",
+        "Min": "最小",
+        "Max": "最大"
+    },
+    "fields": {
+        "status": "状態",
+        "assignedUser": "割り当てられたユーザー",
+        "type": "タイプ",
+        "propertyType": "物件タイプ",
+        "number": "番号",
+        "contact": "連絡先",
+        "contacts": "連絡先",
+        "fromPrice": "価格（最小）",
+        "toPrice": "価格（最大）",
+        "fromSquare": "面積（最小）",
+        "toSquare": "面積（最大）",
+        "fromBedroomCount": "寝室数（最小）",
+        "toBedroomCount": "寝室数（最大）",
+        "fromBathroomCount": "浴室数（最小）",
+        "toBathroomCount": "浴室数（最大）",
+        "fromFloor": "所在階（最小）",
+        "toFloor": "所在階（最大）",
+        "fromFloorCount": "階数（最小）",
+        "toFloorCount": "階数（最大）",
+        "fromPriceConverted": "価格（換算後、最小）",
+        "toPriceConverted": "価格（換算後、最大）",
+        "price": "価格",
+        "bedroomCount": "寝室数",
+        "bathroomCount": "浴室数",
+        "floor": "所在階",
+        "floorCount": "階数",
+        "square": "面積",
+        "locations": "エリア",
+        "matchingProperty": "一致する物件",
+        "yearBuilt": "築年",
+        "fromYearBuilt": "築年（最小）",
+        "toYearBuilt": "築年（最大）",
+        "matchingPropertyCount": "一致件数"
+    },
+    "links": {
+        "contact": "連絡先",
+        "contacts": "連絡先",
+        "opportunities": "商談",
+        "locations": "エリア",
+        "matchingProperties": "一致する物件"
+    },
+    "options": {
+        "status": {
+            "New": "新規",
+            "Assigned": "割り当て済み",
+            "In Process": "処理中",
+            "Completed": "完了",
+            "Canceled": "キャンセル",
+            "Lost": "失注"
+        },
+        "type": {
+            "Rent": "賃貸",
+            "Sale": "売買"
+        },
+        "propertyType": {
+            "Apartment": "マンション・アパート",
+            "Separate House": "一戸建て",
+            "Office": "オフィス",
+            "Warehouse": "倉庫",
+            "Retail": "店舗",
+            "Farm": "農場"
+        }
+    },
+    "presetFilters": {
+        "completed": "完了",
+        "actual": "対応中",
+        "actualRent": "対応中（賃貸）",
+        "actualSale": "対応中（売買）"
+    }
+}

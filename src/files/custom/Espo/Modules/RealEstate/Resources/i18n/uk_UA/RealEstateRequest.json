@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Створити запит",
+        "Matching Properties": "Відповідні об'єкти",
+        "Create Opportunity": "Створити угоду",
+        "Not Interested": "Не цікавить",
+        "Unset Not Interested": "Зняти позначку «Не цікавить»",
+        "Locations": "Розташування",
+        "Min": "Мін.",
+        "Max": "Макс."
+    },
+    "fields": {
+        "status": "Статус",
+        "assignedUser": "Відповідальний",
+        "type": "Тип",
+        "propertyType": "Тип нерухомості",
+        "number": "Номер",
+        "contact": "Контакт",
+        "contacts": "Контакти",
+        "fromPrice": "Мін. ціна",
+        "toPrice": "Макс. ціна",
+        "fromSquare": "Мін. площа",
+        "toSquare": "Макс. площа",
+        "fromBedroomCount": "Мін. кількість спалень",
+        "toBedroomCount": "Макс. кількість спалень",
+        "fromBathroomCount": "Мін. кількість ванних кімнат",
+        "toBathroomCount": "Макс. кількість ванних кімнат",
+        "fromFloor": "Мін. поверх",
+        "toFloor": "Макс. поверх",
+        "fromFloorCount": "Мін. кількість поверхів",
+        "toFloorCount": "Макс. кількість поверхів",
+        "fromPriceConverted": "Мін. ціна (конвертована)",
+        "toPriceConverted": "Макс. ціна (конвертована)",
+        "price": "Ціна",
+        "bedroomCount": "Кількість спалень",
+        "bathroomCount": "Кількість ванних кімнат",
+        "floor": "Поверх",
+        "floorCount": "Кількість поверхів",
+        "square": "Площа",
+        "locations": "Розташування",
+        "matchingProperty": "Відповідний об'єкт",
+        "yearBuilt": "Рік побудови",
+        "fromYearBuilt": "Мін. рік побудови",
+        "toYearBuilt": "Макс. рік побудови",
+        "matchingPropertyCount": "Кількість збігів"
+    },
+    "links": {
+        "contact": "Контакт",
+        "contacts": "Контакти",
+        "opportunities": "Угоди",
+        "locations": "Розташування",
+        "matchingProperties": "Відповідні об'єкти"
+    },
+    "options": {
+        "status": {
+            "New": "Новий",
+            "Assigned": "Призначено",
+            "In Process": "У процесі",
+            "Completed": "Завершено",
+            "Canceled": "Скасовано",
+            "Lost": "Втрачено"
+        },
+        "type": {
+            "Rent": "Оренда",
+            "Sale": "Продаж"
+        },
+        "propertyType": {
+            "Apartment": "Квартира",
+            "Separate House": "Окремий будинок",
+            "Office": "Офіс",
+            "Warehouse": "Склад",
+            "Retail": "Торгове приміщення",
+            "Farm": "Ферма"
+        }
+    },
+    "presetFilters": {
+        "completed": "Завершені",
+        "actual": "Актуальні",
+        "actualRent": "Актуальні – оренда",
+        "actualSale": "Актуальні – продаж"
+    }
+}

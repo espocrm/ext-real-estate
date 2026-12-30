@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Имот",
+        "RealEstateRequest": "Заявка",
+        "RealEstateLocation": "Местоположение"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Имоти",
+        "RealEstateRequest": "Заявки",
+        "RealEstateLocation": "Местоположения"
+    },
+    "dashlets": {
+        "Properties": "Моите имоти",
+        "Requests": "Моите заявки"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Napravi lokaciju"
+    },
+    "fields": {
+        "address": "Adresa"
+    },
+    "tooltips": {
+        "address": "Ova će adresa biti unesena u polje adrese nekretnine kada odaberete ovu lokaciju. Nepotrebna polja adrese ostavite praznima."
+    }
+}

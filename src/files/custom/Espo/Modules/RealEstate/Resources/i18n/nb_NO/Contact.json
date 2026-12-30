@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Eiendommer",
+        "propertyRole": "Rolle"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Utleier",
+            "Tenant": "Leietaker",
+            "Property Manager": "Eiendomsforvalter",
+            "Requester": "Boligsøker"
+        }
+    },
+    "links": {
+        "properties": "Eiendommer",
+        "requests": "Forespørsler",
+        "requestsPrimary": "Forespørsler (primærkontakt)"
+    }
+}

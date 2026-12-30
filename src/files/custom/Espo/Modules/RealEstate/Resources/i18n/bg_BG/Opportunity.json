@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Имот",
+        "request": "Заявка"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Наемодател",
+            "Tenant": "Наемател",
+            "Property Manager": "Управител на имота"
+        }
+    },
+    "links": {
+        "property": "Имот",
+        "request": "Заявка"
+    }
+}

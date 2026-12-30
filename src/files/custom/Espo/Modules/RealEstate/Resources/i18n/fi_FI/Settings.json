@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Oletusvälityspalkkio myynnistä (%)",
+        "rentMarkup": "Oletusvälityspalkkio vuokrauksesta (%)",
+        "realEstateEmailSending": "Lähetä etsijöille sähköpostia vastaavista kiinteistöistä",
+        "realEstatePropertyTemplate": "Kiinteistön sähköpostimalli",
+        "realEstateEmailSendingAssignedUserCc": "Lisää vastuuhenkilö kopion saajaksi"
+    }
+}

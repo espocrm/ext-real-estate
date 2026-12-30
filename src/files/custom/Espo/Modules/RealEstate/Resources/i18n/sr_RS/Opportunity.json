@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Nekretnina",
+        "request": "Zahtev"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Zakupodavac",
+            "Tenant": "Zakupac",
+            "Property Manager": "Upravnik nekretnine"
+        }
+    },
+    "links": {
+        "property": "Nekretnina",
+        "request": "Zahtev"
+    }
+}

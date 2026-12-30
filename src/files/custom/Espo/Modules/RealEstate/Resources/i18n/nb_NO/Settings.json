@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Standardprovisjon ved salg (%)",
+        "rentMarkup": "Standardprovisjon ved utleie (%)",
+        "realEstateEmailSending": "Send e-post til boligsøkere om matchende eiendommer",
+        "realEstatePropertyTemplate": "E-postmal for eiendom",
+        "realEstateEmailSendingAssignedUserCc": "Legg til tildelt bruker i CC"
+    }
+}

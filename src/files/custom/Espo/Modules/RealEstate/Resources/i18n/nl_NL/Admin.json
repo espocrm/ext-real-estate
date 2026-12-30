@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Lijst (voor pand)",
+        "listForRequest": "Lijst (voor aanvraag)"
+    },
+    "labels": {
+        "Real Estate": "Vastgoed",
+        "Locations": "Locaties",
+        "Property Matching": "Matching van panden"
+    },
+    "descriptions": {
+        "realEstateSettings": "Parameters voor de vastgoedextensie.",
+        "realEstateLocations": "Locaties voor vastgoed beheren.",
+        "propertyMatching": "Configuratie van de matching."
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Napravi zahtjev",
+        "Matching Properties": "Odgovarajuće nekretnine",
+        "Create Opportunity": "Napravi priliku",
+        "Not Interested": "Nije zainteresiran",
+        "Unset Not Interested": "Ukloni „Nije zainteresiran“",
+        "Locations": "Lokacije",
+        "Min": "Min.",
+        "Max": "Maks."
+    },
+    "fields": {
+        "status": "Status",
+        "assignedUser": "Dodijeljeno korisniku",
+        "type": "Vrsta",
+        "propertyType": "Vrsta nekretnine",
+        "number": "Broj",
+        "contact": "Kontakt",
+        "contacts": "Kontakti",
+        "fromPrice": "Min. cijena",
+        "toPrice": "Maks. cijena",
+        "fromSquare": "Min. površina",
+        "toSquare": "Maks. površina",
+        "fromBedroomCount": "Min. broj spavaćih soba",
+        "toBedroomCount": "Maks. broj spavaćih soba",
+        "fromBathroomCount": "Min. broj kupaonica",
+        "toBathroomCount": "Maks. broj kupaonica",
+        "fromFloor": "Min. kat",
+        "toFloor": "Maks. kat",
+        "fromFloorCount": "Min. broj katova",
+        "toFloorCount": "Maks. broj katova",
+        "fromPriceConverted": "Min. cijena (konvertirana)",
+        "toPriceConverted": "Maks. cijena (konvertirana)",
+        "price": "Cijena",
+        "bedroomCount": "Broj spavaćih soba",
+        "bathroomCount": "Broj kupaonica",
+        "floor": "Kat",
+        "floorCount": "Broj katova",
+        "square": "Površina",
+        "locations": "Lokacije",
+        "matchingProperty": "Odgovarajuća nekretnina",
+        "yearBuilt": "Godina izgradnje",
+        "fromYearBuilt": "Min. godina izgradnje",
+        "toYearBuilt": "Maks. godina izgradnje",
+        "matchingPropertyCount": "Broj podudaranja"
+    },
+    "links": {
+        "contact": "Kontakt",
+        "contacts": "Kontakti",
+        "opportunities": "Prilike",
+        "locations": "Lokacije",
+        "matchingProperties": "Odgovarajuće nekretnine"
+    },
+    "options": {
+        "status": {
+            "New": "Novi",
+            "Assigned": "Dodijeljen",
+            "In Process": "U obradi",
+            "Completed": "Završen",
+            "Canceled": "Otkazan",
+            "Lost": "Izgubljen"
+        },
+        "type": {
+            "Rent": "Najam",
+            "Sale": "Prodaja"
+        },
+        "propertyType": {
+            "Apartment": "Stan",
+            "Separate House": "Samostojeća kuća",
+            "Office": "Ured",
+            "Warehouse": "Skladište",
+            "Retail": "Poslovni prostor (trgovina)",
+            "Farm": "Farma"
+        }
+    },
+    "presetFilters": {
+        "completed": "Završeni",
+        "actual": "Aktualni",
+        "actualRent": "Aktualni – najam",
+        "actualSale": "Aktualni – prodaja"
+    }
+}

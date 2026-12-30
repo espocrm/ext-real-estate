@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Δημιουργία Ακινήτου",
+        "Matching Requests": "Αντίστοιχα Αιτήματα",
+        "Locations": "Περιοχές"
+    },
+    "fields": {
+        "type": "Τύπος",
+        "address": "Διεύθυνση",
+        "contacts": "Επαφές",
+        "status": "Κατάσταση",
+        "assignedUser": "Ανατεθειμένος Χρήστης",
+        "images": "Εικόνες",
+        "sellers": "Πωλητές",
+        "square": "Εμβαδόν",
+        "yearBuilt": "Έτος Κατασκευής",
+        "documents": "Έγγραφα",
+        "requestType": "Τύπος Αιτήματος",
+        "price": "Τιμή",
+        "priceConverted": "Τιμή (με μετατροπή)",
+        "bedroomCount": "Αριθμός Υπνοδωματίων",
+        "bathroomCount": "Αριθμός Μπάνιων",
+        "floor": "Όροφος",
+        "floorCount": "Αριθμός Ορόφων",
+        "location": "Περιοχή",
+        "matchingRequest": "Αντίστοιχο Αίτημα",
+        "number": "Αριθμός",
+        "account": "Εταιρία",
+        "addressMap": "Χάρτης",
+        "matchingRequestCount": "Πλήθος Αντιστοιχιών",
+        "contactRole": "Ρόλος"
+    },
+    "type": {
+        "Apartment": "Διαμέρισμα",
+        "Separate House": "Μονοκατοικία",
+        "Room": "Δωμάτιο",
+        "Land Lot": "Οικόπεδο",
+        "Office": "Γραφείο",
+        "Warehouse": "Αποθήκη",
+        "Retail": "Κατάστημα",
+        "Farm": "Αγρόκτημα"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Διαμέρισμα",
+            "Separate House": "Μονοκατοικία",
+            "Office": "Γραφείο",
+            "Warehouse": "Αποθήκη",
+            "Retail": "Κατάστημα",
+            "Farm": "Αγρόκτημα",
+            "Room": "Δωμάτιο",
+            "Land Lot": "Οικόπεδο"
+        },
+        "status": {
+            "New": "Νέο",
+            "Assigned": "Σε ανάθεση",
+            "In Process": "Σε Εξέλιξη",
+            "Completed": "Ολοκληρώθηκε",
+            "Canceled": "Ακυρώθηκε",
+            "Lost": "Χάθηκε"
+        },
+        "requestType": {
+            "Rent": "Ενοικίαση",
+            "Sale": "Πώληση"
+        }
+    },
+    "links": {
+        "contacts": "Επαφές",
+        "documents": "Έγγραφα",
+        "opportunities": "Ευκαιρίες",
+        "location": "Περιοχή",
+        "account": "Εταιρία",
+        "matchingRequests": "Αντίστοιχα Αιτήματα"
+    },
+    "presetFilters": {
+        "completed": "Ολοκληρωμένα",
+        "actual": "Ενεργά",
+        "actualRent": "Ενεργά – Ενοικίαση",
+        "actualSale": "Ενεργά – Πώληση"
+    }
+}

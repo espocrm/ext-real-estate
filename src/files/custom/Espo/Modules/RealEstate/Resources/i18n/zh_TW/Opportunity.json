@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "物件",
+        "request": "需求"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "房東",
+            "Tenant": "租客",
+            "Property Manager": "物業經理"
+        }
+    },
+    "links": {
+        "property": "物件",
+        "request": "需求"
+    }
+}

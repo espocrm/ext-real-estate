@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "更新房源匹配",
+            "SendPropertyMatches": "向需求方发送匹配的房源"
+        }
+    }
+}

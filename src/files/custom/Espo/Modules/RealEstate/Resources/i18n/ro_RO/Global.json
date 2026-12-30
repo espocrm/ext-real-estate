@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Proprietate",
+        "RealEstateRequest": "Cerere",
+        "RealEstateLocation": "Locație"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Proprietăți",
+        "RealEstateRequest": "Cereri",
+        "RealEstateLocation": "Locații"
+    },
+    "dashlets": {
+        "Properties": "Proprietățile mele",
+        "Requests": "Cererile mele"
+    }
+}

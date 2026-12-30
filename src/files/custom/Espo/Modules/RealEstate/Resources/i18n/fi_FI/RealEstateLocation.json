@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Luo alue"
+    },
+    "fields": {
+        "address": "Osoite"
+    },
+    "tooltips": {
+        "address": "Tämä osoite lisätään kiinteistön osoitekenttään, kun määrität tämän alueen. Jätä tarpeettomat osoitekentät tyhjiksi."
+    }
+}

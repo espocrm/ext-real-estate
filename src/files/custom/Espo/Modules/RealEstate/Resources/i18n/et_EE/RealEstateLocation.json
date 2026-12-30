@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Loo asukoht"
+    },
+    "fields": {
+        "address": "Aadress"
+    },
+    "tooltips": {
+        "address": "See aadress lisatakse kinnisvaraobjekti aadressiväljale, kui määrate selle asukoha. Jätke mittevajalikud aadressiväljad tühjaks."
+    }
+}

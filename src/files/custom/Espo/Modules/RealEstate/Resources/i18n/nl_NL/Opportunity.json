@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Pand",
+        "request": "Aanvraag"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Verhuurder",
+            "Tenant": "Huurder",
+            "Property Manager": "Vastgoedbeheerder"
+        }
+    },
+    "links": {
+        "property": "Pand",
+        "request": "Aanvraag"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Pand",
+        "RealEstateRequest": "Aanvraag",
+        "RealEstateLocation": "Locatie"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Panden",
+        "RealEstateRequest": "Aanvragen",
+        "RealEstateLocation": "Locaties"
+    },
+    "dashlets": {
+        "Properties": "Mijn panden",
+        "Requests": "Mijn aanvragen"
+    }
+}

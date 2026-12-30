@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Konum Oluştur"
+    },
+    "fields": {
+        "address": "Adres"
+    },
+    "tooltips": {
+        "address": "Bu konumu belirttiğinizde bu adres mülkün adres alanına eklenir. Gerekli olmayan adres alanlarını boş bırakın."
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "清單 (用於物件)",
+        "listForRequest": "清單 (用於需求)"
+    },
+    "labels": {
+        "Real Estate": "房地產",
+        "Locations": "區域",
+        "Property Matching": "物件配對"
+    },
+    "descriptions": {
+        "realEstateSettings": "房地產擴充功能的參數。",
+        "realEstateLocations": "管理房地產區域。",
+        "propertyMatching": "配對設定。"
+    }
+}

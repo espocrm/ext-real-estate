@@ -1,8 +1,11 @@
 {
-  "labels": {
-    "Create Location": "Cr�er Emplacement"
-  },
-  "fields": {
-    "address": "Adresse"
-  }
+    "labels": {
+        "Create RealEstateLocation": "Créer un emplacement"
+    },
+    "fields": {
+        "address": "Adresse"
+    },
+    "tooltips": {
+        "address": "Cette adresse sera insérée dans le champ adresse du bien dès que vous indiquerez cet emplacement. Laissez vides les champs d'adresse inutiles."
+    }
 }

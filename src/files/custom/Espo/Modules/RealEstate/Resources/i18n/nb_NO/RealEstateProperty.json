@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Opprett eiendom",
+        "Matching Requests": "Matchende forespørsler",
+        "Locations": "Områder"
+    },
+    "fields": {
+        "type": "Type",
+        "address": "Adresse",
+        "contacts": "Kontakter",
+        "status": "Status",
+        "assignedUser": "Tildelt bruker",
+        "images": "Bilder",
+        "sellers": "Selgere",
+        "square": "Areal",
+        "yearBuilt": "Byggeår",
+        "documents": "Dokumenter",
+        "requestType": "Forespørselstype",
+        "price": "Pris",
+        "priceConverted": "Pris (konvertert)",
+        "bedroomCount": "Antall soverom",
+        "bathroomCount": "Antall bad",
+        "floor": "Etasje",
+        "floorCount": "Antall etasjer",
+        "location": "Område",
+        "matchingRequest": "Matchende forespørsel",
+        "number": "Nummer",
+        "account": "Konto",
+        "addressMap": "Kart",
+        "matchingRequestCount": "Antall treff",
+        "contactRole": "Rolle"
+    },
+    "type": {
+        "Apartment": "Leilighet",
+        "Separate House": "Enebolig",
+        "Room": "Rom",
+        "Land Lot": "Tomt",
+        "Office": "Kontor",
+        "Warehouse": "Lager",
+        "Retail": "Butikklokale",
+        "Farm": "Gårdsbruk"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Leilighet",
+            "Separate House": "Enebolig",
+            "Office": "Kontor",
+            "Warehouse": "Lager",
+            "Retail": "Butikklokale",
+            "Farm": "Gårdsbruk",
+            "Room": "Rom",
+            "Land Lot": "Tomt"
+        },
+        "status": {
+            "New": "Ny",
+            "Assigned": "Tildelt",
+            "In Process": "Under behandling",
+            "Completed": "Gjennomført",
+            "Canceled": "Avbrutt",
+            "Lost": "Tapt"
+        },
+        "requestType": {
+            "Rent": "Leie",
+            "Sale": "Salg"
+        }
+    },
+    "links": {
+        "contacts": "Kontakter",
+        "documents": "Dokumenter",
+        "opportunities": "Muligheter",
+        "location": "Område",
+        "account": "Konto",
+        "matchingRequests": "Matchende forespørsler"
+    },
+    "presetFilters": {
+        "completed": "Gjennomførte",
+        "actual": "Aktuelle",
+        "actualRent": "Aktuelle – leie",
+        "actualSale": "Aktuelle – salg"
+    }
+}

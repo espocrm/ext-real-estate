@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Īpašums",
+        "request": "Pieprasījums"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Izīrētājs",
+            "Tenant": "Īrnieks",
+            "Property Manager": "Īpašuma pārvaldnieks"
+        }
+    },
+    "links": {
+        "property": "Īpašums",
+        "request": "Pieprasījums"
+    }
+}

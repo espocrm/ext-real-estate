@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "جائیداد",
+        "RealEstateRequest": "درخواست",
+        "RealEstateLocation": "مقام"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "جائیدادیں",
+        "RealEstateRequest": "درخواستیں",
+        "RealEstateLocation": "مقامات"
+    },
+    "dashlets": {
+        "Properties": "میری جائیدادیں",
+        "Requests": "میری درخواستیں"
+    }
+}

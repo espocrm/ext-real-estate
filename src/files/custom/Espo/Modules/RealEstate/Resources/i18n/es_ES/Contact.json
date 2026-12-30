@@ -1,19 +1,19 @@
 {
-  "fields": {
-    "properties": "Fincas",
-    "propertyRole": "Rol"
-  },
-  "options": {
-    "propertyRole": {
-      "Landlord": "Propietario",
-      "Tenant": "Inquilino",
-      "Property Manager": "Administrador de la Finca",
-      "Requester": "Solicitante"
+    "fields": {
+        "properties": "Inmuebles",
+        "propertyRole": "Rol"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Propietario",
+            "Tenant": "Inquilino",
+            "Property Manager": "Administrador del Inmueble",
+            "Requester": "Solicitante"
+        }
+    },
+    "links": {
+        "properties": "Inmuebles",
+        "requests": "Solicitudes",
+        "requestsPrimary": "Solicitudes (Contacto Principal)"
     }
-  },
-  "links": {
-    "properties": "Fincas",
-    "requests": "Solicitudes",
-    "requestsPrimary": "Solicitudes (Principales)"
-  }
 }

@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Saraksts (īpašumam)",
+        "listForRequest": "Saraksts (pieprasījumam)"
+    },
+    "labels": {
+        "Real Estate": "Nekustamais īpašums",
+        "Locations": "Atrašanās vietas",
+        "Property Matching": "Īpašumu atbilstība"
+    },
+    "descriptions": {
+        "realEstateSettings": "Nekustamā īpašuma paplašinājuma parametri.",
+        "realEstateLocations": "Pārvaldīt nekustamā īpašuma atrašanās vietas.",
+        "propertyMatching": "Atbilstības konfigurācija."
+    }
+}

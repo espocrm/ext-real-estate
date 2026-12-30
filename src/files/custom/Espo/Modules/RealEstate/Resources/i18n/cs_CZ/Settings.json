@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Výchozí provize z prodeje (%)",
+        "rentMarkup": "Výchozí provize z pronájmu (%)",
+        "realEstateEmailSending": "Informovat poptávající e-mailem o odpovídajících nemovitostech",
+        "realEstatePropertyTemplate": "Emailová šablona pro nemovitost",
+        "realEstateEmailSendingAssignedUserCc": "Přidat přiřazeného uživatele do kopie"
+    }
+}

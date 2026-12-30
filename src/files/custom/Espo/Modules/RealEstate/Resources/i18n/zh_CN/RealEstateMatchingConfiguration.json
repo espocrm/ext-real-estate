@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "用于匹配的字段列表"
+    },
+    "messages": {
+        "typeFieldsMap": "各房源类型可用的字段"
+    }
+}

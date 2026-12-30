@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "Mise à jour de la correspondance des biens",
+            "SendPropertyMatches": "Envoyer les biens correspondants aux demandeurs"
+        }
+    }
+}

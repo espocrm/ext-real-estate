@@ -1,61 +1,81 @@
 {
-  "labels": {
-    "Create RealEstateProperty": "Cr�er un Bien",
-    "Matching Requests": "Biens correpondants"
-  },
-  "fields": {
-    "address": "Adresse",
-    "status": "Statut",
-    "assignedUser": "Utilisateur assign�",
-    "sellers": "Vendeurs",
-    "square": "Surface",
-    "yearBuilt": "Ann�e de construction",
-    "requestType": "Type de Demande",
-    "price": "Prix",
-    "priceConverted": "Prix ??(converti)",
-    "bedroomCount": "Nombre de Chambres",
-    "bathroomCount": "Nombre de Salle de Bain",
-    "floor": "Niveau",
-    "floorCount": "Nombre Niveaux",
-    "location": "Emplacement",
-    "matchingRequest": "Biens correspondants",
-    "number": "Nombre",
-    "account": "Compte",
-    "addressMap": "Carte"
-  },
-  "options": {
+    "labels": {
+        "Create RealEstateProperty": "Créer un bien",
+        "Matching Requests": "Demandes correspondantes",
+        "Locations": "Emplacements"
+    },
+    "fields": {
+        "type": "Type",
+        "address": "Adresse",
+        "contacts": "Contacts",
+        "status": "Statut",
+        "assignedUser": "Utilisateur assigné",
+        "images": "Images",
+        "sellers": "Vendeurs",
+        "square": "Surface",
+        "yearBuilt": "Année de construction",
+        "documents": "Documents",
+        "requestType": "Type de demande",
+        "price": "Prix",
+        "priceConverted": "Prix (converti)",
+        "bedroomCount": "Nombre de chambres",
+        "bathroomCount": "Nombre de salles de bain",
+        "floor": "Étage",
+        "floorCount": "Nombre d'étages",
+        "location": "Emplacement",
+        "matchingRequest": "Demande correspondante",
+        "number": "Numéro",
+        "account": "Compte",
+        "addressMap": "Carte",
+        "matchingRequestCount": "Nombre de correspondances",
+        "contactRole": "Rôle"
+    },
     "type": {
-      "Apartment": "Appartement",
-      "Separate House": "Maison Individuelle",
-      "Office": "Bureau",
-      "Warehouse": "Entrep�t",
-      "Retail": "Commerce",
-      "Farm": "Ferme",
-      "Room": "Chambre",
-      "Land Lot": "Terrain"
+        "Apartment": "Appartement",
+        "Separate House": "Maison individuelle",
+        "Room": "Chambre",
+        "Land Lot": "Terrain",
+        "Office": "Bureau",
+        "Warehouse": "Entrepôt",
+        "Retail": "Commerce",
+        "Farm": "Ferme"
     },
-    "status": {
-      "New": "Neuf",
-      "Assigned": "Assign�",
-      "In Process": "En cours",
-      "Completed": "Termin�",
-      "Canceled": "Annul�",
-      "Lost": "Perdu"
+    "options": {
+        "type": {
+            "Apartment": "Appartement",
+            "Separate House": "Maison individuelle",
+            "Office": "Bureau",
+            "Warehouse": "Entrepôt",
+            "Retail": "Commerce",
+            "Farm": "Ferme",
+            "Room": "Chambre",
+            "Land Lot": "Terrain"
+        },
+        "status": {
+            "New": "Nouveau",
+            "Assigned": "Assigné",
+            "In Process": "En cours",
+            "Completed": "Terminé",
+            "Canceled": "Annulé",
+            "Lost": "Perdu"
+        },
+        "requestType": {
+            "Rent": "Location",
+            "Sale": "Vente"
+        }
     },
-    "requestType": {
-      "Rent": "Loyer",
-      "Sale": "Vente"
+    "links": {
+        "contacts": "Contacts",
+        "documents": "Documents",
+        "opportunities": "Opportunités",
+        "location": "Emplacement",
+        "account": "Compte",
+        "matchingRequests": "Demandes correspondantes"
+    },
+    "presetFilters": {
+        "completed": "Terminés",
+        "actual": "En cours",
+        "actualRent": "Locations en cours",
+        "actualSale": "Ventes en cours"
     }
-  },
-  "links": {
-    "opportunities": "Opportunit�s",
-    "location": "Emplacement",
-    "account": "Compte"
-  },
-  "presetFilters": {
-    "completed": "Termin�",
-    "actual": "Actuel",
-    "actualRent": "Location en Cours",
-    "actualSale": "Vente en Cours"
-  }
 }

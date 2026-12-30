@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "العمولة الافتراضية للبيع (%)",
+        "rentMarkup": "العمولة الافتراضية للإيجار (%)",
+        "realEstateEmailSending": "مراسلة مقدمي الطلبات بالبريد الإلكتروني بشأن العقارات المطابقة",
+        "realEstatePropertyTemplate": "قالب البريد الإلكتروني للعقار",
+        "realEstateEmailSendingAssignedUserCc": "إضافة المستخدم المعيَّن إلى CC"
+    }
+}

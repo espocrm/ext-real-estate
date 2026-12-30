@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Skapa förfrågan",
+        "Matching Properties": "Matchande fastigheter",
+        "Create Opportunity": "Skapa möjlighet",
+        "Not Interested": "Inte intresserad",
+        "Unset Not Interested": "Ta bort \"Inte intresserad\"",
+        "Locations": "Områden",
+        "Min": "Min.",
+        "Max": "Max."
+    },
+    "fields": {
+        "status": "Status",
+        "assignedUser": "Tilldelad användare",
+        "type": "Typ",
+        "propertyType": "Fastighetstyp",
+        "number": "Nummer",
+        "contact": "Kontakt",
+        "contacts": "Kontakter",
+        "fromPrice": "Min. pris",
+        "toPrice": "Max. pris",
+        "fromSquare": "Min. yta",
+        "toSquare": "Max. yta",
+        "fromBedroomCount": "Min. antal sovrum",
+        "toBedroomCount": "Max. antal sovrum",
+        "fromBathroomCount": "Min. antal badrum",
+        "toBathroomCount": "Max. antal badrum",
+        "fromFloor": "Min. våning",
+        "toFloor": "Max. våning",
+        "fromFloorCount": "Min. antal våningar",
+        "toFloorCount": "Max. antal våningar",
+        "fromPriceConverted": "Min. pris (konverterat)",
+        "toPriceConverted": "Max. pris (konverterat)",
+        "price": "Pris",
+        "bedroomCount": "Antal sovrum",
+        "bathroomCount": "Antal badrum",
+        "floor": "Våning",
+        "floorCount": "Antal våningar",
+        "square": "Yta",
+        "locations": "Områden",
+        "matchingProperty": "Matchande fastighet",
+        "yearBuilt": "Byggår",
+        "fromYearBuilt": "Min. byggår",
+        "toYearBuilt": "Max. byggår",
+        "matchingPropertyCount": "Antal matchningar"
+    },
+    "links": {
+        "contact": "Kontakt",
+        "contacts": "Kontakter",
+        "opportunities": "Möjligheter",
+        "locations": "Områden",
+        "matchingProperties": "Matchande fastigheter"
+    },
+    "options": {
+        "status": {
+            "New": "Ny",
+            "Assigned": "Tilldelad",
+            "In Process": "Pågående",
+            "Completed": "Slutförd",
+            "Canceled": "Avbruten",
+            "Lost": "Förlorad"
+        },
+        "type": {
+            "Rent": "Hyra",
+            "Sale": "Försäljning"
+        },
+        "propertyType": {
+            "Apartment": "Lägenhet",
+            "Separate House": "Fristående hus",
+            "Office": "Kontor",
+            "Warehouse": "Lager",
+            "Retail": "Butikslokal",
+            "Farm": "Lantbruk"
+        }
+    },
+    "presetFilters": {
+        "completed": "Slutförda",
+        "actual": "Aktuella",
+        "actualRent": "Aktuella – hyra",
+        "actualSale": "Aktuella – försäljning"
+    }
+}

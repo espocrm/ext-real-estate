@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Imóvel",
+        "request": "Solicitação"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Locador",
+            "Tenant": "Inquilino",
+            "Property Manager": "Administrador do Imóvel"
+        }
+    },
+    "links": {
+        "property": "Imóvel",
+        "request": "Solicitação"
+    }
+}

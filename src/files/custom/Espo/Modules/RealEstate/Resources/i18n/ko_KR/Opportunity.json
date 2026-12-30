@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "매물",
+        "request": "의뢰"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "임대인",
+            "Tenant": "임차인",
+            "Property Manager": "부동산 관리인"
+        }
+    },
+    "links": {
+        "property": "매물",
+        "request": "의뢰"
+    }
+}

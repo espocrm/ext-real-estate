@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Vaikimisi vahendustasu müügil (%)",
+        "rentMarkup": "Vaikimisi vahendustasu üürimisel (%)",
+        "realEstateEmailSending": "Teavita päringu esitajaid sobivatest kinnisvaraobjektidest e-kirjaga",
+        "realEstatePropertyTemplate": "Kinnisvaraobjekti e-kirjamall",
+        "realEstateEmailSendingAssignedUserCc": "Lisa vastutaja koopia saajaks"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Buat Lokasi"
+    },
+    "fields": {
+        "address": "Alamat"
+    },
+    "tooltips": {
+        "address": "Alamat ini akan dimasukkan ke bidang alamat properti setelah Anda menentukan lokasi ini. Biarkan bidang alamat yang tidak diperlukan tetap kosong."
+    }
+}

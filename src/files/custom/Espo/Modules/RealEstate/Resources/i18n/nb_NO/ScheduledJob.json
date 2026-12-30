@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "Oppdatering av eiendomsmatching",
+            "SendPropertyMatches": "Send matchende eiendommer til boligsøkere"
+        }
+    }
+}

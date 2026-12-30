@@ -1,17 +1,17 @@
 {
-  "fields": {
-    "property": "Immobile",
-    "request": "Richiesta"
-  },
-  "options": {
-    "contactRole": {
-      "Landlord": "Proprietario",
-      "Tenant": "Inquilino",
-      "Property Manager": "Amministratore Immobile"
+    "fields": {
+        "property": "Immobile",
+        "request": "Richiesta"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Proprietario",
+            "Tenant": "Inquilino",
+            "Property Manager": "Amministratore dell'Immobile"
+        }
+    },
+    "links": {
+        "property": "Immobile",
+        "request": "Richiesta"
     }
-  },
-  "links": {
-    "property": "Immobile",
-    "request": "Richiesta"
-  }
 }

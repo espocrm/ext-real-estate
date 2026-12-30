@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Fastigheter",
+        "propertyRole": "Roll"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Hyresvärd",
+            "Tenant": "Hyresgäst",
+            "Property Manager": "Fastighetsförvaltare",
+            "Requester": "Sökande"
+        }
+    },
+    "links": {
+        "properties": "Fastigheter",
+        "requests": "Förfrågningar",
+        "requestsPrimary": "Förfrågningar (primär kontakt)"
+    }
+}

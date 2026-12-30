@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "נכסים",
+        "propertyRole": "תפקיד"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "משכיר",
+            "Tenant": "שוכר",
+            "Property Manager": "מנהל נכס",
+            "Requester": "מבקש"
+        }
+    },
+    "links": {
+        "properties": "נכסים",
+        "requests": "בקשות",
+        "requestsPrimary": "בקשות (איש קשר ראשי)"
+    }
+}

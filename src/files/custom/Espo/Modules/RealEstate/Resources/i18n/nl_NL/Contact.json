@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Panden",
+        "propertyRole": "Rol"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Verhuurder",
+            "Tenant": "Huurder",
+            "Property Manager": "Vastgoedbeheerder",
+            "Requester": "Aanvrager"
+        }
+    },
+    "links": {
+        "properties": "Panden",
+        "requests": "Aanvragen",
+        "requestsPrimary": "Aanvragen (primair contact)"
+    }
+}

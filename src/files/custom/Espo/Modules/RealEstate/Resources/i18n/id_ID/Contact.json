@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Properti",
+        "propertyRole": "Peran"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Pemilik",
+            "Tenant": "Penyewa",
+            "Property Manager": "Pengelola Properti",
+            "Requester": "Peminta"
+        }
+    },
+    "links": {
+        "properties": "Properti",
+        "requests": "Permintaan",
+        "requestsPrimary": "Permintaan (Kontak Utama)"
+    }
+}

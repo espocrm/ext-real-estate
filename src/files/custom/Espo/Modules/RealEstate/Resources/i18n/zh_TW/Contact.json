@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "物件",
+        "propertyRole": "角色"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "房東",
+            "Tenant": "租客",
+            "Property Manager": "物業經理",
+            "Requester": "需求方"
+        }
+    },
+    "links": {
+        "properties": "物件",
+        "requests": "需求",
+        "requestsPrimary": "需求 (主要聯絡人)"
+    }
+}

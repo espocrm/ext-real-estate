@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "매물 등록",
+        "Matching Requests": "일치하는 의뢰",
+        "Locations": "지역"
+    },
+    "fields": {
+        "type": "유형",
+        "address": "주소",
+        "contacts": "담당자",
+        "status": "상태",
+        "assignedUser": "담당 사용자",
+        "images": "이미지",
+        "sellers": "매도인",
+        "square": "면적",
+        "yearBuilt": "준공 연도",
+        "documents": "문서",
+        "requestType": "의뢰 유형",
+        "price": "가격",
+        "priceConverted": "가격(환산)",
+        "bedroomCount": "침실 수",
+        "bathroomCount": "욕실 수",
+        "floor": "층",
+        "floorCount": "총 층수",
+        "location": "지역",
+        "matchingRequest": "일치하는 의뢰",
+        "number": "번호",
+        "account": "고객사",
+        "addressMap": "지도",
+        "matchingRequestCount": "일치 건수",
+        "contactRole": "역할"
+    },
+    "type": {
+        "Apartment": "아파트",
+        "Separate House": "단독 주택",
+        "Room": "방",
+        "Land Lot": "토지",
+        "Office": "사무실",
+        "Warehouse": "창고",
+        "Retail": "상가",
+        "Farm": "농장"
+    },
+    "options": {
+        "type": {
+            "Apartment": "아파트",
+            "Separate House": "단독 주택",
+            "Office": "사무실",
+            "Warehouse": "창고",
+            "Retail": "상가",
+            "Farm": "농장",
+            "Room": "방",
+            "Land Lot": "토지"
+        },
+        "status": {
+            "New": "신규",
+            "Assigned": "할당됨",
+            "In Process": "처리 중",
+            "Completed": "완료",
+            "Canceled": "취소",
+            "Lost": "실주"
+        },
+        "requestType": {
+            "Rent": "임대",
+            "Sale": "매매"
+        }
+    },
+    "links": {
+        "contacts": "담당자",
+        "documents": "문서",
+        "opportunities": "영업 기회",
+        "location": "지역",
+        "account": "고객사",
+        "matchingRequests": "일치하는 의뢰"
+    },
+    "presetFilters": {
+        "completed": "완료",
+        "actual": "진행 중",
+        "actualRent": "진행 중 - 임대",
+        "actualSale": "진행 중 - 매매"
+    }
+}

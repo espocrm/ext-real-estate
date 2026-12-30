@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "רשימה (עבור נכס)",
+        "listForRequest": "רשימה (עבור בקשה)"
+    },
+    "labels": {
+        "Real Estate": "נדל\"ן",
+        "Locations": "מיקומים",
+        "Property Matching": "התאמת נכסים"
+    },
+    "descriptions": {
+        "realEstateSettings": "פרמטרים של הרחבת הנדל\"ן.",
+        "realEstateLocations": "ניהול מיקומים עבור נדל\"ן.",
+        "propertyMatching": "הגדרות התאמה."
+    }
+}

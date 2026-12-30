@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Sukurti užklausą",
+        "Matching Properties": "Atitinkantys NT objektai",
+        "Create Opportunity": "Sukurti pardavimo galimybę",
+        "Not Interested": "Nesidomi",
+        "Unset Not Interested": "Pašalinti žymą „Nesidomi“",
+        "Locations": "Vietovės",
+        "Min": "Min.",
+        "Max": "Maks."
+    },
+    "fields": {
+        "status": "Statusas",
+        "assignedUser": "Priskirtas darbuotojas",
+        "type": "Tipas",
+        "propertyType": "NT objekto tipas",
+        "number": "Numeris",
+        "contact": "Kontaktas",
+        "contacts": "Kontaktai",
+        "fromPrice": "Min. kaina",
+        "toPrice": "Maks. kaina",
+        "fromSquare": "Min. plotas",
+        "toSquare": "Maks. plotas",
+        "fromBedroomCount": "Min. miegamųjų skaičius",
+        "toBedroomCount": "Maks. miegamųjų skaičius",
+        "fromBathroomCount": "Min. vonios kambarių skaičius",
+        "toBathroomCount": "Maks. vonios kambarių skaičius",
+        "fromFloor": "Min. aukštas",
+        "toFloor": "Maks. aukštas",
+        "fromFloorCount": "Min. aukštų skaičius",
+        "toFloorCount": "Maks. aukštų skaičius",
+        "fromPriceConverted": "Min. kaina (konvertuota)",
+        "toPriceConverted": "Maks. kaina (konvertuota)",
+        "price": "Kaina",
+        "bedroomCount": "Miegamųjų skaičius",
+        "bathroomCount": "Vonios kambarių skaičius",
+        "floor": "Aukštas",
+        "floorCount": "Aukštų skaičius",
+        "square": "Plotas",
+        "locations": "Vietovės",
+        "matchingProperty": "Atitinkantis NT objektas",
+        "yearBuilt": "Statybos metai",
+        "fromYearBuilt": "Min. statybos metai",
+        "toYearBuilt": "Maks. statybos metai",
+        "matchingPropertyCount": "Atitikmenų skaičius"
+    },
+    "links": {
+        "contact": "Kontaktas",
+        "contacts": "Kontaktai",
+        "opportunities": "Galimybės",
+        "locations": "Vietovės",
+        "matchingProperties": "Atitinkantys NT objektai"
+    },
+    "options": {
+        "status": {
+            "New": "Nauja",
+            "Assigned": "Priskirta",
+            "In Process": "Vykdoma",
+            "Completed": "Užbaigta",
+            "Canceled": "Atšaukta",
+            "Lost": "Prarasta"
+        },
+        "type": {
+            "Rent": "Nuoma",
+            "Sale": "Pardavimas"
+        },
+        "propertyType": {
+            "Apartment": "Butas",
+            "Separate House": "Atskiras namas",
+            "Office": "Biuras",
+            "Warehouse": "Sandėlis",
+            "Retail": "Prekybos patalpos",
+            "Farm": "Ūkis"
+        }
+    },
+    "presetFilters": {
+        "completed": "Užbaigtos",
+        "actual": "Aktualios",
+        "actualRent": "Aktualios – nuoma",
+        "actualSale": "Aktualios – pardavimas"
+    }
+}

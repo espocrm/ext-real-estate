@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "物件",
+        "RealEstateRequest": "需求",
+        "RealEstateLocation": "區域"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "物件",
+        "RealEstateRequest": "需求",
+        "RealEstateLocation": "區域"
+    },
+    "dashlets": {
+        "Properties": "我的物件",
+        "Requests": "我的需求"
+    }
+}

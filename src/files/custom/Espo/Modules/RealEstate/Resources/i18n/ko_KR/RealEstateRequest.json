@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "의뢰 등록",
+        "Matching Properties": "일치하는 매물",
+        "Create Opportunity": "영업 기회 등록",
+        "Not Interested": "관심 없음",
+        "Unset Not Interested": "'관심 없음' 해제",
+        "Locations": "지역",
+        "Min": "최소",
+        "Max": "최대"
+    },
+    "fields": {
+        "status": "상태",
+        "assignedUser": "담당 사용자",
+        "type": "유형",
+        "propertyType": "매물 유형",
+        "number": "번호",
+        "contact": "담당자",
+        "contacts": "담당자",
+        "fromPrice": "최소 가격",
+        "toPrice": "최대 가격",
+        "fromSquare": "최소 면적",
+        "toSquare": "최대 면적",
+        "fromBedroomCount": "최소 침실 수",
+        "toBedroomCount": "최대 침실 수",
+        "fromBathroomCount": "최소 욕실 수",
+        "toBathroomCount": "최대 욕실 수",
+        "fromFloor": "최소 층",
+        "toFloor": "최대 층",
+        "fromFloorCount": "최소 총 층수",
+        "toFloorCount": "최대 총 층수",
+        "fromPriceConverted": "최소 가격(환산)",
+        "toPriceConverted": "최대 가격(환산)",
+        "price": "가격",
+        "bedroomCount": "침실 수",
+        "bathroomCount": "욕실 수",
+        "floor": "층",
+        "floorCount": "총 층수",
+        "square": "면적",
+        "locations": "지역",
+        "matchingProperty": "일치하는 매물",
+        "yearBuilt": "준공 연도",
+        "fromYearBuilt": "최소 준공 연도",
+        "toYearBuilt": "최대 준공 연도",
+        "matchingPropertyCount": "일치 건수"
+    },
+    "links": {
+        "contact": "담당자",
+        "contacts": "담당자",
+        "opportunities": "영업 기회",
+        "locations": "지역",
+        "matchingProperties": "일치하는 매물"
+    },
+    "options": {
+        "status": {
+            "New": "신규",
+            "Assigned": "할당됨",
+            "In Process": "처리 중",
+            "Completed": "완료",
+            "Canceled": "취소",
+            "Lost": "실주"
+        },
+        "type": {
+            "Rent": "임대",
+            "Sale": "매매"
+        },
+        "propertyType": {
+            "Apartment": "아파트",
+            "Separate House": "단독 주택",
+            "Office": "사무실",
+            "Warehouse": "창고",
+            "Retail": "상가",
+            "Farm": "농장"
+        }
+    },
+    "presetFilters": {
+        "completed": "완료",
+        "actual": "진행 중",
+        "actualRent": "진행 중 - 임대",
+        "actualSale": "진행 중 - 매매"
+    }
+}

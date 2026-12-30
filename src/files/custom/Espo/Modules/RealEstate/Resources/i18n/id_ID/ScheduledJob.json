@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "Pembaruan Pencocokan Properti",
+            "SendPropertyMatches": "Kirim Properti yang Cocok ke Peminta"
+        }
+    }
+}

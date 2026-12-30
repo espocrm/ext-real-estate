@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Ingatlan",
+        "RealEstateRequest": "Igény",
+        "RealEstateLocation": "Helyszín"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Ingatlanok",
+        "RealEstateRequest": "Igények",
+        "RealEstateLocation": "Helyszínek"
+    },
+    "dashlets": {
+        "Properties": "Saját ingatlanok",
+        "Requests": "Saját igények"
+    }
+}

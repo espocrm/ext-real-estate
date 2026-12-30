@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Aanvraag aanmaken",
+        "Matching Properties": "Overeenkomende panden",
+        "Create Opportunity": "Creëer Kans",
+        "Not Interested": "Niet geïnteresseerd",
+        "Unset Not Interested": "'Niet geïnteresseerd' ongedaan maken",
+        "Locations": "Locaties",
+        "Min": "Min.",
+        "Max": "Max."
+    },
+    "fields": {
+        "status": "Status",
+        "assignedUser": "Toegewezen gebruiker",
+        "type": "Type",
+        "propertyType": "Type pand",
+        "number": "Nummer",
+        "contact": "Contact",
+        "contacts": "Contacten",
+        "fromPrice": "Min. prijs",
+        "toPrice": "Max. prijs",
+        "fromSquare": "Min. oppervlakte",
+        "toSquare": "Max. oppervlakte",
+        "fromBedroomCount": "Min. aantal slaapkamers",
+        "toBedroomCount": "Max. aantal slaapkamers",
+        "fromBathroomCount": "Min. aantal badkamers",
+        "toBathroomCount": "Max. aantal badkamers",
+        "fromFloor": "Min. verdieping",
+        "toFloor": "Max. verdieping",
+        "fromFloorCount": "Min. aantal verdiepingen",
+        "toFloorCount": "Max. aantal verdiepingen",
+        "fromPriceConverted": "Min. prijs (geconverteerd)",
+        "toPriceConverted": "Max. prijs (geconverteerd)",
+        "price": "Prijs",
+        "bedroomCount": "Aantal slaapkamers",
+        "bathroomCount": "Aantal badkamers",
+        "floor": "Verdieping",
+        "floorCount": "Aantal verdiepingen",
+        "square": "Oppervlakte",
+        "locations": "Locaties",
+        "matchingProperty": "Overeenkomend pand",
+        "yearBuilt": "Bouwjaar",
+        "fromYearBuilt": "Min. bouwjaar",
+        "toYearBuilt": "Max. bouwjaar",
+        "matchingPropertyCount": "Aantal overeenkomsten"
+    },
+    "links": {
+        "contact": "Contact",
+        "contacts": "Contacten",
+        "opportunities": "Kansen",
+        "locations": "Locaties",
+        "matchingProperties": "Overeenkomende panden"
+    },
+    "options": {
+        "status": {
+            "New": "Nieuw",
+            "Assigned": "Toegewezen",
+            "In Process": "In behandeling",
+            "Completed": "Voltooid",
+            "Canceled": "Geannuleerd",
+            "Lost": "Verloren"
+        },
+        "type": {
+            "Rent": "Huur",
+            "Sale": "Verkoop"
+        },
+        "propertyType": {
+            "Apartment": "Appartement",
+            "Separate House": "Vrijstaand huis",
+            "Office": "Kantoor",
+            "Warehouse": "Magazijn",
+            "Retail": "Winkelruimte",
+            "Farm": "Boerderij"
+        }
+    },
+    "presetFilters": {
+        "completed": "Voltooid",
+        "actual": "Actueel",
+        "actualRent": "Actueel – huur",
+        "actualSale": "Actueel – verkoop"
+    }
+}

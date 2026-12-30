@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Creează cerere",
+        "Matching Properties": "Proprietăți potrivite",
+        "Create Opportunity": "Creează oportunitate",
+        "Not Interested": "Neinteresat",
+        "Unset Not Interested": "Anulează „Neinteresat”",
+        "Locations": "Locații",
+        "Min": "Min.",
+        "Max": "Max."
+    },
+    "fields": {
+        "status": "Stare",
+        "assignedUser": "Utilizator alocat",
+        "type": "Tip",
+        "propertyType": "Tipul proprietății",
+        "number": "Număr",
+        "contact": "Contact",
+        "contacts": "Contacte",
+        "fromPrice": "Preț min.",
+        "toPrice": "Preț max.",
+        "fromSquare": "Suprafață min.",
+        "toSquare": "Suprafață max.",
+        "fromBedroomCount": "Număr de dormitoare min.",
+        "toBedroomCount": "Număr de dormitoare max.",
+        "fromBathroomCount": "Număr de băi min.",
+        "toBathroomCount": "Număr de băi max.",
+        "fromFloor": "Etaj min.",
+        "toFloor": "Etaj max.",
+        "fromFloorCount": "Număr de etaje min.",
+        "toFloorCount": "Număr de etaje max.",
+        "fromPriceConverted": "Preț min. (convertit)",
+        "toPriceConverted": "Preț max. (convertit)",
+        "price": "Preț",
+        "bedroomCount": "Număr de dormitoare",
+        "bathroomCount": "Număr de băi",
+        "floor": "Etaj",
+        "floorCount": "Număr de etaje",
+        "square": "Suprafață",
+        "locations": "Locații",
+        "matchingProperty": "Proprietate potrivită",
+        "yearBuilt": "Anul construcției",
+        "fromYearBuilt": "Anul construcției min.",
+        "toYearBuilt": "Anul construcției max.",
+        "matchingPropertyCount": "Număr de potriviri"
+    },
+    "links": {
+        "contact": "Contact",
+        "contacts": "Contacte",
+        "opportunities": "Oportunități",
+        "locations": "Locații",
+        "matchingProperties": "Proprietăți potrivite"
+    },
+    "options": {
+        "status": {
+            "New": "Nouă",
+            "Assigned": "Alocată",
+            "In Process": "În desfășurare",
+            "Completed": "Finalizată",
+            "Canceled": "Anulată",
+            "Lost": "Pierdută"
+        },
+        "type": {
+            "Rent": "Închiriere",
+            "Sale": "Vânzare"
+        },
+        "propertyType": {
+            "Apartment": "Apartament",
+            "Separate House": "Casă individuală",
+            "Office": "Birou",
+            "Warehouse": "Depozit",
+            "Retail": "Spațiu comercial",
+            "Farm": "Fermă"
+        }
+    },
+    "presetFilters": {
+        "completed": "Finalizate",
+        "actual": "Active",
+        "actualRent": "Active – închiriere",
+        "actualSale": "Active – vânzare"
+    }
+}

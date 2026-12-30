@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Tạo bất động sản",
+        "Matching Requests": "Yêu cầu phù hợp",
+        "Locations": "Khu vực"
+    },
+    "fields": {
+        "type": "Loại",
+        "address": "Địa chỉ",
+        "contacts": "Người liên hệ",
+        "status": "Trạng thái",
+        "assignedUser": "Người phụ trách",
+        "images": "Hình ảnh",
+        "sellers": "Người bán",
+        "square": "Diện tích",
+        "yearBuilt": "Năm xây dựng",
+        "documents": "Tài liệu",
+        "requestType": "Loại yêu cầu",
+        "price": "Giá",
+        "priceConverted": "Giá (đã quy đổi)",
+        "bedroomCount": "Số phòng ngủ",
+        "bathroomCount": "Số phòng tắm",
+        "floor": "Tầng",
+        "floorCount": "Số tầng",
+        "location": "Khu vực",
+        "matchingRequest": "Yêu cầu phù hợp",
+        "number": "Số",
+        "account": "Tài khoản",
+        "addressMap": "Bản đồ",
+        "matchingRequestCount": "Số lượng phù hợp",
+        "contactRole": "Vai trò"
+    },
+    "type": {
+        "Apartment": "Căn hộ",
+        "Separate House": "Nhà riêng",
+        "Room": "Phòng",
+        "Land Lot": "Lô đất",
+        "Office": "Văn phòng",
+        "Warehouse": "Nhà kho",
+        "Retail": "Mặt bằng bán lẻ",
+        "Farm": "Trang trại"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Căn hộ",
+            "Separate House": "Nhà riêng",
+            "Office": "Văn phòng",
+            "Warehouse": "Nhà kho",
+            "Retail": "Mặt bằng bán lẻ",
+            "Farm": "Trang trại",
+            "Room": "Phòng",
+            "Land Lot": "Lô đất"
+        },
+        "status": {
+            "New": "Mới",
+            "Assigned": "Đã giao",
+            "In Process": "Đang xử lý",
+            "Completed": "Hoàn thành",
+            "Canceled": "Đã hủy",
+            "Lost": "Thất bại"
+        },
+        "requestType": {
+            "Rent": "Cho thuê",
+            "Sale": "Bán"
+        }
+    },
+    "links": {
+        "contacts": "Người liên hệ",
+        "documents": "Tài liệu",
+        "opportunities": "Cơ hội",
+        "location": "Khu vực",
+        "account": "Tài khoản",
+        "matchingRequests": "Yêu cầu phù hợp"
+    },
+    "presetFilters": {
+        "completed": "Hoàn thành",
+        "actual": "Đang mở",
+        "actualRent": "Đang mở – Cho thuê",
+        "actualSale": "Đang mở – Bán"
+    }
+}

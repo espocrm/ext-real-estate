@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Комісія за замовчуванням при продажу (%)",
+        "rentMarkup": "Комісія за замовчуванням при оренді (%)",
+        "realEstateEmailSending": "Повідомляти запитувачів електронною поштою про відповідні об'єкти",
+        "realEstatePropertyTemplate": "Шаблон листа для об'єкта нерухомості",
+        "realEstateEmailSendingAssignedUserCc": "Додавати відповідального в копію"
+    }
+}

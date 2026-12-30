@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Liste (für Immobilie)",
+        "listForRequest": "Liste (für Anfrage)"
+    },
+    "labels": {
+        "Real Estate": "Immobilien",
+        "Locations": "Standorte",
+        "Property Matching": "Immobilienabgleich"
+    },
+    "descriptions": {
+        "realEstateSettings": "Parameter der Immobilien-Erweiterung.",
+        "realEstateLocations": "Standorte für Immobilien verwalten.",
+        "propertyMatching": "Konfiguration des Abgleichs."
+    }
+}

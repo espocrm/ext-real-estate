@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Predvolená provízia z predaja (%)",
+        "rentMarkup": "Predvolená provízia z prenájmu (%)",
+        "realEstateEmailSending": "Informovať dopytujúcich e-mailom o zodpovedajúcich nehnuteľnostiach",
+        "realEstatePropertyTemplate": "Šablóna emailu pre nehnuteľnosť",
+        "realEstateEmailSendingAssignedUserCc": "Pridať priradeného používateľa do kópie"
+    }
+}

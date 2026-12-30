@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "建立物件",
+        "Matching Requests": "符合的需求",
+        "Locations": "區域"
+    },
+    "fields": {
+        "type": "類型",
+        "address": "地址",
+        "contacts": "聯絡人",
+        "status": "狀態",
+        "assignedUser": "已指派使用者",
+        "images": "圖片",
+        "sellers": "賣方",
+        "square": "面積",
+        "yearBuilt": "建造年份",
+        "documents": "文件",
+        "requestType": "需求類型",
+        "price": "價格",
+        "priceConverted": "價格 (換算)",
+        "bedroomCount": "臥室數量",
+        "bathroomCount": "浴室數量",
+        "floor": "所在樓層",
+        "floorCount": "總樓層數",
+        "location": "區域",
+        "matchingRequest": "符合的需求",
+        "number": "編號",
+        "account": "帳戶",
+        "addressMap": "地圖",
+        "matchingRequestCount": "符合數量",
+        "contactRole": "角色"
+    },
+    "type": {
+        "Apartment": "公寓",
+        "Separate House": "獨棟住宅",
+        "Room": "房間",
+        "Land Lot": "土地",
+        "Office": "辦公室",
+        "Warehouse": "倉庫",
+        "Retail": "店面",
+        "Farm": "農場"
+    },
+    "options": {
+        "type": {
+            "Apartment": "公寓",
+            "Separate House": "獨棟住宅",
+            "Office": "辦公室",
+            "Warehouse": "倉庫",
+            "Retail": "店面",
+            "Farm": "農場",
+            "Room": "房間",
+            "Land Lot": "土地"
+        },
+        "status": {
+            "New": "新建",
+            "Assigned": "已指派",
+            "In Process": "進行中",
+            "Completed": "已完成",
+            "Canceled": "已取消",
+            "Lost": "未成交"
+        },
+        "requestType": {
+            "Rent": "出租",
+            "Sale": "出售"
+        }
+    },
+    "links": {
+        "contacts": "聯絡人",
+        "documents": "文件",
+        "opportunities": "商機",
+        "location": "區域",
+        "account": "帳戶",
+        "matchingRequests": "符合的需求"
+    },
+    "presetFilters": {
+        "completed": "已完成",
+        "actual": "有效",
+        "actualRent": "有效 - 出租",
+        "actualSale": "有效 - 出售"
+    }
+}

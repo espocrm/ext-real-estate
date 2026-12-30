@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Створити об'єкт нерухомості",
+        "Matching Requests": "Відповідні запити",
+        "Locations": "Розташування"
+    },
+    "fields": {
+        "type": "Тип",
+        "address": "Адреса",
+        "contacts": "Контакти",
+        "status": "Статус",
+        "assignedUser": "Відповідальний",
+        "images": "Зображення",
+        "sellers": "Продавці",
+        "square": "Площа",
+        "yearBuilt": "Рік побудови",
+        "documents": "Документи",
+        "requestType": "Тип запиту",
+        "price": "Ціна",
+        "priceConverted": "Ціна (конвертована)",
+        "bedroomCount": "Кількість спалень",
+        "bathroomCount": "Кількість ванних кімнат",
+        "floor": "Поверх",
+        "floorCount": "Кількість поверхів",
+        "location": "Розташування",
+        "matchingRequest": "Відповідний запит",
+        "number": "Номер",
+        "account": "Контрагент",
+        "addressMap": "Карта",
+        "matchingRequestCount": "Кількість збігів",
+        "contactRole": "Роль"
+    },
+    "type": {
+        "Apartment": "Квартира",
+        "Separate House": "Окремий будинок",
+        "Room": "Кімната",
+        "Land Lot": "Земельна ділянка",
+        "Office": "Офіс",
+        "Warehouse": "Склад",
+        "Retail": "Торгове приміщення",
+        "Farm": "Ферма"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Квартира",
+            "Separate House": "Окремий будинок",
+            "Office": "Офіс",
+            "Warehouse": "Склад",
+            "Retail": "Торгове приміщення",
+            "Farm": "Ферма",
+            "Room": "Кімната",
+            "Land Lot": "Земельна ділянка"
+        },
+        "status": {
+            "New": "Новий",
+            "Assigned": "Призначено",
+            "In Process": "У процесі",
+            "Completed": "Завершено",
+            "Canceled": "Скасовано",
+            "Lost": "Втрачено"
+        },
+        "requestType": {
+            "Rent": "Оренда",
+            "Sale": "Продаж"
+        }
+    },
+    "links": {
+        "contacts": "Контакти",
+        "documents": "Документи",
+        "opportunities": "Угоди",
+        "location": "Розташування",
+        "account": "Контрагент",
+        "matchingRequests": "Відповідні запити"
+    },
+    "presetFilters": {
+        "completed": "Завершені",
+        "actual": "Актуальні",
+        "actualRent": "Актуальні – оренда",
+        "actualSale": "Актуальні – продаж"
+    }
+}

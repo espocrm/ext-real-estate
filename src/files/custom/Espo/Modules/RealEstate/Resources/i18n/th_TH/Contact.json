@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "ทรัพย์สิน",
+        "propertyRole": "บทบาท"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "ผู้ให้เช่า",
+            "Tenant": "ผู้เช่า",
+            "Property Manager": "ผู้จัดการทรัพย์สิน",
+            "Requester": "ผู้ยื่นคำขอ"
+        }
+    },
+    "links": {
+        "properties": "ทรัพย์สิน",
+        "requests": "คำขอ",
+        "requestsPrimary": "คำขอ (ผู้ติดต่อหลัก)"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Helyszín létrehozása"
+    },
+    "fields": {
+        "address": "Cím"
+    },
+    "tooltips": {
+        "address": "Ez a cím bekerül az ingatlan címmezőjébe, amint megadja ezt a helyszínt. A nem szükséges címmezőket hagyja üresen."
+    }
+}

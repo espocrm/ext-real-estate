@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Anfrage erstellen",
+        "Matching Properties": "Passende Immobilien",
+        "Create Opportunity": "Verkaufschance erstellen",
+        "Not Interested": "Nicht interessiert",
+        "Unset Not Interested": "„Nicht interessiert“ aufheben",
+        "Locations": "Standorte",
+        "Min": "Min.",
+        "Max": "Max."
+    },
+    "fields": {
+        "status": "Status",
+        "assignedUser": "Zugewiesener Benutzer",
+        "type": "Typ",
+        "propertyType": "Immobilientyp",
+        "number": "Nummer",
+        "contact": "Kontakt",
+        "contacts": "Kontakte",
+        "fromPrice": "Min. Preis",
+        "toPrice": "Max. Preis",
+        "fromSquare": "Min. Fläche",
+        "toSquare": "Max. Fläche",
+        "fromBedroomCount": "Min. Anzahl Schlafzimmer",
+        "toBedroomCount": "Max. Anzahl Schlafzimmer",
+        "fromBathroomCount": "Min. Anzahl Badezimmer",
+        "toBathroomCount": "Max. Anzahl Badezimmer",
+        "fromFloor": "Min. Etage",
+        "toFloor": "Max. Etage",
+        "fromFloorCount": "Min. Anzahl Etagen",
+        "toFloorCount": "Max. Anzahl Etagen",
+        "fromPriceConverted": "Min. Preis (umgerechnet)",
+        "toPriceConverted": "Max. Preis (umgerechnet)",
+        "price": "Preis",
+        "bedroomCount": "Anzahl Schlafzimmer",
+        "bathroomCount": "Anzahl Badezimmer",
+        "floor": "Etage",
+        "floorCount": "Anzahl Etagen",
+        "square": "Fläche",
+        "locations": "Standorte",
+        "matchingProperty": "Passende Immobilie",
+        "yearBuilt": "Baujahr",
+        "fromYearBuilt": "Min. Baujahr",
+        "toYearBuilt": "Max. Baujahr",
+        "matchingPropertyCount": "Anzahl der Treffer"
+    },
+    "links": {
+        "contact": "Kontakt",
+        "contacts": "Kontakte",
+        "opportunities": "Verkaufschancen",
+        "locations": "Standorte",
+        "matchingProperties": "Passende Immobilien"
+    },
+    "options": {
+        "status": {
+            "New": "Neu",
+            "Assigned": "Zugewiesen",
+            "In Process": "In Arbeit",
+            "Completed": "Abgeschlossen",
+            "Canceled": "Storniert",
+            "Lost": "Verloren"
+        },
+        "type": {
+            "Rent": "Vermietung",
+            "Sale": "Verkauf"
+        },
+        "propertyType": {
+            "Apartment": "Wohnung",
+            "Separate House": "Einfamilienhaus",
+            "Office": "Büro",
+            "Warehouse": "Lager",
+            "Retail": "Einzelhandel",
+            "Farm": "Bauernhof"
+        }
+    },
+    "presetFilters": {
+        "completed": "Abgeschlossen",
+        "actual": "Aktuell",
+        "actualRent": "Aktuell – Vermietung",
+        "actualSale": "Aktuell – Verkauf"
+    }
+}

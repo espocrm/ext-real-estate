@@ -1,17 +1,17 @@
 {
-  "fields": {
-    "property": "Finca",
-    "request": "Solicitud"
-  },
-  "options": {
-    "contactRole": {
-      "Landlord": "Propietario",
-      "Tenant": "Inquilino",
-      "Property Manager": "Administrador de la Finca"
+    "fields": {
+        "property": "Inmueble",
+        "request": "Solicitud"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Propietario",
+            "Tenant": "Inquilino",
+            "Property Manager": "Administrador del Inmueble"
+        }
+    },
+    "links": {
+        "property": "Inmueble",
+        "request": "Solicitud"
     }
-  },
-  "links": {
-    "property": "Finca",
-    "request": "Solicitud"
-  }
 }

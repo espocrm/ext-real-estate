@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Standardprovision ved salg (%)",
+        "rentMarkup": "Standardprovision ved udlejning (%)",
+        "realEstateEmailSending": "Send e-mail til boligsøgende om matchende ejendomme",
+        "realEstatePropertyTemplate": "E-mailskabelon for ejendom",
+        "realEstateEmailSendingAssignedUserCc": "Tilføj tildelt bruger til CC"
+    }
+}

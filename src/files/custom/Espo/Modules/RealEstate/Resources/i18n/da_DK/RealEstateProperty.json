@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Opret ejendom",
+        "Matching Requests": "Matchende forespørgsler",
+        "Locations": "Områder"
+    },
+    "fields": {
+        "type": "Type",
+        "address": "Adresse",
+        "contacts": "Kontakter",
+        "status": "Status",
+        "assignedUser": "Tildelt Bruger",
+        "images": "Billeder",
+        "sellers": "Sælgere",
+        "square": "Areal",
+        "yearBuilt": "Byggeår",
+        "documents": "Dokumenter",
+        "requestType": "Forespørgselstype",
+        "price": "Pris",
+        "priceConverted": "Pris (konverteret)",
+        "bedroomCount": "Antal soveværelser",
+        "bathroomCount": "Antal badeværelser",
+        "floor": "Etage",
+        "floorCount": "Antal etager",
+        "location": "Område",
+        "matchingRequest": "Matchende forespørgsel",
+        "number": "Nummer",
+        "account": "Konto",
+        "addressMap": "Kort",
+        "matchingRequestCount": "Antal match",
+        "contactRole": "Rolle"
+    },
+    "type": {
+        "Apartment": "Lejlighed",
+        "Separate House": "Fritliggende hus",
+        "Room": "Værelse",
+        "Land Lot": "Grund",
+        "Office": "Kontor",
+        "Warehouse": "Lager",
+        "Retail": "Butikslokale",
+        "Farm": "Landbrugsejendom"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Lejlighed",
+            "Separate House": "Fritliggende hus",
+            "Office": "Kontor",
+            "Warehouse": "Lager",
+            "Retail": "Butikslokale",
+            "Farm": "Landbrugsejendom",
+            "Room": "Værelse",
+            "Land Lot": "Grund"
+        },
+        "status": {
+            "New": "Ny",
+            "Assigned": "Tildelt",
+            "In Process": "Under behandling",
+            "Completed": "Afsluttet",
+            "Canceled": "Annulleret",
+            "Lost": "Tabt"
+        },
+        "requestType": {
+            "Rent": "Leje",
+            "Sale": "Salg"
+        }
+    },
+    "links": {
+        "contacts": "Kontakter",
+        "documents": "Dokumenter",
+        "opportunities": "Muligheder",
+        "location": "Område",
+        "account": "Konto",
+        "matchingRequests": "Matchende forespørgsler"
+    },
+    "presetFilters": {
+        "completed": "Afsluttede",
+        "actual": "Aktuelle",
+        "actualRent": "Aktuelle – leje",
+        "actualSale": "Aktuelle – salg"
+    }
+}

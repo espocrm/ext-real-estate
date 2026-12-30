@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Kiinteistö",
+        "request": "Hakupyyntö"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Vuokranantaja",
+            "Tenant": "Vuokralainen",
+            "Property Manager": "Isännöitsijä"
+        }
+    },
+    "links": {
+        "property": "Kiinteistö",
+        "request": "Hakupyyntö"
+    }
+}

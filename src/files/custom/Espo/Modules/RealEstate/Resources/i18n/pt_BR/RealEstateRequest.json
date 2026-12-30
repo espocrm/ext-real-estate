@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Criar Solicitação",
+        "Matching Properties": "Imóveis Correspondentes",
+        "Create Opportunity": "Criar Oportunidade",
+        "Not Interested": "Sem Interesse",
+        "Unset Not Interested": "Remover \"Sem Interesse\"",
+        "Locations": "Localizações",
+        "Min": "Mín.",
+        "Max": "Máx."
+    },
+    "fields": {
+        "status": "Status",
+        "assignedUser": "Usuário Designado",
+        "type": "Tipo",
+        "propertyType": "Tipo de Imóvel",
+        "number": "Número",
+        "contact": "Contato",
+        "contacts": "Contatos",
+        "fromPrice": "Preço Mín.",
+        "toPrice": "Preço Máx.",
+        "fromSquare": "Área Mín.",
+        "toSquare": "Área Máx.",
+        "fromBedroomCount": "Número de Quartos Mín.",
+        "toBedroomCount": "Número de Quartos Máx.",
+        "fromBathroomCount": "Número de Banheiros Mín.",
+        "toBathroomCount": "Número de Banheiros Máx.",
+        "fromFloor": "Andar Mín.",
+        "toFloor": "Andar Máx.",
+        "fromFloorCount": "Número de Andares Mín.",
+        "toFloorCount": "Número de Andares Máx.",
+        "fromPriceConverted": "Preço Mín. (Convertido)",
+        "toPriceConverted": "Preço Máx. (Convertido)",
+        "price": "Preço",
+        "bedroomCount": "Número de Quartos",
+        "bathroomCount": "Número de Banheiros",
+        "floor": "Andar",
+        "floorCount": "Número de Andares",
+        "square": "Área",
+        "locations": "Localizações",
+        "matchingProperty": "Imóvel Correspondente",
+        "yearBuilt": "Ano de Construção",
+        "fromYearBuilt": "Ano de Construção Mín.",
+        "toYearBuilt": "Ano de Construção Máx.",
+        "matchingPropertyCount": "Número de Correspondências"
+    },
+    "links": {
+        "contact": "Contato",
+        "contacts": "Contatos",
+        "opportunities": "Oportunidades",
+        "locations": "Localizações",
+        "matchingProperties": "Imóveis Correspondentes"
+    },
+    "options": {
+        "status": {
+            "New": "Nova",
+            "Assigned": "Designada",
+            "In Process": "Em Processo",
+            "Completed": "Concluída",
+            "Canceled": "Cancelada",
+            "Lost": "Perdida"
+        },
+        "type": {
+            "Rent": "Aluguel",
+            "Sale": "Venda"
+        },
+        "propertyType": {
+            "Apartment": "Apartamento",
+            "Separate House": "Casa",
+            "Office": "Escritório",
+            "Warehouse": "Galpão",
+            "Retail": "Loja",
+            "Farm": "Fazenda"
+        }
+    },
+    "presetFilters": {
+        "completed": "Concluídas",
+        "actual": "Ativas",
+        "actualRent": "Ativas - Aluguel",
+        "actualSale": "Ativas - Venda"
+    }
+}

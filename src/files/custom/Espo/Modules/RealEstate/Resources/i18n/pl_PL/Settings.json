@@ -1,9 +1,9 @@
 {
-  "fields": {
-    "saleMarkup": "Domyślna marża dla sprzedaży (%)",
-    "rentMarkup": "Domyślna marża dla wynajmu (%)",
-    "realEstateEmailSending": "Wyślij e-mail do poszukujących o dopasowanych nieruchomościach",
-    "realEstatePropertyTemplate": "Szablon e-mail dla nieruchomości",
-    "realEstateEmailSendingAssignedUserCc": "Dodaj przypisanego użytkownika do DW"
-  }
+    "fields": {
+        "saleMarkup": "Domyślna prowizja od sprzedaży (%)",
+        "rentMarkup": "Domyślna prowizja od wynajmu (%)",
+        "realEstateEmailSending": "Wyślij e-mail do poszukujących o dopasowanych nieruchomościach",
+        "realEstatePropertyTemplate": "Szablon e-mail dla nieruchomości",
+        "realEstateEmailSendingAssignedUserCc": "Dodaj przypisanego użytkownika do DW"
+    }
 }

@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "อัปเดตการจับคู่ทรัพย์สิน",
+            "SendPropertyMatches": "ส่งทรัพย์สินที่ตรงกันให้ผู้ยื่นคำขอ"
+        }
+    }
+}

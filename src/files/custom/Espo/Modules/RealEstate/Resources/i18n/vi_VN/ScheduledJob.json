@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "Cập nhật đối chiếu bất động sản",
+            "SendPropertyMatches": "Gửi bất động sản phù hợp cho người yêu cầu"
+        }
+    }
+}

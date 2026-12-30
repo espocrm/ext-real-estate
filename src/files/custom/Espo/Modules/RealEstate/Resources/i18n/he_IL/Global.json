@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "נכס",
+        "RealEstateRequest": "בקשה",
+        "RealEstateLocation": "מיקום"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "נכסים",
+        "RealEstateRequest": "בקשות",
+        "RealEstateLocation": "מיקומים"
+    },
+    "dashlets": {
+        "Properties": "הנכסים שלי",
+        "Requests": "הבקשות שלי"
+    }
+}

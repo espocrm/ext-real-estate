@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "Uppdatering av fastighetsmatchning",
+            "SendPropertyMatches": "Skicka matchande fastigheter till sökande"
+        }
+    }
+}

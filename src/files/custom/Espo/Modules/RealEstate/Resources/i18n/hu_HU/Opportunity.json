@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Ingatlan",
+        "request": "Igény"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Bérbeadó",
+            "Tenant": "Bérlő",
+            "Property Manager": "Ingatlankezelő"
+        }
+    },
+    "links": {
+        "property": "Ingatlan",
+        "request": "Igény"
+    }
+}

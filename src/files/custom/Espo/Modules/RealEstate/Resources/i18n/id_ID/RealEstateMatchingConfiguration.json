@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Daftar bidang yang digunakan untuk pencocokan"
+    },
+    "messages": {
+        "typeFieldsMap": "Bidang yang tersedia untuk jenis properti"
+    }
+}

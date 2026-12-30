@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Kinnisvaraobjekt",
+        "RealEstateRequest": "Päring",
+        "RealEstateLocation": "Asukoht"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Kinnisvaraobjektid",
+        "RealEstateRequest": "Päringud",
+        "RealEstateLocation": "Asukohad"
+    },
+    "dashlets": {
+        "Properties": "Minu kinnisvaraobjektid",
+        "Requests": "Minu päringud"
+    }
+}

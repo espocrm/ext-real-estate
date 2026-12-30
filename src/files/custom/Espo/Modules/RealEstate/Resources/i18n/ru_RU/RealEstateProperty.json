@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Создать объект недвижимости",
+        "Matching Requests": "Подходящие заявки",
+        "Locations": "Местоположения"
+    },
+    "fields": {
+        "type": "Тип",
+        "address": "Адрес",
+        "contacts": "Контакты",
+        "status": "Статус",
+        "assignedUser": "Ответственный",
+        "images": "Изображения",
+        "sellers": "Продавцы",
+        "square": "Площадь",
+        "yearBuilt": "Год постройки",
+        "documents": "Документы",
+        "requestType": "Тип заявки",
+        "price": "Цена",
+        "priceConverted": "Цена (конвертированная)",
+        "bedroomCount": "Количество спален",
+        "bathroomCount": "Количество ванных комнат",
+        "floor": "Этаж",
+        "floorCount": "Количество этажей",
+        "location": "Местоположение",
+        "matchingRequest": "Подходящая заявка",
+        "number": "Номер",
+        "account": "Контрагент",
+        "addressMap": "Карта",
+        "matchingRequestCount": "Количество совпадений",
+        "contactRole": "Роль"
+    },
+    "type": {
+        "Apartment": "Квартира",
+        "Separate House": "Отдельный дом",
+        "Room": "Комната",
+        "Land Lot": "Земельный участок",
+        "Office": "Офис",
+        "Warehouse": "Склад",
+        "Retail": "Торговое помещение",
+        "Farm": "Ферма"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Квартира",
+            "Separate House": "Отдельный дом",
+            "Office": "Офис",
+            "Warehouse": "Склад",
+            "Retail": "Торговое помещение",
+            "Farm": "Ферма",
+            "Room": "Комната",
+            "Land Lot": "Земельный участок"
+        },
+        "status": {
+            "New": "Новый",
+            "Assigned": "Назначен",
+            "In Process": "В процессе",
+            "Completed": "Завершён",
+            "Canceled": "Отменён",
+            "Lost": "Потерян"
+        },
+        "requestType": {
+            "Rent": "Аренда",
+            "Sale": "Продажа"
+        }
+    },
+    "links": {
+        "contacts": "Контакты",
+        "documents": "Документы",
+        "opportunities": "Сделки",
+        "location": "Местоположение",
+        "account": "Контрагент",
+        "matchingRequests": "Подходящие заявки"
+    },
+    "presetFilters": {
+        "completed": "Завершённые",
+        "actual": "Актуальные",
+        "actualRent": "Актуальные – аренда",
+        "actualSale": "Актуальные – продажа"
+    }
+}

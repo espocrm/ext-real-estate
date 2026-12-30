@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Об'єкт нерухомості",
+        "request": "Запит"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Орендодавець",
+            "Tenant": "Орендар",
+            "Property Manager": "Управитель нерухомості"
+        }
+    },
+    "links": {
+        "property": "Об'єкт нерухомості",
+        "request": "Запит"
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "العقارات",
+        "propertyRole": "الدور"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "المؤجر",
+            "Tenant": "المستأجر",
+            "Property Manager": "مدير العقار",
+            "Requester": "مقدم الطلب"
+        }
+    },
+    "links": {
+        "properties": "العقارات",
+        "requests": "الطلبات",
+        "requestsPrimary": "الطلبات (جهة الاتصال الأساسية)"
+    }
+}

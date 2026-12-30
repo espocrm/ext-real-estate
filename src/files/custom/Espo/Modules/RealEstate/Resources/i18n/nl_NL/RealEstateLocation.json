@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Locatie aanmaken"
+    },
+    "fields": {
+        "address": "Adres"
+    },
+    "tooltips": {
+        "address": "Dit adres wordt in het adresveld van het pand ingevuld zodra u deze locatie opgeeft. Laat adresvelden die niet nodig zijn leeg."
+    }
+}

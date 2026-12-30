@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Sobitamiseks kasutatavate väljade loend"
+    },
+    "messages": {
+        "typeFieldsMap": "Kinnisvara tüüpidele saadaolevad väljad"
+    }
+}

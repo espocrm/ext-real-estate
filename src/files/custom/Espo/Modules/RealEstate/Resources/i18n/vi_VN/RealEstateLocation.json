@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Tạo khu vực"
+    },
+    "fields": {
+        "address": "Địa chỉ"
+    },
+    "tooltips": {
+        "address": "Địa chỉ này sẽ được điền vào trường địa chỉ của bất động sản khi bạn chọn khu vực này. Hãy để trống các trường địa chỉ không cần thiết."
+    }
+}

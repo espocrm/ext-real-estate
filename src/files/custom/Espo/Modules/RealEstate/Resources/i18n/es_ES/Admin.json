@@ -1,14 +1,16 @@
 {
-  "layouts": {
-    "listForProperty": "Listado (Por Finca)",
-    "listForRequest": "Listado (por Solicitud)"
-  },
-  "labels": {
-    "Real Estate": "Inmueble/s",
-    "Locations": "Ubicaciones"
-  },
-  "descriptions": {
-    "realEstateSettings": "Parámetros para extensión del Inmueble.",
-    "realEstateLocations": "Gestionar ubicaciones para los Inmuebles."
-  }
+    "layouts": {
+        "listForProperty": "Listado (para Inmueble)",
+        "listForRequest": "Listado (para Solicitud)"
+    },
+    "labels": {
+        "Real Estate": "Bienes raíces",
+        "Locations": "Ubicaciones",
+        "Property Matching": "Coincidencia de inmuebles"
+    },
+    "descriptions": {
+        "realEstateSettings": "Parámetros de la extensión de Bienes raíces.",
+        "realEstateLocations": "Gestionar ubicaciones para los inmuebles.",
+        "propertyMatching": "Configuración de coincidencias."
+    }
 }

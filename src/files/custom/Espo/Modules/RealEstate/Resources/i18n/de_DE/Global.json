@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Immobilie",
+        "RealEstateRequest": "Anfrage",
+        "RealEstateLocation": "Standort"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Immobilien",
+        "RealEstateRequest": "Anfragen",
+        "RealEstateLocation": "Standorte"
+    },
+    "dashlets": {
+        "Properties": "Meine Immobilien",
+        "Requests": "Meine Anfragen"
+    }
+}

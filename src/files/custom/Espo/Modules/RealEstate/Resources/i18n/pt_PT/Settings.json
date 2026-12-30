@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Comissão predefinida para venda (%)",
+        "rentMarkup": "Comissão predefinida para arrendamento (%)",
+        "realEstateEmailSending": "Enviar email aos requerentes sobre imóveis correspondentes",
+        "realEstatePropertyTemplate": "Template de email para imóvel",
+        "realEstateEmailSendingAssignedUserCc": "Adicionar utilizador atribuído em CC"
+    }
+}

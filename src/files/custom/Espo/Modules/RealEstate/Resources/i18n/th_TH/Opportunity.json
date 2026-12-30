@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "ทรัพย์สิน",
+        "request": "คำขอ"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "ผู้ให้เช่า",
+            "Tenant": "ผู้เช่า",
+            "Property Manager": "ผู้จัดการทรัพย์สิน"
+        }
+    },
+    "links": {
+        "property": "ทรัพย์สิน",
+        "request": "คำขอ"
+    }
+}

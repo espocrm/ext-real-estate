@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Seznam polí používaných k párování"
+    },
+    "messages": {
+        "typeFieldsMap": "Pole dostupná pro typy nemovitostí"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Comision implicit pentru vânzare (%)",
+        "rentMarkup": "Comision implicit pentru închiriere (%)",
+        "realEstateEmailSending": "Trimite email solicitanților despre proprietățile potrivite",
+        "realEstatePropertyTemplate": "Șablon de email pentru proprietate",
+        "realEstateEmailSendingAssignedUserCc": "Adaugă utilizatorul alocat în CC"
+    }
+}

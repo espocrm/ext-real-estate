@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "Matching van panden bijwerken",
+            "SendPropertyMatches": "Overeenkomende panden naar aanvragers sturen"
+        }
+    }
+}

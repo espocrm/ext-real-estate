@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Sukurti vietovę"
+    },
+    "fields": {
+        "address": "Adresas"
+    },
+    "tooltips": {
+        "address": "Šis adresas bus įrašytas į NT objekto adreso lauką, kai nurodysite šią vietovę. Nereikalingus adreso laukus palikite tuščius."
+    }
+}

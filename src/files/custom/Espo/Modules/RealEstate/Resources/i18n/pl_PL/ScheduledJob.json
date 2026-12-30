@@ -1,8 +1,8 @@
 {
-  "options": {
-    "job": {
-      "PropertyMatchingUpdate": "Aktualizacja dopasowania nieruchomości",
-      "SendPropertyMatches": "Wyślij dopasowane nieruchomości do poszukujących"
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "Aktualizacja dopasowania nieruchomości",
+            "SendPropertyMatches": "Wyślij dopasowane nieruchomości do poszukujących"
+        }
     }
-  }
 }

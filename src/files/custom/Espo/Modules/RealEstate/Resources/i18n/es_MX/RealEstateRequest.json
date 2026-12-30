@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Crear Solicitud",
+        "Matching Properties": "Inmuebles Coincidentes",
+        "Create Opportunity": "Crear Oportunidad",
+        "Not Interested": "No Interesado",
+        "Unset Not Interested": "Quitar \"No Interesado\"",
+        "Locations": "Ubicaciones",
+        "Min": "Mín.",
+        "Max": "Máx."
+    },
+    "fields": {
+        "status": "Estatus",
+        "assignedUser": "Usuario Asignado",
+        "type": "Tipo",
+        "propertyType": "Tipo de Inmueble",
+        "number": "Número",
+        "contact": "Contacto",
+        "contacts": "Contactos",
+        "fromPrice": "Precio Mín.",
+        "toPrice": "Precio Máx.",
+        "fromSquare": "Superficie Mín.",
+        "toSquare": "Superficie Máx.",
+        "fromBedroomCount": "Número de Recámaras Mín.",
+        "toBedroomCount": "Número de Recámaras Máx.",
+        "fromBathroomCount": "Número de Baños Mín.",
+        "toBathroomCount": "Número de Baños Máx.",
+        "fromFloor": "Piso Mín.",
+        "toFloor": "Piso Máx.",
+        "fromFloorCount": "Número de Pisos Mín.",
+        "toFloorCount": "Número de Pisos Máx.",
+        "fromPriceConverted": "Precio Mín. (Convertido)",
+        "toPriceConverted": "Precio Máx. (Convertido)",
+        "price": "Precio",
+        "bedroomCount": "Número de Recámaras",
+        "bathroomCount": "Número de Baños",
+        "floor": "Piso",
+        "floorCount": "Número de Pisos",
+        "square": "Superficie",
+        "locations": "Ubicaciones",
+        "matchingProperty": "Inmueble Coincidente",
+        "yearBuilt": "Año de Construcción",
+        "fromYearBuilt": "Año de Construcción Mín.",
+        "toYearBuilt": "Año de Construcción Máx.",
+        "matchingPropertyCount": "Número de Coincidencias"
+    },
+    "links": {
+        "contact": "Contacto",
+        "contacts": "Contactos",
+        "opportunities": "Oportunidades",
+        "locations": "Ubicaciones",
+        "matchingProperties": "Inmuebles Coincidentes"
+    },
+    "options": {
+        "status": {
+            "New": "Nueva",
+            "Assigned": "Asignada",
+            "In Process": "En Proceso",
+            "Completed": "Completada",
+            "Canceled": "Cancelada",
+            "Lost": "Perdida"
+        },
+        "type": {
+            "Rent": "Renta",
+            "Sale": "Venta"
+        },
+        "propertyType": {
+            "Apartment": "Departamento",
+            "Separate House": "Casa Independiente",
+            "Office": "Oficina",
+            "Warehouse": "Bodega",
+            "Retail": "Local Comercial",
+            "Farm": "Rancho"
+        }
+    },
+    "presetFilters": {
+        "completed": "Completadas",
+        "actual": "Activas",
+        "actualRent": "Activas - Renta",
+        "actualSale": "Activas - Venta"
+    }
+}

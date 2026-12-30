@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Luo hakupyyntö",
+        "Matching Properties": "Vastaavat kiinteistöt",
+        "Create Opportunity": "Luo myyntimahdollisuus",
+        "Not Interested": "Ei kiinnostunut",
+        "Unset Not Interested": "Poista merkintä ”Ei kiinnostunut”",
+        "Locations": "Alueet",
+        "Min": "Väh.",
+        "Max": "Enint."
+    },
+    "fields": {
+        "status": "Tila",
+        "assignedUser": "Vastuuhenkilö",
+        "type": "Tyyppi",
+        "propertyType": "Kiinteistön tyyppi",
+        "number": "Numero",
+        "contact": "Yhteyshenkilö",
+        "contacts": "Yhteyshenkilöt",
+        "fromPrice": "Hinta (väh.)",
+        "toPrice": "Hinta (enint.)",
+        "fromSquare": "Pinta-ala (väh.)",
+        "toSquare": "Pinta-ala (enint.)",
+        "fromBedroomCount": "Makuuhuoneiden määrä (väh.)",
+        "toBedroomCount": "Makuuhuoneiden määrä (enint.)",
+        "fromBathroomCount": "Kylpyhuoneiden määrä (väh.)",
+        "toBathroomCount": "Kylpyhuoneiden määrä (enint.)",
+        "fromFloor": "Kerros (väh.)",
+        "toFloor": "Kerros (enint.)",
+        "fromFloorCount": "Kerrosten määrä (väh.)",
+        "toFloorCount": "Kerrosten määrä (enint.)",
+        "fromPriceConverted": "Hinta (muunnettu, väh.)",
+        "toPriceConverted": "Hinta (muunnettu, enint.)",
+        "price": "Hinta",
+        "bedroomCount": "Makuuhuoneiden määrä",
+        "bathroomCount": "Kylpyhuoneiden määrä",
+        "floor": "Kerros",
+        "floorCount": "Kerrosten määrä",
+        "square": "Pinta-ala",
+        "locations": "Alueet",
+        "matchingProperty": "Vastaava kiinteistö",
+        "yearBuilt": "Rakennusvuosi",
+        "fromYearBuilt": "Rakennusvuosi (väh.)",
+        "toYearBuilt": "Rakennusvuosi (enint.)",
+        "matchingPropertyCount": "Osumien määrä"
+    },
+    "links": {
+        "contact": "Yhteyshenkilö",
+        "contacts": "Yhteyshenkilöt",
+        "opportunities": "Myyntimahdollisuudet",
+        "locations": "Alueet",
+        "matchingProperties": "Vastaavat kiinteistöt"
+    },
+    "options": {
+        "status": {
+            "New": "Uusi",
+            "Assigned": "Vastuuhenkilö määritetty",
+            "In Process": "Käsitellään",
+            "Completed": "Valmis",
+            "Canceled": "Peruutettu",
+            "Lost": "Hävitty"
+        },
+        "type": {
+            "Rent": "Vuokraus",
+            "Sale": "Myynti"
+        },
+        "propertyType": {
+            "Apartment": "Asunto",
+            "Separate House": "Omakotitalo",
+            "Office": "Toimisto",
+            "Warehouse": "Varasto",
+            "Retail": "Liiketila",
+            "Farm": "Maatila"
+        }
+    },
+    "presetFilters": {
+        "completed": "Valmiit",
+        "actual": "Avoimet",
+        "actualRent": "Avoimet – vuokraus",
+        "actualSale": "Avoimet – myynti"
+    }
+}

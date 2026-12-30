@@ -1,11 +1,11 @@
 {
-  "labels": {
-    "Create Location": "Crea Zona"
-  },
-  "fields": {
-    "address": "Indirizzo"
-  },
-  "tooltips": {
-    "address": "Questo indirizzo sarà inserito nel campo Indirizzo Immobile dopo che avrai specificato la zona. Lascia le maschere dell'indirizzo non necessarie vuote."
-  }
+    "labels": {
+        "Create RealEstateLocation": "Crea Zona"
+    },
+    "fields": {
+        "address": "Indirizzo"
+    },
+    "tooltips": {
+        "address": "Questo indirizzo sarà inserito nel campo indirizzo dell'immobile dopo che avrai specificato questa zona. Lascia vuoti i campi dell'indirizzo non necessari."
+    }
 }

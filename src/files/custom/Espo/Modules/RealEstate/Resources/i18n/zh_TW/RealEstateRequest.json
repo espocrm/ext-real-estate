@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "建立需求",
+        "Matching Properties": "符合的物件",
+        "Create Opportunity": "建立商機",
+        "Not Interested": "不感興趣",
+        "Unset Not Interested": "取消「不感興趣」",
+        "Locations": "區域",
+        "Min": "最小",
+        "Max": "最大"
+    },
+    "fields": {
+        "status": "狀態",
+        "assignedUser": "已指派使用者",
+        "type": "類型",
+        "propertyType": "物件類型",
+        "number": "編號",
+        "contact": "聯絡人",
+        "contacts": "聯絡人",
+        "fromPrice": "價格 - 最小",
+        "toPrice": "價格 - 最大",
+        "fromSquare": "面積 - 最小",
+        "toSquare": "面積 - 最大",
+        "fromBedroomCount": "臥室數量 - 最小",
+        "toBedroomCount": "臥室數量 - 最大",
+        "fromBathroomCount": "浴室數量 - 最小",
+        "toBathroomCount": "浴室數量 - 最大",
+        "fromFloor": "所在樓層 - 最小",
+        "toFloor": "所在樓層 - 最大",
+        "fromFloorCount": "總樓層數 - 最小",
+        "toFloorCount": "總樓層數 - 最大",
+        "fromPriceConverted": "價格 - 最小 (換算)",
+        "toPriceConverted": "價格 - 最大 (換算)",
+        "price": "價格",
+        "bedroomCount": "臥室數量",
+        "bathroomCount": "浴室數量",
+        "floor": "所在樓層",
+        "floorCount": "總樓層數",
+        "square": "面積",
+        "locations": "區域",
+        "matchingProperty": "符合的物件",
+        "yearBuilt": "建造年份",
+        "fromYearBuilt": "建造年份 - 最小",
+        "toYearBuilt": "建造年份 - 最大",
+        "matchingPropertyCount": "符合數量"
+    },
+    "links": {
+        "contact": "聯絡人",
+        "contacts": "聯絡人",
+        "opportunities": "商機",
+        "locations": "區域",
+        "matchingProperties": "符合的物件"
+    },
+    "options": {
+        "status": {
+            "New": "新建",
+            "Assigned": "已指派",
+            "In Process": "進行中",
+            "Completed": "已完成",
+            "Canceled": "已取消",
+            "Lost": "未成交"
+        },
+        "type": {
+            "Rent": "出租",
+            "Sale": "出售"
+        },
+        "propertyType": {
+            "Apartment": "公寓",
+            "Separate House": "獨棟住宅",
+            "Office": "辦公室",
+            "Warehouse": "倉庫",
+            "Retail": "店面",
+            "Farm": "農場"
+        }
+    },
+    "presetFilters": {
+        "completed": "已完成",
+        "actual": "有效",
+        "actualRent": "有效 - 出租",
+        "actualSale": "有效 - 出售"
+    }
+}

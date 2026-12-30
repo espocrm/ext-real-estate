@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Lijst met velden voor de matching"
+    },
+    "messages": {
+        "typeFieldsMap": "Beschikbare velden per type pand"
+    }
+}

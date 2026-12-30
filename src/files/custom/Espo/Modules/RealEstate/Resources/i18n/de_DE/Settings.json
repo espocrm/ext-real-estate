@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Standardprovision für Verkauf (%)",
+        "rentMarkup": "Standardprovision für Vermietung (%)",
+        "realEstateEmailSending": "Interessenten per E-Mail über passende Immobilien informieren",
+        "realEstatePropertyTemplate": "E-Mail-Vorlage für Immobilie",
+        "realEstateEmailSendingAssignedUserCc": "Zugewiesenen Benutzer in CC setzen"
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "매물 매칭 업데이트",
+            "SendPropertyMatches": "일치하는 매물을 의뢰인에게 발송"
+        }
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "Aktualizace párování nemovitostí",
+            "SendPropertyMatches": "Odeslat odpovídající nemovitosti poptávajícím"
+        }
+    }
+}

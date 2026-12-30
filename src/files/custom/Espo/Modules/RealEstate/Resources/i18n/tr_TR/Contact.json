@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Mülkler",
+        "propertyRole": "Rol"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Ev Sahibi",
+            "Tenant": "Kiracı",
+            "Property Manager": "Mülk Yöneticisi",
+            "Requester": "Talep Eden"
+        }
+    },
+    "links": {
+        "properties": "Mülkler",
+        "requests": "Talepler",
+        "requestsPrimary": "Talepler (Birincil Kişi)"
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Tạo yêu cầu",
+        "Matching Properties": "Bất động sản phù hợp",
+        "Create Opportunity": "Tạo cơ hội",
+        "Not Interested": "Không quan tâm",
+        "Unset Not Interested": "Bỏ đánh dấu \"Không quan tâm\"",
+        "Locations": "Khu vực",
+        "Min": "Tối thiểu",
+        "Max": "Tối đa"
+    },
+    "fields": {
+        "status": "Trạng thái",
+        "assignedUser": "Người phụ trách",
+        "type": "Loại",
+        "propertyType": "Loại bất động sản",
+        "number": "Số",
+        "contact": "Người liên hệ",
+        "contacts": "Người liên hệ",
+        "fromPrice": "Giá tối thiểu",
+        "toPrice": "Giá tối đa",
+        "fromSquare": "Diện tích tối thiểu",
+        "toSquare": "Diện tích tối đa",
+        "fromBedroomCount": "Số phòng ngủ tối thiểu",
+        "toBedroomCount": "Số phòng ngủ tối đa",
+        "fromBathroomCount": "Số phòng tắm tối thiểu",
+        "toBathroomCount": "Số phòng tắm tối đa",
+        "fromFloor": "Tầng tối thiểu",
+        "toFloor": "Tầng tối đa",
+        "fromFloorCount": "Số tầng tối thiểu",
+        "toFloorCount": "Số tầng tối đa",
+        "fromPriceConverted": "Giá tối thiểu (đã quy đổi)",
+        "toPriceConverted": "Giá tối đa (đã quy đổi)",
+        "price": "Giá",
+        "bedroomCount": "Số phòng ngủ",
+        "bathroomCount": "Số phòng tắm",
+        "floor": "Tầng",
+        "floorCount": "Số tầng",
+        "square": "Diện tích",
+        "locations": "Khu vực",
+        "matchingProperty": "Bất động sản phù hợp",
+        "yearBuilt": "Năm xây dựng",
+        "fromYearBuilt": "Năm xây dựng tối thiểu",
+        "toYearBuilt": "Năm xây dựng tối đa",
+        "matchingPropertyCount": "Số lượng phù hợp"
+    },
+    "links": {
+        "contact": "Người liên hệ",
+        "contacts": "Người liên hệ",
+        "opportunities": "Cơ hội",
+        "locations": "Khu vực",
+        "matchingProperties": "Bất động sản phù hợp"
+    },
+    "options": {
+        "status": {
+            "New": "Mới",
+            "Assigned": "Đã giao",
+            "In Process": "Đang xử lý",
+            "Completed": "Hoàn thành",
+            "Canceled": "Đã hủy",
+            "Lost": "Thất bại"
+        },
+        "type": {
+            "Rent": "Cho thuê",
+            "Sale": "Bán"
+        },
+        "propertyType": {
+            "Apartment": "Căn hộ",
+            "Separate House": "Nhà riêng",
+            "Office": "Văn phòng",
+            "Warehouse": "Nhà kho",
+            "Retail": "Mặt bằng bán lẻ",
+            "Farm": "Trang trại"
+        }
+    },
+    "presetFilters": {
+        "completed": "Hoàn thành",
+        "actual": "Đang mở",
+        "actualRent": "Đang mở – Cho thuê",
+        "actualSale": "Đang mở – Bán"
+    }
+}

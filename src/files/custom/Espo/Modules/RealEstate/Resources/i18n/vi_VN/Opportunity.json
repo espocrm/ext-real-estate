@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Bất động sản",
+        "request": "Yêu cầu"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Chủ nhà",
+            "Tenant": "Người thuê",
+            "Property Manager": "Người quản lý bất động sản"
+        }
+    },
+    "links": {
+        "property": "Bất động sản",
+        "request": "Yêu cầu"
+    }
+}

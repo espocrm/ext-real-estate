@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Liste (for ejendom)",
+        "listForRequest": "Liste (for forespørgsel)"
+    },
+    "labels": {
+        "Real Estate": "Fast ejendom",
+        "Locations": "Områder",
+        "Property Matching": "Ejendomsmatch"
+    },
+    "descriptions": {
+        "realEstateSettings": "Parametre for ejendomsudvidelsen.",
+        "realEstateLocations": "Administrer områder for fast ejendom.",
+        "propertyMatching": "Konfiguration af match."
+    }
+}

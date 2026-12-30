@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Създаване на имот",
+        "Matching Requests": "Съответстващи заявки",
+        "Locations": "Местоположения"
+    },
+    "fields": {
+        "type": "Тип",
+        "address": "Адрес",
+        "contacts": "Контакти",
+        "status": "Статус",
+        "assignedUser": "Назначен потребител",
+        "images": "Изображения",
+        "sellers": "Продавачи",
+        "square": "Площ",
+        "yearBuilt": "Година на строеж",
+        "documents": "Документи",
+        "requestType": "Тип на заявката",
+        "price": "Цена",
+        "priceConverted": "Цена (конвертирана)",
+        "bedroomCount": "Брой спални",
+        "bathroomCount": "Брой бани",
+        "floor": "Етаж",
+        "floorCount": "Брой етажи",
+        "location": "Местоположение",
+        "matchingRequest": "Съответстваща заявка",
+        "number": "Номер",
+        "account": "Клиент",
+        "addressMap": "Карта",
+        "matchingRequestCount": "Брой съвпадения",
+        "contactRole": "Роля"
+    },
+    "type": {
+        "Apartment": "Апартамент",
+        "Separate House": "Самостоятелна къща",
+        "Room": "Стая",
+        "Land Lot": "Парцел",
+        "Office": "Офис",
+        "Warehouse": "Склад",
+        "Retail": "Търговски обект",
+        "Farm": "Ферма"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Апартамент",
+            "Separate House": "Самостоятелна къща",
+            "Office": "Офис",
+            "Warehouse": "Склад",
+            "Retail": "Търговски обект",
+            "Farm": "Ферма",
+            "Room": "Стая",
+            "Land Lot": "Парцел"
+        },
+        "status": {
+            "New": "Нов",
+            "Assigned": "Назначен",
+            "In Process": "В процес",
+            "Completed": "Завършен",
+            "Canceled": "Отменен",
+            "Lost": "Загубен"
+        },
+        "requestType": {
+            "Rent": "Наем",
+            "Sale": "Продажба"
+        }
+    },
+    "links": {
+        "contacts": "Контакти",
+        "documents": "Документи",
+        "opportunities": "Сделки",
+        "location": "Местоположение",
+        "account": "Клиент",
+        "matchingRequests": "Съответстващи заявки"
+    },
+    "presetFilters": {
+        "completed": "Завършени",
+        "actual": "Актуални",
+        "actualRent": "Актуални – наем",
+        "actualSale": "Актуални – продажба"
+    }
+}

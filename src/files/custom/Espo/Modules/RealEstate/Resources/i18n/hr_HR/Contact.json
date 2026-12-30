@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Nekretnine",
+        "propertyRole": "Uloga"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Najmodavac",
+            "Tenant": "Najmoprimac",
+            "Property Manager": "Upravitelj nekretnine",
+            "Requester": "Podnositelj zahtjeva"
+        }
+    },
+    "links": {
+        "properties": "Nekretnine",
+        "requests": "Zahtjevi",
+        "requestsPrimary": "Zahtjevi (glavni kontakt)"
+    }
+}

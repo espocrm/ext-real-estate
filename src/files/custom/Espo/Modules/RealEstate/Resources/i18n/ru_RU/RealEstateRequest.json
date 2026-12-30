@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Создать заявку",
+        "Matching Properties": "Подходящие объекты",
+        "Create Opportunity": "Создать сделку",
+        "Not Interested": "Не интересует",
+        "Unset Not Interested": "Снять отметку «Не интересует»",
+        "Locations": "Местоположения",
+        "Min": "Мин.",
+        "Max": "Макс."
+    },
+    "fields": {
+        "status": "Статус",
+        "assignedUser": "Ответственный",
+        "type": "Тип",
+        "propertyType": "Тип недвижимости",
+        "number": "Номер",
+        "contact": "Контакт",
+        "contacts": "Контакты",
+        "fromPrice": "Мин. цена",
+        "toPrice": "Макс. цена",
+        "fromSquare": "Мин. площадь",
+        "toSquare": "Макс. площадь",
+        "fromBedroomCount": "Мин. количество спален",
+        "toBedroomCount": "Макс. количество спален",
+        "fromBathroomCount": "Мин. количество ванных комнат",
+        "toBathroomCount": "Макс. количество ванных комнат",
+        "fromFloor": "Мин. этаж",
+        "toFloor": "Макс. этаж",
+        "fromFloorCount": "Мин. количество этажей",
+        "toFloorCount": "Макс. количество этажей",
+        "fromPriceConverted": "Мин. цена (конвертированная)",
+        "toPriceConverted": "Макс. цена (конвертированная)",
+        "price": "Цена",
+        "bedroomCount": "Количество спален",
+        "bathroomCount": "Количество ванных комнат",
+        "floor": "Этаж",
+        "floorCount": "Количество этажей",
+        "square": "Площадь",
+        "locations": "Местоположения",
+        "matchingProperty": "Подходящий объект",
+        "yearBuilt": "Год постройки",
+        "fromYearBuilt": "Мин. год постройки",
+        "toYearBuilt": "Макс. год постройки",
+        "matchingPropertyCount": "Количество совпадений"
+    },
+    "links": {
+        "contact": "Контакт",
+        "contacts": "Контакты",
+        "opportunities": "Сделки",
+        "locations": "Местоположения",
+        "matchingProperties": "Подходящие объекты"
+    },
+    "options": {
+        "status": {
+            "New": "Новая",
+            "Assigned": "Назначена",
+            "In Process": "В процессе",
+            "Completed": "Завершена",
+            "Canceled": "Отменена",
+            "Lost": "Потеряна"
+        },
+        "type": {
+            "Rent": "Аренда",
+            "Sale": "Продажа"
+        },
+        "propertyType": {
+            "Apartment": "Квартира",
+            "Separate House": "Отдельный дом",
+            "Office": "Офис",
+            "Warehouse": "Склад",
+            "Retail": "Торговое помещение",
+            "Farm": "Ферма"
+        }
+    },
+    "presetFilters": {
+        "completed": "Завершённые",
+        "actual": "Актуальные",
+        "actualRent": "Актуальные – аренда",
+        "actualSale": "Актуальные – продажа"
+    }
+}

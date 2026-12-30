@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Izveidot atrašanās vietu"
+    },
+    "fields": {
+        "address": "Adrese"
+    },
+    "tooltips": {
+        "address": "Šī adrese tiks ievietota īpašuma adreses laukā, tiklīdz norādīsiet šo atrašanās vietu. Nevajadzīgos adreses laukus atstājiet tukšus."
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "options": {
+        "job": {
+            "PropertyMatchingUpdate": "Mülk Eşleştirme Güncellemesi",
+            "SendPropertyMatches": "Eşleşen Mülkleri Talep Edenlere Gönder"
+        }
+    }
+}

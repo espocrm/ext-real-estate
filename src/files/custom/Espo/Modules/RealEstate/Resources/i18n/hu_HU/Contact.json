@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Ingatlanok",
+        "propertyRole": "Szerepkör"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Bérbeadó",
+            "Tenant": "Bérlő",
+            "Property Manager": "Ingatlankezelő",
+            "Requester": "Igénylő"
+        }
+    },
+    "links": {
+        "properties": "Ingatlanok",
+        "requests": "Igények",
+        "requestsPrimary": "Igények (elsődleges kapcsolat)"
+    }
+}

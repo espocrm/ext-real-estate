@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Creează proprietate",
+        "Matching Requests": "Cereri potrivite",
+        "Locations": "Locații"
+    },
+    "fields": {
+        "type": "Tip",
+        "address": "Adresă",
+        "contacts": "Contacte",
+        "status": "Stare",
+        "assignedUser": "Utilizator alocat",
+        "images": "Imagini",
+        "sellers": "Vânzători",
+        "square": "Suprafață",
+        "yearBuilt": "Anul construcției",
+        "documents": "Documente",
+        "requestType": "Tipul cererii",
+        "price": "Preț",
+        "priceConverted": "Preț (convertit)",
+        "bedroomCount": "Număr de dormitoare",
+        "bathroomCount": "Număr de băi",
+        "floor": "Etaj",
+        "floorCount": "Număr de etaje",
+        "location": "Locație",
+        "matchingRequest": "Cerere potrivită",
+        "number": "Număr",
+        "account": "Cont",
+        "addressMap": "Hartă",
+        "matchingRequestCount": "Număr de potriviri",
+        "contactRole": "Rol"
+    },
+    "type": {
+        "Apartment": "Apartament",
+        "Separate House": "Casă individuală",
+        "Room": "Cameră",
+        "Land Lot": "Teren",
+        "Office": "Birou",
+        "Warehouse": "Depozit",
+        "Retail": "Spațiu comercial",
+        "Farm": "Fermă"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Apartament",
+            "Separate House": "Casă individuală",
+            "Office": "Birou",
+            "Warehouse": "Depozit",
+            "Retail": "Spațiu comercial",
+            "Farm": "Fermă",
+            "Room": "Cameră",
+            "Land Lot": "Teren"
+        },
+        "status": {
+            "New": "Nouă",
+            "Assigned": "Alocată",
+            "In Process": "În desfășurare",
+            "Completed": "Finalizată",
+            "Canceled": "Anulată",
+            "Lost": "Pierdută"
+        },
+        "requestType": {
+            "Rent": "Închiriere",
+            "Sale": "Vânzare"
+        }
+    },
+    "links": {
+        "contacts": "Contacte",
+        "documents": "Documente",
+        "opportunities": "Oportunități",
+        "location": "Locație",
+        "account": "Cont",
+        "matchingRequests": "Cereri potrivite"
+    },
+    "presetFilters": {
+        "completed": "Finalizate",
+        "actual": "Active",
+        "actualRent": "Active – închiriere",
+        "actualSale": "Active – vânzare"
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Lista de campos usados para las coincidencias"
+    },
+    "messages": {
+        "typeFieldsMap": "Campos disponibles por tipo de inmueble"
+    }
+}

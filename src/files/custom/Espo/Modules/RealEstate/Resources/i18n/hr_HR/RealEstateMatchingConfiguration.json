@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Popis polja koja se koriste za uparivanje"
+    },
+    "messages": {
+        "typeFieldsMap": "Polja dostupna za vrste nekretnina"
+    }
+}

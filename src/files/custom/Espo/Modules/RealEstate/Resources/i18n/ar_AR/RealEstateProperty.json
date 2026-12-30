@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "إنشاء عقار",
+        "Matching Requests": "الطلبات المطابقة",
+        "Locations": "المواقع"
+    },
+    "fields": {
+        "type": "النوع",
+        "address": "العنوان",
+        "contacts": "جهات الاتصال",
+        "status": "الحالة",
+        "assignedUser": "المستخدم المعيَّن",
+        "images": "الصور",
+        "sellers": "البائعون",
+        "square": "المساحة",
+        "yearBuilt": "سنة البناء",
+        "documents": "المستندات",
+        "requestType": "نوع الطلب",
+        "price": "السعر",
+        "priceConverted": "السعر (المحوّل)",
+        "bedroomCount": "عدد غرف النوم",
+        "bathroomCount": "عدد الحمامات",
+        "floor": "الطابق",
+        "floorCount": "عدد الطوابق",
+        "location": "الموقع",
+        "matchingRequest": "الطلب المطابق",
+        "number": "الرقم",
+        "account": "حساب",
+        "addressMap": "خريطة",
+        "matchingRequestCount": "عدد المطابقات",
+        "contactRole": "الدور"
+    },
+    "type": {
+        "Apartment": "شقة",
+        "Separate House": "منزل مستقل",
+        "Room": "غرفة",
+        "Land Lot": "قطعة أرض",
+        "Office": "مكتب",
+        "Warehouse": "مستودع",
+        "Retail": "محل تجاري",
+        "Farm": "مزرعة"
+    },
+    "options": {
+        "type": {
+            "Apartment": "شقة",
+            "Separate House": "منزل مستقل",
+            "Office": "مكتب",
+            "Warehouse": "مستودع",
+            "Retail": "محل تجاري",
+            "Farm": "مزرعة",
+            "Room": "غرفة",
+            "Land Lot": "قطعة أرض"
+        },
+        "status": {
+            "New": "جديد",
+            "Assigned": "تم التعيين",
+            "In Process": "تحت المعالجة",
+            "Completed": "مكتمل",
+            "Canceled": "ملغى",
+            "Lost": "خاسر"
+        },
+        "requestType": {
+            "Rent": "إيجار",
+            "Sale": "بيع"
+        }
+    },
+    "links": {
+        "contacts": "جهات الاتصال",
+        "documents": "المستندات",
+        "opportunities": "الفرص",
+        "location": "الموقع",
+        "account": "حساب",
+        "matchingRequests": "الطلبات المطابقة"
+    },
+    "presetFilters": {
+        "completed": "المكتملة",
+        "actual": "الحالية",
+        "actualRent": "الحالية - إيجار",
+        "actualSale": "الحالية - بيع"
+    }
+}

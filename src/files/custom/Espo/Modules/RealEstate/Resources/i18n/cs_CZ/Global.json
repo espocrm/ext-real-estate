@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Nemovitost",
+        "RealEstateRequest": "Poptávka",
+        "RealEstateLocation": "Lokalita"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Nemovitosti",
+        "RealEstateRequest": "Poptávky",
+        "RealEstateLocation": "Lokality"
+    },
+    "dashlets": {
+        "Properties": "Moje nemovitosti",
+        "Requests": "Moje poptávky"
+    }
+}

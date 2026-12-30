@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Mülk Oluştur",
+        "Matching Requests": "Eşleşen Talepler",
+        "Locations": "Konumlar"
+    },
+    "fields": {
+        "type": "Tip",
+        "address": "Adres",
+        "contacts": "Kişiler",
+        "status": "Durum",
+        "assignedUser": "Atanmış Kullanıcı",
+        "images": "Görseller",
+        "sellers": "Satıcılar",
+        "square": "Alan",
+        "yearBuilt": "Yapım Yılı",
+        "documents": "Belgeler",
+        "requestType": "Talep Türü",
+        "price": "Fiyat",
+        "priceConverted": "Fiyat (dönüştürülen)",
+        "bedroomCount": "Yatak Odası Sayısı",
+        "bathroomCount": "Banyo Sayısı",
+        "floor": "Kat",
+        "floorCount": "Kat Sayısı",
+        "location": "Konum",
+        "matchingRequest": "Eşleşen Talep",
+        "number": "Numara",
+        "account": "Hesap",
+        "addressMap": "Harita",
+        "matchingRequestCount": "Eşleşme Sayısı",
+        "contactRole": "Rol"
+    },
+    "type": {
+        "Apartment": "Daire",
+        "Separate House": "Müstakil Ev",
+        "Room": "Oda",
+        "Land Lot": "Arsa",
+        "Office": "Ofis",
+        "Warehouse": "Depo",
+        "Retail": "Mağaza",
+        "Farm": "Çiftlik"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Daire",
+            "Separate House": "Müstakil Ev",
+            "Office": "Ofis",
+            "Warehouse": "Depo",
+            "Retail": "Mağaza",
+            "Farm": "Çiftlik",
+            "Room": "Oda",
+            "Land Lot": "Arsa"
+        },
+        "status": {
+            "New": "Yeni",
+            "Assigned": "Atanmış",
+            "In Process": "İşlemde",
+            "Completed": "Tamamlandı",
+            "Canceled": "İptal edildi",
+            "Lost": "Kaybedildi"
+        },
+        "requestType": {
+            "Rent": "Kiralık",
+            "Sale": "Satılık"
+        }
+    },
+    "links": {
+        "contacts": "Kişiler",
+        "documents": "Belgeler",
+        "opportunities": "Fırsatlar",
+        "location": "Konum",
+        "account": "Hesap",
+        "matchingRequests": "Eşleşen Talepler"
+    },
+    "presetFilters": {
+        "completed": "Tamamlandı",
+        "actual": "Güncel",
+        "actualRent": "Güncel - Kiralık",
+        "actualSale": "Güncel - Satılık"
+    }
+}

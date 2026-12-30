@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Създаване на заявка",
+        "Matching Properties": "Съответстващи имоти",
+        "Create Opportunity": "Създаване на Сделка",
+        "Not Interested": "Не се интересува",
+        "Unset Not Interested": "Премахване на „Не се интересува“",
+        "Locations": "Местоположения",
+        "Min": "Мин.",
+        "Max": "Макс."
+    },
+    "fields": {
+        "status": "Статус",
+        "assignedUser": "Назначен потребител",
+        "type": "Тип",
+        "propertyType": "Тип на имота",
+        "number": "Номер",
+        "contact": "Контакт",
+        "contacts": "Контакти",
+        "fromPrice": "Мин. цена",
+        "toPrice": "Макс. цена",
+        "fromSquare": "Мин. площ",
+        "toSquare": "Макс. площ",
+        "fromBedroomCount": "Мин. брой спални",
+        "toBedroomCount": "Макс. брой спални",
+        "fromBathroomCount": "Мин. брой бани",
+        "toBathroomCount": "Макс. брой бани",
+        "fromFloor": "Мин. етаж",
+        "toFloor": "Макс. етаж",
+        "fromFloorCount": "Мин. брой етажи",
+        "toFloorCount": "Макс. брой етажи",
+        "fromPriceConverted": "Мин. цена (конвертирана)",
+        "toPriceConverted": "Макс. цена (конвертирана)",
+        "price": "Цена",
+        "bedroomCount": "Брой спални",
+        "bathroomCount": "Брой бани",
+        "floor": "Етаж",
+        "floorCount": "Брой етажи",
+        "square": "Площ",
+        "locations": "Местоположения",
+        "matchingProperty": "Съответстващ имот",
+        "yearBuilt": "Година на строеж",
+        "fromYearBuilt": "Мин. година на строеж",
+        "toYearBuilt": "Макс. година на строеж",
+        "matchingPropertyCount": "Брой съвпадения"
+    },
+    "links": {
+        "contact": "Контакт",
+        "contacts": "Контакти",
+        "opportunities": "Сделки",
+        "locations": "Местоположения",
+        "matchingProperties": "Съответстващи имоти"
+    },
+    "options": {
+        "status": {
+            "New": "Нова",
+            "Assigned": "Назначена",
+            "In Process": "В процес",
+            "Completed": "Завършена",
+            "Canceled": "Отменена",
+            "Lost": "Загубена"
+        },
+        "type": {
+            "Rent": "Наем",
+            "Sale": "Продажба"
+        },
+        "propertyType": {
+            "Apartment": "Апартамент",
+            "Separate House": "Самостоятелна къща",
+            "Office": "Офис",
+            "Warehouse": "Склад",
+            "Retail": "Търговски обект",
+            "Farm": "Ферма"
+        }
+    },
+    "presetFilters": {
+        "completed": "Завършени",
+        "actual": "Актуални",
+        "actualRent": "Актуални – наем",
+        "actualSale": "Актуални – продажба"
+    }
+}

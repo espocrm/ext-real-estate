@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "ایجاد ملک",
+        "Matching Requests": "درخواست‌های منطبق",
+        "Locations": "موقعیت‌ها"
+    },
+    "fields": {
+        "type": "نوع",
+        "address": "آدرس",
+        "contacts": "مخاطبان",
+        "status": "وضعیت",
+        "assignedUser": "کاربر مسئول",
+        "images": "تصاویر",
+        "sellers": "فروشندگان",
+        "square": "مساحت",
+        "yearBuilt": "سال ساخت",
+        "documents": "اسناد",
+        "requestType": "نوع درخواست",
+        "price": "قیمت",
+        "priceConverted": "قیمت (تبدیل‌شده)",
+        "bedroomCount": "تعداد اتاق خواب",
+        "bathroomCount": "تعداد حمام",
+        "floor": "طبقه",
+        "floorCount": "تعداد طبقات",
+        "location": "موقعیت",
+        "matchingRequest": "درخواست منطبق",
+        "number": "شماره",
+        "account": "حساب",
+        "addressMap": "نقشه",
+        "matchingRequestCount": "تعداد موارد منطبق",
+        "contactRole": "نقش"
+    },
+    "type": {
+        "Apartment": "آپارتمان",
+        "Separate House": "خانه مستقل",
+        "Room": "اتاق",
+        "Land Lot": "قطعه زمین",
+        "Office": "دفتر کار",
+        "Warehouse": "انبار",
+        "Retail": "مغازه",
+        "Farm": "مزرعه"
+    },
+    "options": {
+        "type": {
+            "Apartment": "آپارتمان",
+            "Separate House": "خانه مستقل",
+            "Office": "دفتر کار",
+            "Warehouse": "انبار",
+            "Retail": "مغازه",
+            "Farm": "مزرعه",
+            "Room": "اتاق",
+            "Land Lot": "قطعه زمین"
+        },
+        "status": {
+            "New": "جدید",
+            "Assigned": "اختصاص داده",
+            "In Process": "در فرایند",
+            "Completed": "تکمیل شده",
+            "Canceled": "لغو شد",
+            "Lost": "از دست رفته"
+        },
+        "requestType": {
+            "Rent": "اجاره",
+            "Sale": "فروش"
+        }
+    },
+    "links": {
+        "contacts": "مخاطبان",
+        "documents": "اسناد",
+        "opportunities": "فرصت‌ها",
+        "location": "موقعیت",
+        "account": "حساب",
+        "matchingRequests": "درخواست‌های منطبق"
+    },
+    "presetFilters": {
+        "completed": "تکمیل شده",
+        "actual": "جاری",
+        "actualRent": "جاری - اجاره",
+        "actualSale": "جاری - فروش"
+    }
+}

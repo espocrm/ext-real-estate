@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Lista câmpurilor folosite pentru potrivire"
+    },
+    "messages": {
+        "typeFieldsMap": "Câmpuri disponibile pentru tipurile de proprietăți"
+    }
+}

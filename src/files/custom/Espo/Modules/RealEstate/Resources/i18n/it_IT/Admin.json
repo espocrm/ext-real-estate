@@ -1,14 +1,16 @@
 {
-  "layouts": {
-    "listForProperty": "Lista (per Immobili)",
-    "listForRequest": "Lista (per le Richieste)"
-  },
-  "labels": {
-    "Real Estate": "Real Estate",
-    "Locations": "Zone"
-  },
-  "descriptions": {
-    "realEstateSettings": "Parametri per l'estensione Real Estate.",
-    "realEstateLocations": "Gestisci Zone per Real Estate."
-  }
+    "layouts": {
+        "listForProperty": "Lista (per Immobili)",
+        "listForRequest": "Lista (per le Richieste)"
+    },
+    "labels": {
+        "Real Estate": "Immobiliare",
+        "Locations": "Zone",
+        "Property Matching": "Corrispondenza Immobili"
+    },
+    "descriptions": {
+        "realEstateSettings": "Parametri per l'estensione Immobiliare.",
+        "realEstateLocations": "Gestisci le zone per gli immobili.",
+        "propertyMatching": "Configurazione della corrispondenza."
+    }
 }

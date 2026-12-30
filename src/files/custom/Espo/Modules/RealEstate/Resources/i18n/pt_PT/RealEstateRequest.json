@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Criar Pedido",
+        "Matching Properties": "Imóveis correspondentes",
+        "Create Opportunity": "Criar Oportunidade",
+        "Not Interested": "Sem interesse",
+        "Unset Not Interested": "Remover \"Sem interesse\"",
+        "Locations": "Localizações",
+        "Min": "Mín.",
+        "Max": "Máx."
+    },
+    "fields": {
+        "status": "Estado",
+        "assignedUser": "Utilizador atribuído",
+        "type": "Tipo",
+        "propertyType": "Tipo de imóvel",
+        "number": "Número",
+        "contact": "Contacto",
+        "contacts": "Contactos",
+        "fromPrice": "Preço mín.",
+        "toPrice": "Preço máx.",
+        "fromSquare": "Área mín.",
+        "toSquare": "Área máx.",
+        "fromBedroomCount": "Número de quartos mín.",
+        "toBedroomCount": "Número de quartos máx.",
+        "fromBathroomCount": "Número de casas de banho mín.",
+        "toBathroomCount": "Número de casas de banho máx.",
+        "fromFloor": "Andar mín.",
+        "toFloor": "Andar máx.",
+        "fromFloorCount": "Número de andares mín.",
+        "toFloorCount": "Número de andares máx.",
+        "fromPriceConverted": "Preço mín. (convertido)",
+        "toPriceConverted": "Preço máx. (convertido)",
+        "price": "Preço",
+        "bedroomCount": "Número de quartos",
+        "bathroomCount": "Número de casas de banho",
+        "floor": "Andar",
+        "floorCount": "Número de andares",
+        "square": "Área",
+        "locations": "Localizações",
+        "matchingProperty": "Imóvel correspondente",
+        "yearBuilt": "Ano de construção",
+        "fromYearBuilt": "Ano de construção mín.",
+        "toYearBuilt": "Ano de construção máx.",
+        "matchingPropertyCount": "Número de correspondências"
+    },
+    "links": {
+        "contact": "Contacto",
+        "contacts": "Contactos",
+        "opportunities": "Oportunidades",
+        "locations": "Localizações",
+        "matchingProperties": "Imóveis correspondentes"
+    },
+    "options": {
+        "status": {
+            "New": "Novo",
+            "Assigned": "Atribuído",
+            "In Process": "Em progresso",
+            "Completed": "Completo",
+            "Canceled": "Cancelado",
+            "Lost": "Perdido"
+        },
+        "type": {
+            "Rent": "Arrendamento",
+            "Sale": "Venda"
+        },
+        "propertyType": {
+            "Apartment": "Apartamento",
+            "Separate House": "Moradia",
+            "Office": "Escritório",
+            "Warehouse": "Armazém",
+            "Retail": "Loja",
+            "Farm": "Quinta"
+        }
+    },
+    "presetFilters": {
+        "completed": "Completos",
+        "actual": "Ativos",
+        "actualRent": "Ativos - Arrendamento",
+        "actualSale": "Ativos - Venda"
+    }
+}

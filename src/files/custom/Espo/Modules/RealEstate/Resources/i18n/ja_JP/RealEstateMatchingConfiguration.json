@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "マッチングに使用するフィールドのリスト"
+    },
+    "messages": {
+        "typeFieldsMap": "物件タイプごとに使用できるフィールド"
+    }
+}

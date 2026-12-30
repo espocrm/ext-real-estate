@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Ingatlan létrehozása",
+        "Matching Requests": "Megfelelő igények",
+        "Locations": "Helyszínek"
+    },
+    "fields": {
+        "type": "Típus",
+        "address": "Cím",
+        "contacts": "Kapcsolatok",
+        "status": "Állapot",
+        "assignedUser": "Hozzárendelt felhasználó",
+        "images": "Képek",
+        "sellers": "Eladók",
+        "square": "Alapterület",
+        "yearBuilt": "Építés éve",
+        "documents": "Dokumentumok",
+        "requestType": "Igény típusa",
+        "price": "Ár",
+        "priceConverted": "Ár (átváltva)",
+        "bedroomCount": "Hálószobák száma",
+        "bathroomCount": "Fürdőszobák száma",
+        "floor": "Emelet",
+        "floorCount": "Emeletek száma",
+        "location": "Helyszín",
+        "matchingRequest": "Megfelelő igény",
+        "number": "Szám",
+        "account": "Fiók",
+        "addressMap": "Térkép",
+        "matchingRequestCount": "Találatok száma",
+        "contactRole": "Szerepkör"
+    },
+    "type": {
+        "Apartment": "Lakás",
+        "Separate House": "Családi ház",
+        "Room": "Szoba",
+        "Land Lot": "Telek",
+        "Office": "Iroda",
+        "Warehouse": "Raktár",
+        "Retail": "Üzlethelyiség",
+        "Farm": "Farm"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Lakás",
+            "Separate House": "Családi ház",
+            "Office": "Iroda",
+            "Warehouse": "Raktár",
+            "Retail": "Üzlethelyiség",
+            "Farm": "Farm",
+            "Room": "Szoba",
+            "Land Lot": "Telek"
+        },
+        "status": {
+            "New": "Új",
+            "Assigned": "Hozzárendelve",
+            "In Process": "Folyamatban",
+            "Completed": "Befejezve",
+            "Canceled": "Törölve",
+            "Lost": "Elveszett"
+        },
+        "requestType": {
+            "Rent": "Bérlés",
+            "Sale": "Eladás"
+        }
+    },
+    "links": {
+        "contacts": "Kapcsolatok",
+        "documents": "Dokumentumok",
+        "opportunities": "Lehetőségek",
+        "location": "Helyszín",
+        "account": "Fiók",
+        "matchingRequests": "Megfelelő igények"
+    },
+    "presetFilters": {
+        "completed": "Befejezett",
+        "actual": "Aktuális",
+        "actualRent": "Aktuális – bérlés",
+        "actualSale": "Aktuális – eladás"
+    }
+}

@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "Opret forespørgsel",
+        "Matching Properties": "Matchende ejendomme",
+        "Create Opportunity": "Opret Mulighed",
+        "Not Interested": "Ikke interesseret",
+        "Unset Not Interested": "Fjern \"Ikke interesseret\"",
+        "Locations": "Områder",
+        "Min": "Min.",
+        "Max": "Maks."
+    },
+    "fields": {
+        "status": "Status",
+        "assignedUser": "Tildelt Bruger",
+        "type": "Type",
+        "propertyType": "Ejendomstype",
+        "number": "Nummer",
+        "contact": "Kontakt",
+        "contacts": "Kontakter",
+        "fromPrice": "Min. pris",
+        "toPrice": "Maks. pris",
+        "fromSquare": "Min. areal",
+        "toSquare": "Maks. areal",
+        "fromBedroomCount": "Min. antal soveværelser",
+        "toBedroomCount": "Maks. antal soveværelser",
+        "fromBathroomCount": "Min. antal badeværelser",
+        "toBathroomCount": "Maks. antal badeværelser",
+        "fromFloor": "Min. etage",
+        "toFloor": "Maks. etage",
+        "fromFloorCount": "Min. antal etager",
+        "toFloorCount": "Maks. antal etager",
+        "fromPriceConverted": "Min. pris (konverteret)",
+        "toPriceConverted": "Maks. pris (konverteret)",
+        "price": "Pris",
+        "bedroomCount": "Antal soveværelser",
+        "bathroomCount": "Antal badeværelser",
+        "floor": "Etage",
+        "floorCount": "Antal etager",
+        "square": "Areal",
+        "locations": "Områder",
+        "matchingProperty": "Matchende ejendom",
+        "yearBuilt": "Byggeår",
+        "fromYearBuilt": "Min. byggeår",
+        "toYearBuilt": "Maks. byggeår",
+        "matchingPropertyCount": "Antal match"
+    },
+    "links": {
+        "contact": "Kontakt",
+        "contacts": "Kontakter",
+        "opportunities": "Muligheder",
+        "locations": "Områder",
+        "matchingProperties": "Matchende ejendomme"
+    },
+    "options": {
+        "status": {
+            "New": "Ny",
+            "Assigned": "Tildelt",
+            "In Process": "Under behandling",
+            "Completed": "Afsluttet",
+            "Canceled": "Annulleret",
+            "Lost": "Tabt"
+        },
+        "type": {
+            "Rent": "Leje",
+            "Sale": "Salg"
+        },
+        "propertyType": {
+            "Apartment": "Lejlighed",
+            "Separate House": "Fritliggende hus",
+            "Office": "Kontor",
+            "Warehouse": "Lager",
+            "Retail": "Butikslokale",
+            "Farm": "Landbrugsejendom"
+        }
+    },
+    "presetFilters": {
+        "completed": "Afsluttede",
+        "actual": "Aktuelle",
+        "actualRent": "Aktuelle – leje",
+        "actualSale": "Aktuelle – salg"
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "עמלת ברירת מחדל למכירה (%)",
+        "rentMarkup": "עמלת ברירת מחדל להשכרה (%)",
+        "realEstateEmailSending": "שלח למבקשים דואר על נכסים תואמים",
+        "realEstatePropertyTemplate": "תבנית דואר עבור נכס",
+        "realEstateEmailSendingAssignedUserCc": "הוסף משתמש מוקצה להעתק"
+    }
+}

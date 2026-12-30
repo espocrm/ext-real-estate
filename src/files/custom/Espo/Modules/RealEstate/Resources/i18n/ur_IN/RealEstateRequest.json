@@ -1,0 +1,82 @@
+{
+    "labels": {
+        "Create RealEstateRequest": "درخواست بنائیں",
+        "Matching Properties": "مماثل جائیدادیں",
+        "Create Opportunity": "موقع بنائیں",
+        "Not Interested": "دلچسپی نہیں",
+        "Unset Not Interested": "\"دلچسپی نہیں\" ہٹائیں",
+        "Locations": "مقامات",
+        "Min": "کم از کم",
+        "Max": "زیادہ سے زیادہ"
+    },
+    "fields": {
+        "status": "حیثیت",
+        "assignedUser": "تفویض کردہ صارف",
+        "type": "قسم",
+        "propertyType": "جائیداد کی قسم",
+        "number": "نمبر",
+        "contact": "رابطہ",
+        "contacts": "رابطے",
+        "fromPrice": "کم از کم قیمت",
+        "toPrice": "زیادہ سے زیادہ قیمت",
+        "fromSquare": "کم از کم رقبہ",
+        "toSquare": "زیادہ سے زیادہ رقبہ",
+        "fromBedroomCount": "کم از کم بیڈ رومز کی تعداد",
+        "toBedroomCount": "زیادہ سے زیادہ بیڈ رومز کی تعداد",
+        "fromBathroomCount": "کم از کم باتھ رومز کی تعداد",
+        "toBathroomCount": "زیادہ سے زیادہ باتھ رومز کی تعداد",
+        "fromFloor": "کم از کم منزل",
+        "toFloor": "زیادہ سے زیادہ منزل",
+        "fromFloorCount": "کم از کم منزلوں کی تعداد",
+        "toFloorCount": "زیادہ سے زیادہ منزلوں کی تعداد",
+        "fromPriceConverted": "کم از کم قیمت (تبدیل شدہ)",
+        "toPriceConverted": "زیادہ سے زیادہ قیمت (تبدیل شدہ)",
+        "price": "قیمت",
+        "bedroomCount": "بیڈ رومز کی تعداد",
+        "bathroomCount": "باتھ رومز کی تعداد",
+        "floor": "منزل",
+        "floorCount": "منزلوں کی تعداد",
+        "square": "رقبہ",
+        "locations": "مقامات",
+        "matchingProperty": "مماثل جائیداد",
+        "yearBuilt": "تعمیر کا سال",
+        "fromYearBuilt": "کم از کم تعمیر کا سال",
+        "toYearBuilt": "زیادہ سے زیادہ تعمیر کا سال",
+        "matchingPropertyCount": "مماثلتوں کی تعداد"
+    },
+    "links": {
+        "contact": "رابطہ",
+        "contacts": "رابطے",
+        "opportunities": "مواقع",
+        "locations": "مقامات",
+        "matchingProperties": "مماثل جائیدادیں"
+    },
+    "options": {
+        "status": {
+            "New": "نیا",
+            "Assigned": "تفویض کیا گیا",
+            "In Process": "عمل میں",
+            "Completed": "مکمل",
+            "Canceled": "منسوخ",
+            "Lost": "کھو گیا"
+        },
+        "type": {
+            "Rent": "کرایہ",
+            "Sale": "فروخت"
+        },
+        "propertyType": {
+            "Apartment": "اپارٹمنٹ",
+            "Separate House": "علیحدہ مکان",
+            "Office": "دفتر",
+            "Warehouse": "گودام",
+            "Retail": "دکان",
+            "Farm": "فارم"
+        }
+    },
+    "presetFilters": {
+        "completed": "مکمل",
+        "actual": "موجودہ",
+        "actualRent": "موجودہ - کرایہ",
+        "actualSale": "موجودہ - فروخت"
+    }
+}

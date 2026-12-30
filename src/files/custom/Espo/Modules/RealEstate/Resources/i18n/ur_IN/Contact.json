@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "جائیدادیں",
+        "propertyRole": "کردار"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "مالک مکان",
+            "Tenant": "کرایہ دار",
+            "Property Manager": "جائیداد کا منتظم",
+            "Requester": "درخواست گزار"
+        }
+    },
+    "links": {
+        "properties": "جائیدادیں",
+        "requests": "درخواستیں",
+        "requestsPrimary": "درخواستیں (بنیادی رابطہ)"
+    }
+}

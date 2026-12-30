@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Daftar (untuk Properti)",
+        "listForRequest": "Daftar (untuk Permintaan)"
+    },
+    "labels": {
+        "Real Estate": "Real Estat",
+        "Locations": "Lokasi",
+        "Property Matching": "Pencocokan Properti"
+    },
+    "descriptions": {
+        "realEstateSettings": "Parameter untuk ekstensi Real Estat.",
+        "realEstateLocations": "Kelola lokasi untuk Real Estat.",
+        "propertyMatching": "Konfigurasi pencocokan."
+    }
+}

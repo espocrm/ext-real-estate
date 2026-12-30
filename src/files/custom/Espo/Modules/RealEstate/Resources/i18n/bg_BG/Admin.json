@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Лист (за имот)",
+        "listForRequest": "Лист (за заявка)"
+    },
+    "labels": {
+        "Real Estate": "Недвижими имоти",
+        "Locations": "Местоположения",
+        "Property Matching": "Съпоставяне на имоти"
+    },
+    "descriptions": {
+        "realEstateSettings": "Параметри на разширението за недвижими имоти.",
+        "realEstateLocations": "Управление на местоположенията за недвижими имоти.",
+        "propertyMatching": "Конфигурация на съпоставянето."
+    }
+}

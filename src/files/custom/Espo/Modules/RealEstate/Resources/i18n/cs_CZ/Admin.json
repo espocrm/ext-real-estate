@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "Seznam (pro nemovitost)",
+        "listForRequest": "Seznam (pro poptávku)"
+    },
+    "labels": {
+        "Real Estate": "Nemovitosti",
+        "Locations": "Lokality",
+        "Property Matching": "Párování nemovitostí"
+    },
+    "descriptions": {
+        "realEstateSettings": "Parametry rozšíření Nemovitosti.",
+        "realEstateLocations": "Správa lokalit pro nemovitosti.",
+        "propertyMatching": "Konfigurace párování."
+    }
+}

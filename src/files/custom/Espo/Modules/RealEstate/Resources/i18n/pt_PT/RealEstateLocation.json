@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Criar Localização"
+    },
+    "fields": {
+        "address": "Endereço"
+    },
+    "tooltips": {
+        "address": "Este endereço será inserido no campo de endereço do imóvel assim que especificar esta localização. Deixe vazios os campos de endereço desnecessários."
+    }
+}

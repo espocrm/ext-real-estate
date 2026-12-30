@@ -1,0 +1,9 @@
+{
+    "fields": {
+        "saleMarkup": "Комисиона по подразбиране при продажба (%)",
+        "rentMarkup": "Комисиона по подразбиране при наем (%)",
+        "realEstateEmailSending": "Уведомяване на заявителите по имейл за съответстващи имоти",
+        "realEstatePropertyTemplate": "Шаблон за имейл за имот",
+        "realEstateEmailSendingAssignedUserCc": "Добавяне на назначения потребител в CC"
+    }
+}

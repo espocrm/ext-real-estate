@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Īpašums",
+        "RealEstateRequest": "Pieprasījums",
+        "RealEstateLocation": "Atrašanās vieta"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Īpašumi",
+        "RealEstateRequest": "Pieprasījumi",
+        "RealEstateLocation": "Atrašanās vietas"
+    },
+    "dashlets": {
+        "Properties": "Mani īpašumi",
+        "Requests": "Mani pieprasījumi"
+    }
+}

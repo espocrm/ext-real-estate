@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "รายการ (สำหรับทรัพย์สิน)",
+        "listForRequest": "รายการ (สำหรับคำขอ)"
+    },
+    "labels": {
+        "Real Estate": "อสังหาริมทรัพย์",
+        "Locations": "ทำเล",
+        "Property Matching": "การจับคู่ทรัพย์สิน"
+    },
+    "descriptions": {
+        "realEstateSettings": "พารามิเตอร์สำหรับส่วนขยายอสังหาริมทรัพย์",
+        "realEstateLocations": "จัดการทำเลสำหรับอสังหาริมทรัพย์",
+        "propertyMatching": "การกำหนดค่าการจับคู่"
+    }
+}

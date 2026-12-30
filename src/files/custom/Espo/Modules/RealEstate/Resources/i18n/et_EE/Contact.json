@@ -1,0 +1,19 @@
+{
+    "fields": {
+        "properties": "Kinnisvaraobjektid",
+        "propertyRole": "Roll"
+    },
+    "options": {
+        "propertyRole": {
+            "Landlord": "Üürileandja",
+            "Tenant": "Üürnik",
+            "Property Manager": "Kinnisvarahaldur",
+            "Requester": "Päringu esitaja"
+        }
+    },
+    "links": {
+        "properties": "Kinnisvaraobjektid",
+        "requests": "Päringud",
+        "requestsPrimary": "Päringud (põhikontakt)"
+    }
+}

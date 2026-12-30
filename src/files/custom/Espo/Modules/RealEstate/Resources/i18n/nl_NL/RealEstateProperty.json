@@ -1,0 +1,81 @@
+{
+    "labels": {
+        "Create RealEstateProperty": "Pand aanmaken",
+        "Matching Requests": "Overeenkomende aanvragen",
+        "Locations": "Locaties"
+    },
+    "fields": {
+        "type": "Type",
+        "address": "Adres",
+        "contacts": "Contacten",
+        "status": "Status",
+        "assignedUser": "Toegewezen gebruiker",
+        "images": "Afbeeldingen",
+        "sellers": "Verkopers",
+        "square": "Oppervlakte",
+        "yearBuilt": "Bouwjaar",
+        "documents": "Documenten",
+        "requestType": "Type aanvraag",
+        "price": "Prijs",
+        "priceConverted": "Prijs (geconverteerd)",
+        "bedroomCount": "Aantal slaapkamers",
+        "bathroomCount": "Aantal badkamers",
+        "floor": "Verdieping",
+        "floorCount": "Aantal verdiepingen",
+        "location": "Locatie",
+        "matchingRequest": "Overeenkomende aanvraag",
+        "number": "Nummer",
+        "account": "Relatie",
+        "addressMap": "Kaart",
+        "matchingRequestCount": "Aantal overeenkomsten",
+        "contactRole": "Rol"
+    },
+    "type": {
+        "Apartment": "Appartement",
+        "Separate House": "Vrijstaand huis",
+        "Room": "Kamer",
+        "Land Lot": "Bouwgrond",
+        "Office": "Kantoor",
+        "Warehouse": "Magazijn",
+        "Retail": "Winkelruimte",
+        "Farm": "Boerderij"
+    },
+    "options": {
+        "type": {
+            "Apartment": "Appartement",
+            "Separate House": "Vrijstaand huis",
+            "Office": "Kantoor",
+            "Warehouse": "Magazijn",
+            "Retail": "Winkelruimte",
+            "Farm": "Boerderij",
+            "Room": "Kamer",
+            "Land Lot": "Bouwgrond"
+        },
+        "status": {
+            "New": "Nieuw",
+            "Assigned": "Toegewezen",
+            "In Process": "In behandeling",
+            "Completed": "Voltooid",
+            "Canceled": "Geannuleerd",
+            "Lost": "Verloren"
+        },
+        "requestType": {
+            "Rent": "Huur",
+            "Sale": "Verkoop"
+        }
+    },
+    "links": {
+        "contacts": "Contacten",
+        "documents": "Documenten",
+        "opportunities": "Kansen",
+        "location": "Locatie",
+        "account": "Relatie",
+        "matchingRequests": "Overeenkomende aanvragen"
+    },
+    "presetFilters": {
+        "completed": "Voltooid",
+        "actual": "Actueel",
+        "actualRent": "Actueel – huur",
+        "actualSale": "Actueel – verkoop"
+    }
+}

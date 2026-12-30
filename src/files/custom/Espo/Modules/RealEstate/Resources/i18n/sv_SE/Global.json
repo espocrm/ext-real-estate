@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Fastighet",
+        "RealEstateRequest": "Förfrågan",
+        "RealEstateLocation": "Område"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Fastigheter",
+        "RealEstateRequest": "Förfrågningar",
+        "RealEstateLocation": "Områden"
+    },
+    "dashlets": {
+        "Properties": "Mina fastigheter",
+        "Requests": "Mina förfrågningar"
+    }
+}

@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "用於配對的欄位清單"
+    },
+    "messages": {
+        "typeFieldsMap": "各物件類型可用的欄位"
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "layouts": {
+        "listForProperty": "列表（用于房源）",
+        "listForRequest": "列表（用于需求）"
+    },
+    "labels": {
+        "Real Estate": "房地产",
+        "Locations": "区域",
+        "Property Matching": "房源匹配"
+    },
+    "descriptions": {
+        "realEstateSettings": "房地产扩展的参数。",
+        "realEstateLocations": "管理房地产区域。",
+        "propertyMatching": "匹配配置。"
+    }
+}

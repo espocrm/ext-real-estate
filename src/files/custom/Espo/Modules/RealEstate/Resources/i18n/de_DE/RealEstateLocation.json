@@ -1,0 +1,11 @@
+{
+    "labels": {
+        "Create RealEstateLocation": "Standort erstellen"
+    },
+    "fields": {
+        "address": "Adresse"
+    },
+    "tooltips": {
+        "address": "Diese Adresse wird in das Adressfeld der Immobilie übernommen, sobald Sie diesen Standort angeben. Lassen Sie nicht benötigte Adressfelder leer."
+    }
+}

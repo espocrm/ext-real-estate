@@ -1,0 +1,16 @@
+{
+    "scopeNames": {
+        "RealEstateProperty": "Ακίνητο",
+        "RealEstateRequest": "Αίτημα",
+        "RealEstateLocation": "Περιοχή"
+    },
+    "scopeNamesPlural": {
+        "RealEstateProperty": "Ακίνητα",
+        "RealEstateRequest": "Αιτήματα",
+        "RealEstateLocation": "Περιοχές"
+    },
+    "dashlets": {
+        "Properties": "Τα Ακίνητά μου",
+        "Requests": "Τα Αιτήματά μου"
+    }
+}

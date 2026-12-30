@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Liste des champs utilisés pour la correspondance"
+    },
+    "messages": {
+        "typeFieldsMap": "Champs disponibles par type de bien"
+    }
+}

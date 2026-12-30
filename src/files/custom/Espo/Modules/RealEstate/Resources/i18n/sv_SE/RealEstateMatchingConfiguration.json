@@ -1,0 +1,8 @@
+{
+    "fields": {
+        "fieldList": "Lista över fält som används för matchning"
+    },
+    "messages": {
+        "typeFieldsMap": "Tillgängliga fält för fastighetstyper"
+    }
+}

@@ -1,0 +1,17 @@
+{
+    "fields": {
+        "property": "Imóvel",
+        "request": "Pedido"
+    },
+    "options": {
+        "contactRole": {
+            "Landlord": "Senhorio",
+            "Tenant": "Inquilino",
+            "Property Manager": "Gestor do imóvel"
+        }
+    },
+    "links": {
+        "property": "Imóvel",
+        "request": "Pedido"
+    }
+}
